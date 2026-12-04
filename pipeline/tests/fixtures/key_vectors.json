@@ -1,0 +1,839 @@
+[
+ {
+  "source": "assets new-orleans c01n_1951",
+  "type": "gas_station",
+  "label": "CONC FL / FILLG STA (1107, 1109, 1101)",
+  "use": "Filling station",
+  "entries": [
+   "CONC. FL.",
+   "FILL'G STA."
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets new-orleans c01n_1951",
+  "type": "auto_repair",
+  "label": "4 W.G. SKYLTS / AUTO PAINTG & REP. / CONC. FL. / PILAST'D. WALLS / MSB. RF. STEEL TRUSSES",
+  "use": "Auto repair (painting and repair)",
+  "entries": [
+   "SKYLTS.",
+   "PAINT'G",
+   "CONC. FL.",
+   "D.",
+   "STEEL TRUSSES"
+  ],
+  "name": "Auto repair with painting",
+  "detail": "Auto repair shop with painting: oils, solvents and paints with metals"
+ },
+ {
+  "source": "assets new-orleans c01s_1908",
+  "type": "gas_station",
+  "label": "FUEL TANK · GASOLINE ENG.",
+  "use": "Fuel tank of a gasoline engine",
+  "entries": [
+   "FUEL TANK",
+   "GASOL. ENG."
+  ],
+  "name": "Fuel tank",
+  "detail": "Engine fuel tank: possible gasoline or oil spills"
+ },
+ {
+  "source": "assets new-orleans c01s_1951",
+  "type": "gas_station",
+  "label": "Fill'g Sta. / C. Pilast'd Walls 14' / Auto Rep. (blurry)",
+  "use": "Filling station with auto repair shop",
+  "entries": [
+   "FILL'G STA.",
+   "AUTO REP."
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets new-orleans c02s_1951",
+  "type": "auto_repair",
+  "label": "AUTO REP.",
+  "use": "Auto repair",
+  "entries": [
+   "AUTO REP."
+  ],
+  "name": "Auto repair",
+  "detail": "Auto repair shop or garage: oils, solvents and metals"
+ },
+ {
+  "source": "assets new-orleans c03n_1951",
+  "type": "auto_repair",
+  "label": "C.B. AUTO REP. PAINT SPRAY'G. BLN'T WALLS STEEL TRUSSES IR. RF, CONC. FL. 6 SMALL W.G. SKYLTS",
+  "use": "Auto repair and spray painting",
+  "entries": [
+   "C.B.",
+   "AUTO REP.",
+   "PAINT'G",
+   "STEEL TRUSSES",
+   "IR. RF.",
+   "CONC. FL.",
+   "SKYLTS."
+  ],
+  "name": "Auto repair with painting",
+  "detail": "Auto repair shop with painting: oils, solvents and paints with metals"
+ },
+ {
+  "source": "assets new-orleans c03n_1951",
+  "type": "gas_station",
+  "label": "G.T.S",
+  "use": "Gasoline tanks (annex)",
+  "entries": [
+   "G.T."
+  ],
+  "name": "Gasoline tank",
+  "detail": "Gasoline tank: possible fuel leaks and spills"
+ },
+ {
+  "source": "assets new-orleans c04s_1951",
+  "type": "dry_cleaner",
+  "label": "DYE RM CONC. HYD-50",
+  "use": "Dye room (hosiery factory)",
+  "entries": [
+   "DYE RM."
+  ],
+  "name": "Dye room",
+  "detail": "Textile dye room: dyes and process chemicals, sometimes with metals"
+ },
+ {
+  "source": "assets new-orleans c07n_1951",
+  "type": "auto_repair",
+  "label": "AUTO REP. & PAINT'G CONC. FL.",
+  "use": "Auto repair and painting",
+  "entries": [
+   "AUTO REP.",
+   "PAINT'G",
+   "CONC. FL."
+  ],
+  "name": "Auto repair with painting",
+  "detail": "Auto repair shop with painting: oils, solvents and paints with metals"
+ },
+ {
+  "source": "assets new-orleans c08n_1951",
+  "type": "gas_station",
+  "label": "CONC. F.",
+  "use": "Filling station booth",
+  "entries": [],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets new-orleans c08s_1887",
+  "type": "foundry",
+  "label": "BL. SM.",
+  "use": "Blacksmith shop",
+  "entries": [
+   "BL. SM."
+  ],
+  "name": "Blacksmith",
+  "detail": "Blacksmith: heavy metals, slag and coal"
+ },
+ {
+  "source": "assets new-orleans c09n_1908",
+  "type": "gas_station",
+  "label": "GASOL. ENG. · UNDERGROUND TANK",
+  "use": "Gasoline engine with buried tank",
+  "entries": [
+   "GASOL. ENG.",
+   "TK. IN GR'D"
+  ],
+  "name": "Underground gasoline tank",
+  "detail": "Underground gasoline tank: possible leaks into the soil and groundwater"
+ },
+ {
+  "source": "assets new-orleans c11s_1908",
+  "type": "foundry",
+  "label": "ELEC. MOTOR MACHINE SHOP.",
+  "use": "Machine shop (machine shop)",
+  "entries": [
+   "ELEC. MOTOR",
+   "MACH. SH."
+  ],
+  "name": "Machine shop",
+  "detail": "Machine shop: cutting oils, solvents and metals"
+ },
+ {
+  "source": "assets new-orleans c11s_1951",
+  "type": "dry_cleaner",
+  "label": "S  DRY CLEAN'G. CONC. SOLVENT TK FL. 1ST. (3042-44)",
+  "use": "Dry cleaner with store",
+  "entries": [
+   "DRY CLEAN'G",
+   "SOLVENT TK."
+  ],
+  "name": "Dry cleaner with solvent tank",
+  "detail": "Dry cleaner with a solvent tank: chlorinated solvents such as PCE"
+ },
+ {
+  "source": "assets new-orleans c11s_1951",
+  "type": "gas_station",
+  "label": "FILLG STA. CONC. FL. C.B.? (3060)",
+  "use": "Filling station (block building)",
+  "entries": [
+   "FILL'G STA.",
+   "CONC. FL.",
+   "C.B."
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets new-orleans c11s_1951",
+  "type": "gas_station",
+  "label": "1  FILLG STA.",
+  "use": "Filling station (rear / office)",
+  "entries": [
+   "FILL'G STA."
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets new-orleans c13n_1951",
+  "type": "auto_repair",
+  "label": "AUTO REP. PAINT SPRAY'G",
+  "use": "Auto repair",
+  "entries": [
+   "AUTO REP.",
+   "PAINT'G"
+  ],
+  "name": "Auto repair with painting",
+  "detail": "Auto repair shop with painting: oils, solvents and paints with metals"
+ },
+ {
+  "source": "assets new-orleans c13n_1951",
+  "type": "gas_station",
+  "label": "COLS. I.R. GT. 12'",
+  "use": "Shed with gasoline tank",
+  "entries": [
+   "COLS.",
+   "G.T."
+  ],
+  "name": "Gasoline tank",
+  "detail": "Gasoline tank: possible fuel leaks and spills"
+ },
+ {
+  "source": "assets new-orleans c13n_1951",
+  "type": "gas_station",
+  "label": "FILL'G. STA.",
+  "use": "Filling station",
+  "entries": [
+   "FILL'G STA."
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets new-orleans c13s_1951",
+  "type": "auto_repair",
+  "label": "AUTO REP. & PAINTG. / TILE IR. RF. / SMALL SKYLTS / CONC. FL.",
+  "use": "Auto repair",
+  "entries": [
+   "AUTO REP.",
+   "PAINT'G",
+   "IR. RF.",
+   "SKYLTS.",
+   "CONC. FL."
+  ],
+  "name": "Auto repair with painting",
+  "detail": "Auto repair shop with painting: oils, solvents and paints with metals"
+ },
+ {
+  "source": "assets new-orleans c13s_1951",
+  "type": "auto_repair",
+  "label": "SOLVENT TK.",
+  "use": "Unlabeled annex",
+  "entries": [
+   "SOLVENT TK."
+  ],
+  "name": "Solvent tank",
+  "detail": "Solvent tank: cleaning and degreasing solvents"
+ },
+ {
+  "source": "assets new-orleans c13s_1951",
+  "type": "gas_station",
+  "label": "FILLING STA. CONC FL",
+  "use": "Filling station",
+  "entries": [
+   "FILL'G STA.",
+   "CONC. FL."
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets new-orleans c14n_1951",
+  "type": "gas_station",
+  "label": "FILLG. STA. CONC. FL. 1ST (3201)",
+  "use": "Filling station",
+  "entries": [
+   "FILL'G STA.",
+   "CONC. FL."
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets new-orleans m395_1951",
+  "type": "gas_station",
+  "label": "FILL'G STA. · CONC. FL.",
+  "use": "Service station",
+  "entries": [
+   "FILL'G STA.",
+   "CONC. FL."
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets new-orleans m395_1951",
+  "type": "gas_station",
+  "label": "G.TS",
+  "use": "Gasoline tanks (3)",
+  "entries": [
+   "G.T."
+  ],
+  "name": "Gasoline tank",
+  "detail": "Gasoline tank: possible fuel leaks and spills"
+ },
+ {
+  "source": "assets new-orleans m395_1951",
+  "type": "auto_repair",
+  "label": "AUTO REP. · CONC.",
+  "use": "Auto repair",
+  "entries": [
+   "AUTO REP."
+  ],
+  "name": "Auto repair",
+  "detail": "Auto repair shop or garage: oils, solvents and metals"
+ },
+ {
+  "source": "assets new-orleans m395_1951",
+  "type": "gas_station",
+  "label": "FILG. STA · CONC. FL.",
+  "use": "Service station",
+  "entries": [
+   "FILL'G STA.",
+   "CONC. FL."
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets williams m6_1948",
+  "type": "gas_station",
+  "label": "GAS & OIL",
+  "use": "Service station (Gas & Oil)",
+  "entries": [
+   "GAS & OIL"
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets williams m6_1948",
+  "type": "gas_station",
+  "label": "GAS & OIL",
+  "use": "Service station (Gas & Oil)",
+  "entries": [
+   "GAS & OIL"
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets williams m5_1948",
+  "type": "auto_repair",
+  "label": "REP. & STGE GARAGE (30 CARS, IRON POSTS, CONC. FL...)",
+  "use": "Auto repair",
+  "entries": [
+   "CONC. FL."
+  ],
+  "name": "Auto repair",
+  "detail": "Auto repair shop or garage: oils, solvents and metals"
+ },
+ {
+  "source": "assets williams m5_1948",
+  "type": "dry_cleaner",
+  "label": "DRY CLEANING · SOLVENT TK.",
+  "use": "Dry cleaner with solvent tank",
+  "entries": [
+   "DRY CLEAN'G",
+   "SOLVENT TK."
+  ],
+  "name": "Dry cleaner with solvent tank",
+  "detail": "Dry cleaner with a solvent tank: chlorinated solvents such as PCE"
+ },
+ {
+  "source": "assets williams m5_1948",
+  "type": "auto_repair",
+  "label": "AUTO REPAIR",
+  "use": "Auto repair",
+  "entries": [
+   "AUTO REP."
+  ],
+  "name": "Auto repair",
+  "detail": "Auto repair shop or garage: oils, solvents and metals"
+ },
+ {
+  "source": "assets williams m5_1948",
+  "type": "auto_repair",
+  "label": "AUTO SALES & SERVICE",
+  "use": "Auto repair",
+  "entries": [],
+  "name": "Auto repair",
+  "detail": "Auto repair shop or garage: oils, solvents and metals"
+ },
+ {
+  "source": "assets williams m5_1948",
+  "type": "gas_station",
+  "label": "GAS & OIL",
+  "use": "Filling station",
+  "entries": [
+   "GAS & OIL"
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "assets williams m5_1948",
+  "type": "gas_station",
+  "label": "GASO. TK. IN GR'D",
+  "use": "Buried gasoline tank (on the sidewalk, in front of 107 Railroad Ave)",
+  "entries": [
+   "TK. IN GR'D"
+  ],
+  "name": "Underground gasoline tank",
+  "detail": "Underground gasoline tank: possible leaks into the soil and groundwater"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "gas_station",
+  "label": "UNDERGROUND TANK",
+  "use": "",
+  "entries": [
+   "TK. IN GR'D"
+  ],
+  "name": "Underground gasoline tank",
+  "detail": "Underground gasoline tank: possible leaks into the soil and groundwater"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "gas_station",
+  "label": "TK. IN GR'D",
+  "use": "",
+  "entries": [
+   "TK. IN GR'D"
+  ],
+  "name": "Underground gasoline tank",
+  "detail": "Underground gasoline tank: possible leaks into the soil and groundwater"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "gas_station",
+  "label": "GASO. TK.",
+  "use": "",
+  "entries": [],
+  "name": "Underground gasoline tank",
+  "detail": "Underground gasoline tank: possible leaks into the soil and groundwater"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "gas_station",
+  "label": "FUEL TANK",
+  "use": "",
+  "entries": [
+   "FUEL TANK"
+  ],
+  "name": "Fuel tank",
+  "detail": "Engine fuel tank: possible gasoline or oil spills"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "dry_cleaner",
+  "label": "DRY CLEAN'G SOLVENT TK.",
+  "use": "",
+  "entries": [
+   "DRY CLEAN'G",
+   "SOLVENT TK."
+  ],
+  "name": "Dry cleaner with solvent tank",
+  "detail": "Dry cleaner with a solvent tank: chlorinated solvents such as PCE"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "dry_cleaner",
+  "label": "SOLVENT TK. DRY CLEAN'G",
+  "use": "",
+  "entries": [
+   "SOLVENT TK.",
+   "DRY CLEAN'G"
+  ],
+  "name": "Dry cleaner with solvent tank",
+  "detail": "Dry cleaner with a solvent tank: chlorinated solvents such as PCE"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "auto_repair",
+  "label": "SOLVENT TK.",
+  "use": "",
+  "entries": [
+   "SOLVENT TK."
+  ],
+  "name": "Solvent tank",
+  "detail": "Solvent tank: cleaning and degreasing solvents"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "dry_cleaner",
+  "label": "DYE RM.",
+  "use": "",
+  "entries": [
+   "DYE RM."
+  ],
+  "name": "Dye room",
+  "detail": "Textile dye room: dyes and process chemicals, sometimes with metals"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "foundry",
+  "label": "BL. SM.",
+  "use": "",
+  "entries": [
+   "BL. SM."
+  ],
+  "name": "Blacksmith",
+  "detail": "Blacksmith: heavy metals, slag and coal"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "foundry",
+  "label": "MACH. SH.",
+  "use": "",
+  "entries": [
+   "MACH. SH."
+  ],
+  "name": "Machine shop",
+  "detail": "Machine shop: cutting oils, solvents and metals"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "foundry",
+  "label": "MACHINE SH.",
+  "use": "",
+  "entries": [
+   "MACH. SH."
+  ],
+  "name": "Machine shop",
+  "detail": "Machine shop: cutting oils, solvents and metals"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "gas_station",
+  "label": "G.T.",
+  "use": "",
+  "entries": [
+   "G.T."
+  ],
+  "name": "Gasoline tank",
+  "detail": "Gasoline tank: possible fuel leaks and spills"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "gas_station",
+  "label": "G.T.S",
+  "use": "",
+  "entries": [
+   "G.T."
+  ],
+  "name": "Gasoline tank",
+  "detail": "Gasoline tank: possible fuel leaks and spills"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "gas_station",
+  "label": "COLS. G T.",
+  "use": "",
+  "entries": [
+   "COLS.",
+   "G.T."
+  ],
+  "name": "Gasoline tank",
+  "detail": "Gasoline tank: possible fuel leaks and spills"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "auto_repair",
+  "label": "AUTO REP. PAINT'G",
+  "use": "",
+  "entries": [
+   "AUTO REP.",
+   "PAINT'G"
+  ],
+  "name": "Auto repair with painting",
+  "detail": "Auto repair shop with painting: oils, solvents and paints with metals"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "auto_repair",
+  "label": "AUTO REP.",
+  "use": "",
+  "entries": [
+   "AUTO REP."
+  ],
+  "name": "Auto repair",
+  "detail": "Auto repair shop or garage: oils, solvents and metals"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "gas_station",
+  "label": "FILL'G STA.",
+  "use": "",
+  "entries": [
+   "FILL'G STA."
+  ],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "dry_cleaner",
+  "label": "DRY CLEAN'G",
+  "use": "",
+  "entries": [
+   "DRY CLEAN'G"
+  ],
+  "name": "Dry cleaner",
+  "detail": "Dry cleaner: chlorinated solvents such as PCE"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "foundry",
+  "label": "",
+  "use": "Foundry",
+  "entries": [],
+  "name": "Foundry",
+  "detail": "Foundry: heavy metals and slag"
+ },
+ {
+  "source": "synthetic rule",
+  "type": "gas_station",
+  "label": "CONC. F.",
+  "use": "Filling station booth",
+  "entries": [],
+  "name": "Gas station",
+  "detail": "Gas station: possible buried tanks and fuel spills"
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "CONC. FL.",
+  "use": "",
+  "entries": [
+   "CONC. FL."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "C.B.",
+  "use": "",
+  "entries": [
+   "C.B."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "2 C.B. 21'",
+  "use": "",
+  "entries": [
+   "C.B."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "IR. RF.",
+  "use": "",
+  "entries": [
+   "IR. RF."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "I.R. RF.",
+  "use": "",
+  "entries": [
+   "IR. RF."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "SKYLTS.",
+  "use": "",
+  "entries": [
+   "SKYLTS."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "COLS.",
+  "use": "",
+  "entries": [
+   "COLS."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "ELEC. MOTOR",
+  "use": "",
+  "entries": [
+   "ELEC. MOTOR"
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "STEEL TRUSSES",
+  "use": "",
+  "entries": [
+   "STEEL TRUSSES"
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "D. D.",
+  "use": "",
+  "entries": [
+   "D."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "S.",
+  "use": "",
+  "entries": [
+   "S."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "A.",
+  "use": "",
+  "entries": [
+   "A."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "A. 3 CARS",
+  "use": "",
+  "entries": [
+   "A."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "W. HO.",
+  "use": "",
+  "entries": [
+   "W. HO."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "W.H",
+  "use": "",
+  "entries": [
+   "W. HO."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "REST.",
+  "use": "",
+  "entries": [
+   "REST."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "BAKE HO.",
+  "use": "",
+  "entries": [
+   "BAKE HO."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "VAC.",
+  "use": "",
+  "entries": [
+   "VAC."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "DWELLING",
+  "use": "",
+  "entries": []
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "D.S",
+  "use": "",
+  "entries": []
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "ABC D.E",
+  "use": "",
+  "entries": []
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "S  DRY CLEAN'G. CONC. SOLVENT TK FL. 1ST.",
+  "use": "",
+  "entries": [
+   "DRY CLEAN'G",
+   "SOLVENT TK."
+  ]
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "3042-44 D",
+  "use": "",
+  "entries": []
+ },
+ {
+  "source": "synthetic decode",
+  "type": null,
+  "label": "",
+  "use": "",
+  "entries": []
+ }
+]

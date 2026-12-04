@@ -1,0 +1,247 @@
+[
+ {
+  "city": "new-orleans",
+  "case": "c01n_1951",
+  "label": "CONC FL / FILLG STA (1107, 1109, 1101)",
+  "use": "Filling station",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c01n_1951",
+  "label": "4 W.G. SKYLTS / AUTO PAINTG & REP. / CONC. FL. / PILAST'D. WALLS / MSB. RF. STEEL TRUSSES",
+  "use": "Auto repair (painting and repair)",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c01s_1908",
+  "label": "FUEL TANK · GASOLINE ENG.",
+  "use": "Fuel tank of a gasoline engine",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c01s_1951",
+  "label": "Fill'g Sta. / C. Pilast'd Walls 14' / Auto Rep. (blurry)",
+  "use": "Filling station with auto repair shop",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c02s_1951",
+  "label": "AUTO REP.",
+  "use": "Auto repair",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c03n_1951",
+  "label": "C.B. AUTO REP. PAINT SPRAY'G. BLN'T WALLS STEEL TRUSSES IR. RF, CONC. FL. 6 SMALL W.G. SKYLTS",
+  "use": "Auto repair and spray painting",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c03n_1951",
+  "label": "G.T.S",
+  "use": "Gasoline tanks (annex)",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c04s_1951",
+  "label": "DYE RM CONC. HYD-50",
+  "use": "Dye room (hosiery factory)",
+  "risk": "dry_cleaner"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c07n_1951",
+  "label": "AUTO REP. & PAINT'G CONC. FL.",
+  "use": "Auto repair and painting",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c08n_1951",
+  "label": "CONC. F.",
+  "use": "Filling station booth",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c08s_1887",
+  "label": "BL. SM.",
+  "use": "Blacksmith shop",
+  "risk": "foundry"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c09n_1908",
+  "label": "GASOL. ENG. · UNDERGROUND TANK",
+  "use": "Gasoline engine with buried tank",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c11s_1908",
+  "label": "ELEC. MOTOR MACHINE SHOP.",
+  "use": "Machine shop (machine shop)",
+  "risk": "foundry"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c11s_1951",
+  "label": "S  DRY CLEAN'G. CONC. SOLVENT TK FL. 1ST. (3042-44)",
+  "use": "Dry cleaner with store",
+  "risk": "dry_cleaner"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c11s_1951",
+  "label": "FILLG STA. CONC. FL. C.B.? (3060)",
+  "use": "Filling station (block building)",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c11s_1951",
+  "label": "1  FILLG STA.",
+  "use": "Filling station (rear / office)",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c13n_1951",
+  "label": "AUTO REP. PAINT SPRAY'G",
+  "use": "Auto repair",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c13n_1951",
+  "label": "COLS. I.R. GT. 12'",
+  "use": "Shed with gasoline tank",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c13n_1951",
+  "label": "FILL'G. STA.",
+  "use": "Filling station",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c13s_1951",
+  "label": "AUTO REP. & PAINTG. / TILE IR. RF. / SMALL SKYLTS / CONC. FL.",
+  "use": "Auto repair",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c13s_1951",
+  "label": "SOLVENT TK.",
+  "use": "Unlabeled annex",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c13s_1951",
+  "label": "FILLING STA. CONC FL",
+  "use": "Filling station",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "c14n_1951",
+  "label": "FILLG. STA. CONC. FL. 1ST (3201)",
+  "use": "Filling station",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "m395_1951",
+  "label": "FILL'G STA. · CONC. FL.",
+  "use": "Service station",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "m395_1951",
+  "label": "G.TS",
+  "use": "Gasoline tanks (3)",
+  "risk": "gas_station"
+ },
+ {
+  "city": "new-orleans",
+  "case": "m395_1951",
+  "label": "AUTO REP. · CONC.",
+  "use": "Auto repair",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "new-orleans",
+  "case": "m395_1951",
+  "label": "FILG. STA · CONC. FL.",
+  "use": "Service station",
+  "risk": "gas_station"
+ },
+ {
+  "city": "williams",
+  "case": "m6_1948",
+  "label": "GAS & OIL",
+  "use": "Service station (Gas & Oil)",
+  "risk": "gas_station"
+ },
+ {
+  "city": "williams",
+  "case": "m6_1948",
+  "label": "GAS & OIL",
+  "use": "Service station (Gas & Oil)",
+  "risk": "gas_station"
+ },
+ {
+  "city": "williams",
+  "case": "m5_1948",
+  "label": "REP. & STGE GARAGE (30 CARS, IRON POSTS, CONC. FL...)",
+  "use": "Auto repair",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "williams",
+  "case": "m5_1948",
+  "label": "DRY CLEANING · SOLVENT TK.",
+  "use": "Dry cleaner with solvent tank",
+  "risk": "dry_cleaner"
+ },
+ {
+  "city": "williams",
+  "case": "m5_1948",
+  "label": "AUTO REPAIR",
+  "use": "Auto repair",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "williams",
+  "case": "m5_1948",
+  "label": "AUTO SALES & SERVICE",
+  "use": "Auto repair",
+  "risk": "auto_repair"
+ },
+ {
+  "city": "williams",
+  "case": "m5_1948",
+  "label": "GAS & OIL",
+  "use": "Filling station",
+  "risk": "gas_station"
+ },
+ {
+  "city": "williams",
+  "case": "m5_1948",
+  "label": "GASO. TK. IN GR'D",
+  "use": "Buried gasoline tank (on the sidewalk, in front of 107 Railroad Ave)",
+  "risk": "gas_station"
+ }
+]
