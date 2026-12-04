@@ -1,10 +1,9 @@
 // Serves data/ at /data/ in dev and preview, and copies the allowlist into dist/data/ on build.
-// Full crops (sheets/<block>_<year>.jpg) come from assets/<city>/sheets/ (approved deviation 4).
+// The 3D viewer uses sheets/<block>_<year>_3d.jpg, a 1,600 px version of each crop written by the pipeline.
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Plugin } from 'vite';
 
-const FULL_CROP = /^([a-z0-9-]+)\/sheets\/([a-z0-9]+_\d{4})\.jpg$/;
 const ALLOW = [
   /^cities\.json$/,
   /^[a-z0-9-]+\/(lots|coverage|verification|pipeline_check)\.json$/,
@@ -21,11 +20,6 @@ const TYPES: Record<string, string> = {
 
 function resolveFile(root: string, rel: string): string | null {
   if (rel.includes('..')) return null;
-  const crop = FULL_CROP.exec(rel);
-  if (crop) {
-    const p = path.join(root, 'assets', crop[1], 'sheets', `${crop[2]}.jpg`);
-    return fs.existsSync(p) ? p : null;
-  }
   if (!ALLOW.some((re) => re.test(rel))) return null;
   const p = path.join(root, 'data', rel);
   return fs.existsSync(p) && fs.statSync(p).isFile() ? p : null;
@@ -80,14 +74,6 @@ export default function dataPlugin(): Plugin {
       const dataDir = path.join(root, 'data');
       for (const rel of walk(dataDir)) {
         if (ALLOW.some((re) => re.test(rel))) copy(path.join(dataDir, rel), rel);
-      }
-      const assetsDir = path.join(root, 'assets');
-      for (const city of fs.readdirSync(assetsDir)) {
-        const sheets = path.join(assetsDir, city, 'sheets');
-        if (!fs.existsSync(sheets)) continue;
-        for (const f of fs.readdirSync(sheets)) {
-          if (/^[a-z0-9]+_\d{4}\.jpg$/.test(f)) copy(path.join(sheets, f), `${city}/sheets/${f}`);
-        }
       }
     },
   };

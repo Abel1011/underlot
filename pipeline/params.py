@@ -128,6 +128,9 @@ ACID_BGR = (0x2F, 0xE6, 0xC8)      # #c8e62f
 # --- step 8, images
 WEB_LONG_SIDE_PX = 1400
 WEB_QUALITY = 74
+# The 3D viewer's version of each crop: sharp enough to read the labels up close, small enough to publish.
+VIEWER_LONG_SIDE_PX = 1600
+VIEWER_QUALITY = 72
 LINES_STROKE_BGR = (0xD3, 0xE1, 0xE8)   # #e8e1d3
 LINES_ALPHA_GAIN = 1.3
 

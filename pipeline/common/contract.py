@@ -1,8 +1,8 @@
 """Validators for the app data contract (BRIEF.md section 5). Hand-written, no schema library.
 
 `validate_lots(doc, city_dir, assets_dir)` returns a list of problems, each as "path: message".
-Paths inside lots.json are relative to the city folder (data/<city>/). The full crop (`image`) is the exception:
-the build supplies it from assets/<city>/sheets/, so it is checked there.
+Paths inside lots.json are relative to the city folder (data/<city>/), including `image`, the 3D viewer's
+1,600 px version of each crop.
 """
 from __future__ import annotations
 
@@ -89,13 +89,9 @@ def validate_lots(doc: dict, city_dir: Path | None = None, assets_dir: Path | No
         if not _ring(s["block_m"], 3):
             p.add(f"{at}.block_m", "must be a polygon")
         if city_dir is not None:
-            for k in ("image_web", "image_lines"):
+            for k in ("image", "image_web", "image_lines"):
                 if not (city_dir / s[k]).is_file():
                     p.add(f"{at}.{k}", f"file {s[k]} does not exist")
-        if assets_dir is not None:
-            full = assets_dir / "sheets" / Path(s["image"]).name
-            if not full.is_file():
-                p.add(f"{at}.image", f"full crop {full.name} does not exist in assets")
 
     ids = set()
     for i, b in enumerate(doc["buildings"]):

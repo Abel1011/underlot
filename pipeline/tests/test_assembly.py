@@ -140,7 +140,7 @@ def test_lots_json_follows_the_contract_and_the_files_exist(root):
     ok = run(root, "common.contract", "--city", "fx")
     assert "0 problem(s)" in ok.stdout
     s = lots["sheets"]["b1_1900"]
-    assert s["image"] == "sheets/b1_1900.jpg" and not (root / "data" / "fx" / "sheets" / "b1_1900.jpg").exists()   # the full crop is not copied
+    assert s["image"] == "sheets/b1_1900_3d.jpg" and not (root / "data" / "fx" / "sheets" / "b1_1900.jpg").exists()   # the 3D version, not the full crop
     assert s["crop_size"] == [1500, 1300] and len(s["corners_m"]) == 4 and len(s["block_m"]) == 4
     broken = json.loads(json.dumps(lots))
     broken["buildings"][0]["material"] = "glass"

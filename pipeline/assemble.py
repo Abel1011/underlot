@@ -25,7 +25,7 @@ from .common import geo
 from .common.key import describe_risk
 
 NO_OUTLINE_SUFFIX = " (no color outline: open area)"
-SHEET_IMAGE = "sheets/{key}.jpg"          # the full crop: supplied by the build from assets/ (not stored in data/)
+SHEET_IMAGE = "sheets/{key}_3d.jpg"       # the 3D viewer's version of the crop, 1,600 px on the long side (step 8)
 
 
 # ====================================================================== helpers

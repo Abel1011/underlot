@@ -2,10 +2,10 @@
 
     python -m pipeline.images --city new-orleans [--only c11s,c14n]
 
-For each sheet of data/<city>/lots.json: the web version (1,400 px, JPEG 74) and the line drawing (PNG).
+For each sheet of data/<city>/lots.json: the web version (1,400 px, JPEG 74), the 3D viewer's version (1,600 px,
+JPEG 72) and the line drawing (PNG).
 For each risk: a crop of the sheet with its outline (an 80 px box for a point), 90 px margin, a 6 px ink line
-with a 3 px acid line inside, at most 520 px per side, JPEG 88. The full crop is not copied: the build takes
-it from assets/ (approved deviation 4).
+with a 3 px acid line inside, at most 520 px per side, JPEG 88. The full crop stays in assets/ (approved deviation 4).
 """
 from __future__ import annotations
 
@@ -17,9 +17,9 @@ from . import trace as T
 from .common import city as C
 
 
-def web_version(img: np.ndarray) -> np.ndarray:
+def web_version(img: np.ndarray, long_side: int = P.WEB_LONG_SIDE_PX) -> np.ndarray:
     h, w = img.shape[:2]
-    s = P.WEB_LONG_SIDE_PX / max(h, w)
+    s = long_side / max(h, w)
     if s >= 1:
         return img
     return cv2.resize(img, (round(w * s), round(h * s)), interpolation=cv2.INTER_AREA)
@@ -79,6 +79,7 @@ def _images_worker(city_id: str, key: str) -> str:
     img = cv2.imread(str(city.crop_path(case)), cv2.IMREAD_COLOR)
     sh = lots["sheets"][key]
     write_jpeg(city.data / sh["image_web"], web_version(img), P.WEB_QUALITY)
+    write_jpeg(city.data / sh["image"], web_version(img, P.VIEWER_LONG_SIDE_PX), P.VIEWER_QUALITY)
     lines = line_drawing(img)
     (city.data / sh["image_lines"]).parent.mkdir(parents=True, exist_ok=True)
     cv2.imwrite(str(city.data / sh["image_lines"]), lines, [cv2.IMWRITE_PNG_COMPRESSION, 9])
