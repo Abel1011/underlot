@@ -26,5 +26,5 @@
   - **Property 5: Other blocks keep their polygon**
   - _Requirements: 2.3, 3.1, 3.2, 3.3_
 
-- [ ] 5. Rerun the layer audit on `c07n`, `c07s`, `m395` and `m368`
-  - Not run in this round (see `reports/handoff-03.md`). Left for the layer audit that closes spec 04.
+- [x] 5. Rerun the layer audit on `c07n`, `c07s`, `m395` and `m368`
+  - Done in the closing audit of spec 04, on the running app at 1951: the sheets and block outlines sit on their blocks and on Franklin Ave, and a point in the crossing reads "Outside the read area".
