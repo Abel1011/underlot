@@ -1,0 +1,1315 @@
+{
+  "case": "c14n_1896",
+  "reader": "Claude Sonnet",
+  "source": "data",
+  "path": "data/new-orleans/readings/c14n_1896.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "data",
+      "point_px": [
+        735,
+        590
+      ],
+      "label": "1½ D.",
+      "use": "Dwelling",
+      "floors": 1.5,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "address": "1129",
+      "material_label_dropped": null
+    },
+    {
+      "index": 1,
+      "source": "data",
+      "point_px": [
+        1030,
+        567
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 2,
+      "source": "data",
+      "point_px": [
+        1110,
+        563
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 3,
+      "source": "data",
+      "point_px": [
+        1218,
+        567
+      ],
+      "label": "2",
+      "use": "Unlabeled",
+      "floors": 2,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 4,
+      "source": "data",
+      "point_px": [
+        1315,
+        625
+      ],
+      "label": "1 D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "address": "3214",
+      "material_label_dropped": null
+    },
+    {
+      "index": 5,
+      "source": "data",
+      "point_px": [
+        1318,
+        937
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 6,
+      "source": "data",
+      "point_px": [
+        720,
+        830
+      ],
+      "label": "1½ D.",
+      "use": "Dwelling",
+      "floors": 1.5,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "address": "1127",
+      "material_label_dropped": null
+    },
+    {
+      "index": 7,
+      "source": "data",
+      "point_px": [
+        943,
+        887
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 8,
+      "source": "data",
+      "point_px": [
+        1392,
+        635
+      ],
+      "label": "1 D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "3216",
+      "material_label_dropped": null
+    },
+    {
+      "index": 9,
+      "source": "data",
+      "point_px": [
+        1491,
+        630
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 10,
+      "source": "data",
+      "point_px": [
+        1491,
+        737
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 11,
+      "source": "data",
+      "point_px": [
+        1491,
+        927
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 12,
+      "source": "data",
+      "point_px": [
+        1499,
+        1077
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 13,
+      "source": "data",
+      "point_px": [
+        1491,
+        1292
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 14,
+      "source": "data",
+      "point_px": [
+        1809,
+        563
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 15,
+      "source": "data",
+      "point_px": [
+        2049,
+        590
+      ],
+      "label": "1 D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "address": "1130",
+      "material_label_dropped": null
+    },
+    {
+      "index": 16,
+      "source": "data",
+      "point_px": [
+        1841,
+        753
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 17,
+      "source": "data",
+      "point_px": [
+        2054,
+        770
+      ],
+      "label": "1 D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "address": "1126",
+      "material_label_dropped": null
+    },
+    {
+      "index": 18,
+      "source": "data",
+      "point_px": [
+        2054,
+        845
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": null,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "1124",
+      "material_label_dropped": null
+    },
+    {
+      "index": 19,
+      "source": "data",
+      "point_px": [
+        1841,
+        950
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 20,
+      "source": "data",
+      "point_px": [
+        2049,
+        975
+      ],
+      "label": "1 D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "1120",
+      "material_label_dropped": null
+    },
+    {
+      "index": 21,
+      "source": "data",
+      "point_px": [
+        2409,
+        583
+      ],
+      "label": "1½ D.",
+      "use": "Dwelling",
+      "floors": 1.5,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "address": "1131",
+      "material_label_dropped": null
+    },
+    {
+      "index": 22,
+      "source": "data",
+      "point_px": [
+        2432,
+        677
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": null,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "1129",
+      "material_label_dropped": null
+    },
+    {
+      "index": 23,
+      "source": "data",
+      "point_px": [
+        735,
+        1150
+      ],
+      "label": "1 D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "address": "1119",
+      "material_label_dropped": null
+    },
+    {
+      "index": 24,
+      "source": "data",
+      "point_px": [
+        1027,
+        1140
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 25,
+      "source": "data",
+      "point_px": [
+        740,
+        1250
+      ],
+      "label": "1½ D.",
+      "use": "Dwelling",
+      "floors": 1.5,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "address": "1117",
+      "material_label_dropped": null
+    },
+    {
+      "index": 26,
+      "source": "data",
+      "point_px": [
+        752,
+        1325
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": null,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "address": "1115",
+      "material_label_dropped": null
+    },
+    {
+      "index": 27,
+      "source": "data",
+      "point_px": [
+        985,
+        1242
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 28,
+      "source": "data",
+      "point_px": [
+        1135,
+        1322
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 29,
+      "source": "data",
+      "point_px": [
+        1225,
+        1419
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 30,
+      "source": "data",
+      "point_px": [
+        1225,
+        1082
+      ],
+      "label": "1½",
+      "use": "Unlabeled",
+      "floors": 1.5,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 31,
+      "source": "data",
+      "point_px": [
+        1287,
+        1097
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 32,
+      "source": "data",
+      "point_px": [
+        1290,
+        1154
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 33,
+      "source": "data",
+      "point_px": [
+        1382,
+        1154
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 34,
+      "source": "data",
+      "point_px": [
+        716,
+        1427
+      ],
+      "label": "1½",
+      "use": "Unlabeled",
+      "floors": 1.5,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "address": "1113",
+      "material_label_dropped": null
+    },
+    {
+      "index": 35,
+      "source": "data",
+      "point_px": [
+        752,
+        1520
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": null,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "1111",
+      "material_label_dropped": null
+    },
+    {
+      "index": 36,
+      "source": "data",
+      "point_px": [
+        987,
+        1492
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 37,
+      "source": "data",
+      "point_px": [
+        1168,
+        1522
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 38,
+      "source": "data",
+      "point_px": [
+        1168,
+        1625
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 39,
+      "source": "data",
+      "point_px": [
+        1168,
+        1830
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 40,
+      "source": "data",
+      "point_px": [
+        1260,
+        1677
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 41,
+      "source": "data",
+      "point_px": [
+        730,
+        1727
+      ],
+      "label": "1 D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "1107",
+      "material_label_dropped": null
+    },
+    {
+      "index": 42,
+      "source": "data",
+      "point_px": [
+        810,
+        1829
+      ],
+      "label": "1½ S. & Sal.",
+      "use": "Store and saloon",
+      "floors": 1.5,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "address": "1101-3",
+      "material_label_dropped": null
+    },
+    {
+      "index": 43,
+      "source": "data",
+      "point_px": [
+        962,
+        1834
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 44,
+      "source": "data",
+      "point_px": [
+        1035,
+        1834
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": false,
+      "material_label_dropped": null
+    },
+    {
+      "index": 45,
+      "source": "data",
+      "point_px": [
+        1262,
+        1916
+      ],
+      "label": "D. 1",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "address": "3213-15",
+      "material_label_dropped": null
+    },
+    {
+      "index": 46,
+      "source": "data",
+      "point_px": [
+        1330,
+        1916
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": null,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "3213-15",
+      "material_label_dropped": null
+    },
+    {
+      "index": 47,
+      "source": "data",
+      "point_px": [
+        1439,
+        1914
+      ],
+      "label": "D. 1",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "address": "3217-19",
+      "material_label_dropped": null
+    },
+    {
+      "index": 48,
+      "source": "data",
+      "point_px": [
+        1514,
+        1914
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": null,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "3217-19",
+      "material_label_dropped": null
+    },
+    {
+      "index": 49,
+      "source": "data",
+      "point_px": [
+        1619,
+        1896
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 50,
+      "source": "data",
+      "point_px": [
+        1674,
+        1934
+      ],
+      "label": "S. 1",
+      "use": "Store",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "address": "3223",
+      "material_label_dropped": null
+    },
+    {
+      "index": 51,
+      "source": "data",
+      "point_px": [
+        1804,
+        1922
+      ],
+      "label": "D. 1",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "3225",
+      "material_label_dropped": null
+    },
+    {
+      "index": 52,
+      "source": "data",
+      "point_px": [
+        1979,
+        1926
+      ],
+      "label": "D. 1",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "address": "3229",
+      "material_label_dropped": null
+    },
+    {
+      "index": 53,
+      "source": "data",
+      "point_px": [
+        2056,
+        1924
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": null,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "3231",
+      "material_label_dropped": null
+    },
+    {
+      "index": 54,
+      "source": "data",
+      "point_px": [
+        1747,
+        1092
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 55,
+      "source": "data",
+      "point_px": [
+        2044,
+        1112
+      ],
+      "label": "1 D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": null,
+      "risk": null,
+      "sure": true,
+      "address": "1118",
+      "material_label_dropped": null
+    },
+    {
+      "index": 56,
+      "source": "data",
+      "point_px": [
+        2031,
+        1202
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": null,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "1116",
+      "material_label_dropped": null
+    },
+    {
+      "index": 57,
+      "source": "data",
+      "point_px": [
+        1747,
+        1309
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 58,
+      "source": "data",
+      "point_px": [
+        2044,
+        1327
+      ],
+      "label": "1 D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "address": "1114",
+      "material_label_dropped": null
+    },
+    {
+      "index": 59,
+      "source": "data",
+      "point_px": [
+        1584,
+        1440
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 60,
+      "source": "data",
+      "point_px": [
+        1591,
+        1490
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 61,
+      "source": "data",
+      "point_px": [
+        1699,
+        1562
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 62,
+      "source": "data",
+      "point_px": [
+        1689,
+        1730
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 63,
+      "source": "data",
+      "point_px": [
+        1766,
+        1702
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 64,
+      "source": "data",
+      "point_px": [
+        1956,
+        1699
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "x",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 65,
+      "source": "data",
+      "point_px": [
+        1419,
+        1752
+      ],
+      "label": "1",
+      "use": "Unlabeled",
+      "floors": 1,
+      "height_ft": null,
+      "color": "yellow",
+      "material": "frame",
+      "roof": "o",
+      "risk": null,
+      "sure": true,
+      "material_label_dropped": null
+    },
+    {
+      "index": 66,
+      "source": "data",
+      "point_px": [
+        2294,
+        2322
+      ],
+      "label": "N.O. & S. R.",
+      "use": "Railroad",
+      "floors": null,
+      "height_ft": null,
+      "color": null,
+      "material": null,
+      "roof": null,
+      "risk": null,
+      "sure": false,
+      "material_label_dropped": null
+    }
+  ],
+  "street_width_labels": [
+    {
+      "text": "49'",
+      "point_px": [
+        725,
+        370
+      ]
+    },
+    {
+      "text": "12'",
+      "point_px": [
+        822,
+        737
+      ]
+    },
+    {
+      "text": "25'",
+      "point_px": [
+        835,
+        1030
+      ]
+    },
+    {
+      "text": "12'",
+      "point_px": [
+        1844,
+        685
+      ]
+    },
+    {
+      "text": "20'",
+      "point_px": [
+        820,
+        1632
+      ]
+    },
+    {
+      "text": "51'",
+      "point_px": [
+        1984,
+        1542
+      ]
+    },
+    {
+      "text": "17'",
+      "point_px": [
+        1110,
+        1882
+      ]
+    },
+    {
+      "text": "48'",
+      "point_px": [
+        550,
+        1939
+      ]
+    },
+    {
+      "text": "42'",
+      "point_px": [
+        2231,
+        1959
+      ]
+    },
+    {
+      "text": "128'",
+      "point_px": [
+        715,
+        2354
+      ]
+    }
+  ],
+  "mapped": []
+}

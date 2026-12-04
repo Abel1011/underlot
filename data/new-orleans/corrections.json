@@ -1,0 +1,24 @@
+{
+ "note": "Risk review of the new readings of the test blocks c11s and c14n on the sheet crops: changes applied on top of the readings, after the corrections of assets/new-orleans/corrections.json.",
+ "risk_review": {
+  "test_blocks_new_readings": {
+   "reader": "Claude Sonnet",
+   "proposed": 4,
+   "correct": 3
+  }
+ },
+ "changes": [
+  {
+   "case": "c14n_1951",
+   "label_starts_with": "FILL'G STA.",
+   "set": {
+    "point_px": [
+     800,
+     1880
+    ]
+   },
+   "reason": "The point sat on the words CONC. FL. in the open drive beside the station, about 35 px left of the one-story yellow station building that carries STA. and the floor number 1 (crop x 745 to 835, y 1841 to 1916); moved onto that building; reviewed on the sheet."
+  }
+ ],
+ "risk_points": []
+}

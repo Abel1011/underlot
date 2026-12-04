@@ -1,0 +1,57 @@
+{
+  "case": "c11s_1893",
+  "sides": {
+    "x0": {
+      "street": "Montegut St",
+      "typical_ft": 50.0,
+      "edge_px": 633.0,
+      "facing_px": 351.0,
+      "center_px": 492.0,
+      "measured_ft": 45.6,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Clouet St",
+      "typical_ft": 50.0,
+      "edge_px": 3936.5,
+      "facing_px": 4222.5,
+      "center_px": 4079.5,
+      "measured_ft": 46.2,
+      "labeled_ft": 128.0,
+      "labeled_from": "label on the sheet",
+      "delta_pct": -63.9,
+      "status": "in doubt",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 865.0,
+      "facing_px": 457.5,
+      "center_px": 469.2,
+      "measured_ft": null,
+      "labeled_ft": 134.0,
+      "labeled_from": "label on the sheet",
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 3290.5,
+      "facing_px": 3569.0,
+      "center_px": 3429.8,
+      "measured_ft": 45.0,
+      "labeled_ft": 115.0,
+      "labeled_from": "label on the sheet",
+      "delta_pct": -60.8,
+      "status": "in doubt",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

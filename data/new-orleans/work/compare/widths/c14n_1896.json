@@ -1,0 +1,57 @@
+{
+  "case": "c14n_1896",
+  "sides": {
+    "x0": {
+      "street": "Louisa St",
+      "typical_ft": 50.0,
+      "edge_px": 689.5,
+      "facing_px": 395.5,
+      "center_px": 542.5,
+      "measured_ft": 47.8,
+      "labeled_ft": 48.0,
+      "labeled_from": "label on the sheet",
+      "delta_pct": -0.3,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Piety St",
+      "typical_ft": 50.0,
+      "edge_px": 2107.0,
+      "facing_px": 2365.5,
+      "center_px": 2236.2,
+      "measured_ft": 42.1,
+      "labeled_ft": 42.0,
+      "labeled_from": "label on the sheet",
+      "delta_pct": 0.1,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 539.5,
+      "facing_px": 244.0,
+      "center_px": 391.8,
+      "measured_ft": 48.1,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "delta_pct": -1.9,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 1975.5,
+      "facing_px": 2340.5,
+      "center_px": 2368.8,
+      "measured_ft": null,
+      "labeled_ft": 128.0,
+      "labeled_from": "label on the sheet",
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}
