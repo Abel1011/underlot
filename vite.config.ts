@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite';
 import { resolve } from 'node:path';
-import dataPlugin from './vite-plugins/data';
+import dataPlugin from './vite-plugins/data.ts';
 
 export default defineConfig({
   plugins: [dataPlugin()],
@@ -9,10 +9,10 @@ export default defineConfig({
     chunkSizeWarningLimit: 800,
     rollupOptions: {
       input: {
-        index: resolve(__dirname, 'index.html'),
-        viewer: resolve(__dirname, 'viewer.html'),
-        report: resolve(__dirname, 'report.html'),
-        verify: resolve(__dirname, 'verify.html'),
+        index: resolve(import.meta.dirname, 'index.html'),
+        viewer: resolve(import.meta.dirname, 'viewer.html'),
+        report: resolve(import.meta.dirname, 'report.html'),
+        verify: resolve(import.meta.dirname, 'verify.html'),
       },
     },
   },
