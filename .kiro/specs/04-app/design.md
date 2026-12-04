@@ -104,6 +104,50 @@ Scene objects follow section 8.3. Specifics:
 
 Helpers (`e2e/helpers.ts`): `routeLocal(page)` (tiles, Nominatim, forbids other external requests), `clean(page)` (collects console errors, page errors, failed requests and asserts none), `lotUrl(city, lon, lat)`, and functions that read `data/*/lots.json` from disk to choose places (a risk building's centroid, a point N meters from it along a street, a building with a given number on one side).
 
+## Correctness properties
+
+Each property holds for every input the app can receive and is checked through the pages in a real browser, with places taken from the built data. Task numbers in `tasks.md` name the property each test covers.
+
+### Property 1: Decoding order
+*For any* risk label in the data, the decode chain on the card and in the report lists each matching key entry once, in the order of its first match in the label, and a label that matches no entry shows no chain.
+**Validates: Requirements 2.2, 2.5, 7.5, 9.3**
+
+### Property 2: One risk name everywhere
+*For any* risk in the data, the name shown in the card, the report and the 3D panel equals the `risk.name` written by the pipeline.
+**Validates: Requirements 2.3, 9.5, 14.1**
+
+### Property 3: Distance never strengthens the relation
+*For any* risk and any sequence of points moving away from it, the relation shown goes through on site, adjoining, nearby, in the area and none at the thresholds of section 7, and never becomes stronger as the distance grows.
+**Validates: Requirements 3.2, 14.1**
+
+### Property 4: The verdict agrees with the record
+*For any* lot, the stamp is "Risk on site" exactly when the record lists a risk on the lot, and the stamp, the lot chip, the headline and the report show the same verdict.
+**Validates: Requirements 3.4, 4.3, 9.5, 14.1, 14.2**
+
+### Property 5: House numbers keep their side of the street
+*For any* house number written on a building label of 1908 or later, a search that starts with that number places the lot on the side of the street with that number's parity.
+**Validates: Requirements 5.6, 5.7, 14.1**
+
+### Property 6: One view, named by the URL
+*For any* sequence of searches, map clicks inside and outside the blocks, year changes, view changes, Back, Forward and reloads, exactly one view is visible, the hash names it, and the query holds the lot shown.
+**Validates: Requirements 4.4, 4.5, 4.6, 14.2**
+
+### Property 7: Back restores the previous state
+*For any* such sequence, Back shows the view and the lot of the previous history entry, and Forward followed by Back returns to the same view and lot.
+**Validates: Requirements 4.4, 14.2**
+
+### Property 8: The latest action wins
+*For any* overlapping searches, examples and map clicks, including one made during the reveal, the search box, the URL and the card show the latest one, and a running reveal ends at once.
+**Validates: Requirements 5.2, 5.8, 6.8, 12.5**
+
+### Property 9: Clean and local
+*For any* action sequence, the console shows no error, uncaught exception or failed request, and every request stays on the site or on the routed fixtures.
+**Validates: Requirements 1.3, 1.6, 14.2**
+
+### Property 10: Verification answers persist
+*For any* set of answers on the verification page, a reload restores them, and the download holds them in the format of `assets/<city>/verification.json` plus `seed` and the random-building answers.
+**Validates: Requirements 11.4, 11.5**
+
 ## Performance and size
 
 - `lots.json` of New Orleans (about 8,400 buildings with outlines and history) is the largest file. Measure its size raw and gzipped in spec 03. If its parse or transfer is a problem on a mid-range Android phone (target: card ready within 3 s on a throttled "Fast 4G" run in Playwright), report it and propose splitting per block. Do not split before measuring.

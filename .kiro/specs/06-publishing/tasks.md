@@ -2,6 +2,8 @@
 
 Starts only after the user has reviewed spec 04's results and asks for spec 06. Anything on Netlify's side (login, site creation, deploys) needs the user. Nothing secret goes into the repository. One logical change per commit.
 
+Mark each task `[x]` as soon as it is done. A task that is left undone keeps its box open with one line under it saying why.
+
 - [ ] 1. Write the site configuration
   - Look up the current Netlify `netlify.toml` header syntax with context7 or the Netlify docs. Write `netlify.toml` as in the design, with the CSP as report-only, and add `.netlify/` to `.gitignore`.
   - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5, 4.4_

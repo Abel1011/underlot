@@ -2,6 +2,8 @@
 
 Starts only after the user has reviewed spec 03's results and asks for spec 04. Look up current Leaflet, three.js, Vite and Playwright APIs with the context7 server before using them. Run the relevant tests before each commit. One logical change per commit.
 
+Mark each task `[x]` as soon as it is done. A task that is left undone keeps its box open with one line under it saying why.
+
 ## Stage 0: foundation
 
 - [ ] 1. Set up the app project
@@ -41,7 +43,20 @@ Starts only after the user has reviewed spec 03's results and asks for spec 04. 
   - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8_
 
 - [ ] 7. Write the fast tests of stage A
-  - Decoding for one risk of each type, verdict agreement for each example, the distance walk, house-number parity, the "Empty lot" row. Run `npm test`.
+  - [ ] 7.1 Decoding for one risk of each type, and a label with no key entry.
+    - **Property 1: Decoding order**
+    - **Validates: Requirements 2.2, 2.5, 7.5**
+  - [ ] 7.2 Verdict agreement for each example.
+    - **Property 4: The verdict agrees with the record**
+    - **Validates: Requirements 3.4, 4.3, 14.1**
+  - [ ] 7.3 The distance walk away from a risk.
+    - **Property 3: Distance never strengthens the relation**
+    - **Validates: Requirements 3.2, 14.1**
+  - [ ] 7.4 House-number parity.
+    - **Property 5: House numbers keep their side of the street**
+    - **Validates: Requirements 5.6, 5.7, 14.1**
+  - [ ] 7.5 The "Empty lot" row of the point example. Run `npm test`.
+    - _Requirements: 3.7, 14.1, 14.4_
   - Commit. Tell the user the Behavior tests hook can now be turned on.
   - _Requirements: 14.1, 14.4, 2.3_
 
@@ -70,7 +85,18 @@ Starts only after the user has reviewed spec 03's results and asks for spec 04. 
   - _Requirements: 11.1, 11.2, 11.3, 11.4, 11.5_
 
 - [ ] 13. Write the tests of stage B
-  - The same risk name in the card, the report and the 3D panel; the report agrees with the card for each example; the embedded views; About figures against the data; verification answers persist across a reload and download in the right format.
+  - [ ] 13.1 The same risk name in the card, the report and the 3D panel, for every risk of each example lot.
+    - **Property 2: One risk name everywhere**
+    - **Validates: Requirements 2.3, 9.5, 14.1**
+  - [ ] 13.2 The report agrees with the card for each example, and the decode chain in the report.
+    - **Property 4: The verdict agrees with the record**
+    - **Property 1: Decoding order**
+    - **Validates: Requirements 9.3, 9.5**
+  - [ ] 13.3 The embedded views, and About figures against the data.
+    - _Requirements: 8.9, 9.8, 10.2_
+  - [ ] 13.4 Verification answers persist across a reload and download in the right format.
+    - **Property 10: Verification answers persist**
+    - **Validates: Requirements 11.4, 11.5**
   - _Requirements: 14.1, 9.5, 10.2_
 
 - [ ] 14. Checkpoint for stage B
@@ -87,7 +113,22 @@ Starts only after the user has reviewed spec 03's results and asks for spec 04. 
   - _Requirements: 13.1, 13.2, 13.3, 13.4, 13.5_
 
 - [ ] 17. Write the property tests
-  - fast-check action sequences with the checks of 11.1 and a printed seed. Include a search during the reveal, Back after Forward, and reload on every view. Run with 3 different seeds and fix what they find.
+  - fast-check action sequences with a printed seed. Include a search during the reveal, Back after Forward, and reload on every view. Run with 3 different seeds and fix what they find.
+  - [ ] 17.1 After each action: one view visible, named by the hash, with the lot in the query.
+    - **Property 6: One view, named by the URL**
+    - **Validates: Requirements 4.4, 4.5, 4.6, 14.2**
+  - [ ] 17.2 Back and Forward restore the view and the lot.
+    - **Property 7: Back restores the previous state**
+    - **Validates: Requirements 4.4, 14.2**
+  - [ ] 17.3 Overlapping searches, examples and clicks, one during the reveal.
+    - **Property 8: The latest action wins**
+    - **Validates: Requirements 5.2, 5.8, 6.8, 12.5**
+  - [ ] 17.4 Stamp, chip, headline and record agree after each action.
+    - **Property 4: The verdict agrees with the record**
+    - **Validates: Requirements 14.2**
+  - [ ] 17.5 Clean console and local requests across every sequence.
+    - **Property 9: Clean and local**
+    - **Validates: Requirements 1.3, 1.6, 14.2**
   - _Requirements: 14.2_
 
 - [ ] 18. Write the full scenarios
