@@ -17,7 +17,7 @@ Mark each task `[x]` as soon as it is done. A task that is left undone keeps its
   - `scripts/verify-deploy.mjs`, and `E2E_BASE_URL` support in `playwright.config.ts`. Run the script against a local `vite preview` and fix what it shows (headers do not exist locally, so the header checks are skipped when the URL is `localhost`).
   - _Requirements: 5.2, 5.3, 5.4_
 
-- [ ] 4. Run the gate
+- [x] 4. Run the gate
   - Run `npm run test:py`, `npm test`, `npm run test:e2e` and `npm run check:data` on a clean working tree, then build. If any fails, stop.
   - Show the user any finding still open in `reports/layers-04.md` or `reports/qa-04.md`.
   - _Requirements: 3.1, 3.2_
