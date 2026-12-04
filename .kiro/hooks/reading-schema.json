@@ -1,0 +1,17 @@
+{
+    "version": "v1",
+    "hooks": [
+        {
+            "name": "Reading schema",
+            "description": "After a readings file in data/<city>/readings/ is saved: validate the readings against the schema of BRIEF.md section 3 (known case, points inside the crop, allowed risks, field types). Exit 1 hands the list of problems back to the agent; after 3 failures in a row it reports them for a person to look at. Its own time limit (45 s, below the hook timeout) ends the whole process tree, so no test runner, server or browser is left running.",
+            "trigger": "PostFileSave",
+            "matcher": "(^|[\\\\/])data[\\\\/][^\\\\/]+[\\\\/]readings[\\\\/][^\\\\/]+\\.json$",
+            "action": {
+                "type": "command",
+                "command": "node .kiro/hooks/scripts/run-on-change.mjs reading-schema --watch data --timeout 45 -- node .kiro/hooks/scripts/check-readings.mjs"
+            },
+            "timeout": 60,
+            "enabled": true
+        }
+    ]
+}

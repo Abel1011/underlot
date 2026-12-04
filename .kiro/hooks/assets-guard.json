@@ -1,0 +1,17 @@
+{
+    "version": "v1",
+    "hooks": [
+        {
+            "name": "Assets guard",
+            "description": "Before any file write or shell command: block changes to assets/. It is the pipeline input and stays as delivered; new readings, corrections and every computed file go to data/<city>/.",
+            "trigger": "PreToolUse",
+            "matcher": "^(fs_write|fs_append|str_replace|delete_file|execute_pwsh|execute_bash)$",
+            "action": {
+                "type": "command",
+                "command": "node .kiro/hooks/scripts/assets-guard.mjs"
+            },
+            "timeout": 10,
+            "enabled": true
+        }
+    ]
+}

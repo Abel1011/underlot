@@ -1,0 +1,111 @@
+# Tasks: the app
+
+Starts only after the user has reviewed spec 03's results and asks for spec 04. Look up current Leaflet, three.js, Vite and Playwright APIs with the context7 server before using them. Run the relevant tests before each commit. One logical change per commit.
+
+## Stage 0: foundation
+
+- [ ] 1. Set up the app project
+  - [ ] 1.1 Install pinned `vite`, `typescript`, `leaflet`, `@types/leaflet`, `three`, `@types/three`, `@playwright/test` (with Chromium) and `fast-check`. Write `tsconfig.json`, `vite.config.ts` (four entries) and the `dev`, `build`, `preview`, `test`, `test:e2e` scripts.
+  - [ ] 1.2 Write the data plugin (serve in dev, copy the allowlist on build) and check that `dist/data/` holds only the allowlist.
+  - [ ] 1.3 Write `src/data/types.ts` from `data/CONTRACT.md`, `load.ts` with the 5-attempt retry, and the spatial index.
+  - [ ] 1.4 Write the tokens, hatching, base styles, light and dark, and the self-hosted font imports with fallbacks.
+  - [ ] 1.5 Write `playwright.config.ts` (`webServer` with `vite preview`) and the helpers `routeLocal` and `clean`. First test: each page loads with a clean console and no external request.
+  - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5, 1.6_
+
+## Stage A: map, card and search
+
+- [ ] 2. Build geometry and the Sanborn key
+  - [ ] 2.1 `src/geo` with the same functions and shared test points as the pipeline.
+  - [ ] 2.2 `src/sanborn/key.ts` with the 27 entries, `decode` and `describeRisk`. Run the conformance vectors of spec 02 through a Node script and compare with every `risk.name` and `risk.detail` in the data.
+  - [ ] 2.3 Tell the user the Sanborn key hook can now be turned on.
+  - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5_
+
+- [ ] 3. Build the analysis
+  - `analyzePoint`, the verdict texts, `historyLine`, `hatchFor`, the data gaps and the verification lookup. Check by calling the pages in task 5, not by importing the functions in tests.
+  - Check the point lon −90.048338, lat 29.968885 once the card exists (task 5).
+  - _Requirements: 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8_
+
+- [ ] 4. Build the shell
+  - Top bar, zone block, lot chip, tabs with icons, store, URL and history, city switch, load-failure card, phone wrap, dark mode.
+  - _Requirements: 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 13.1, 13.3_
+
+- [ ] 5. Build the map view and the lot card
+  - [ ] 5.1 Map, tiles with filters, sheet overlay with clip and matrix, coverage outlines, block outlines, risk markers, year ruler with opacity, the chosen-point marker, click to analyze.
+  - [ ] 5.2 Start card, examples, figures from the data.
+  - [ ] 5.3 Lot card: stamp, headline, record, risk cards with decode chain and lightbox, gaps, next steps, outside-area card, legend.
+  - [ ] 5.4 Check the three examples, the point example and a point outside the blocks by hand at 375 px and 1440 px.
+  - _Requirements: 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8_
+
+- [ ] 6. Build search
+  - Nominatim call with `viewbox`, numbered replies, messages, city hop, placement by house number. Ask the user for a yes, then record the Nominatim fixtures at 1 request per second with the User-Agent of the brief, and commit them.
+  - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8_
+
+- [ ] 7. Write the fast tests of stage A
+  - Decoding for one risk of each type, verdict agreement for each example, the distance walk, house-number parity, the "Empty lot" row. Run `npm test`.
+  - Commit. Tell the user the Behavior tests hook can now be turned on.
+  - _Requirements: 14.1, 14.4, 2.3_
+
+- [ ] 8. Checkpoint for stage A
+  - All tests pass, clean console at 375 × 812 and 1440 × 900, light and dark. Commit.
+
+## Stage B: 3D, report, About, verification
+
+- [ ] 9. Build the 3D viewer
+  - [ ] 9.1 Scene, camera, lights, ground tiles, per-block sheets with the 8 m offset, line meshes, extruded buildings, risk buildings and points, today's layers, in doubt dashes.
+  - [ ] 9.2 Panel: year slider, background and view controls, checkboxes, legend, risk uses with "See this lot's history", lot history, precision (with Reader agreement), sources.
+  - [ ] 9.3 Labels with declutter, picking, selection highlight, lazy textures with disposal, touch help text, embed and standalone modes.
+  - [ ] 9.4 Open it from the card for each example and check by screenshot that the risk label sits on the right building.
+  - _Requirements: 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 8.10_
+
+- [ ] 10. Build the report
+  - Letterhead, stamp, meta row, notice, sections 1 to 7, footer, print styles, embed bar, standalone bar, title. Check the print preview at A4 and Letter, and at 375 px.
+  - _Requirements: 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8_
+
+- [ ] 11. Build About
+  - Kicker, headline, lead, boring-log illustration with its staggered strata, four steps, four figures from the data, Reader agreement, key panel, audiences, scope and sources.
+  - _Requirements: 10.1, 10.2, 10.3, 10.4, 10.5_
+
+- [ ] 12. Build the verification page
+  - Header, sticky summary, risk items with decode, random items with fields, `localStorage` per city, download.
+  - _Requirements: 11.1, 11.2, 11.3, 11.4, 11.5_
+
+- [ ] 13. Write the tests of stage B
+  - The same risk name in the card, the report and the 3D panel; the report agrees with the card for each example; the embedded views; About figures against the data; verification answers persist across a reload and download in the right format.
+  - _Requirements: 14.1, 9.5, 10.2_
+
+- [ ] 14. Checkpoint for stage B
+  - All tests pass, clean console in every view, 375 px fit for card, report and About, dark mode on every screen except the report. Commit.
+
+## Stage C: reveal and polish
+
+- [ ] 15. Build the reveal
+  - Sequencer with the epoch rule, counter, row lighting, stamp animation, early exit, reduced motion. Test with `page.clock`.
+  - _Requirements: 12.1, 12.2, 12.3, 12.4, 12.5, 12.6_
+
+- [ ] 16. Polish
+  - Motion of section 9, focus styles, a11y pass (landmarks, live regions, labels, alt text), phone layout of every screen, contrast check in both modes, and the sizes of headlines.
+  - _Requirements: 13.1, 13.2, 13.3, 13.4, 13.5_
+
+- [ ] 17. Write the property tests
+  - fast-check action sequences with the checks of 11.1 and a printed seed. Include a search during the reveal, Back after Forward, and reload on every view. Run with 3 different seeds and fix what they find.
+  - _Requirements: 14.2_
+
+- [ ] 18. Write the full scenarios
+  - The table of 11.3 at phone and desktop. Run `npm run test:e2e`.
+  - Commit. Tell the user the Browser scenarios hook can now be turned on.
+  - _Requirements: 14.3, 14.4, 1.6_
+
+- [ ] 19. Measure performance
+  - Time to the card on a throttled run, `lots.json` parse time, the 3D frame rate and texture count on the largest area, `dist/` size. Report the numbers. If one is a problem on a phone, tell the user and propose a fix; do not change the data contract without a yes.
+
+## Closing tasks
+
+- [ ] 20. Layer audit (closing task)
+  - Run `npm run build`, start `vite preview` in the background on port 4173, and call `layer-auditor` with the URL, both cities and all checks, with screenshots of the worst cases (2D against 3D, years, risk marks, sheet clipping at 6 m and 8 m). Read the report and verify the three worst findings yourself.
+  - Fix bugs with tests, up to two rounds; list what remains. Move the report to `reports/layers-04.md`.
+  - _Requirements: 15.1, 15.3_
+
+- [ ] 21. QA pass (closing task)
+  - With the preview server still running, call `qa-judge` with the URL and the instruction to keep searches few and spaced (real Nominatim and tiles). Read `reports/qa.md`, reproduce the three worst bugs yourself, fix with tests, up to two rounds, list what remains. Move the report to `reports/qa-04.md`. Stop the preview server.
+  - Commit. Summarize for the user in plain language: what works, the measured numbers (performance, sizes), the open findings, and the decisions waiting for the user (data size). Stop and wait for the user's review before spec 06.
+  - _Requirements: 15.2, 15.3, 15.4_

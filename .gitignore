@@ -1,0 +1,9 @@
+.tmp/
+reports/
+node_modules/
+dist/
+.netlify/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc

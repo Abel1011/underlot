@@ -1,0 +1,12 @@
+{
+  "name": "underlot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "What was under your lot? Historic Sanborn fire insurance maps read for soil contamination risk.",
+  "type": "module",
+  "scripts": {
+    "pipeline": "python -m pipeline.run",
+    "test:py": "python -m pytest pipeline/tests -q",
+    "check:data": "python -m pipeline.check"
+  }
+}

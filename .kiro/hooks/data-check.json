@@ -1,0 +1,16 @@
+{
+    "version": "v1",
+    "hooks": [
+        {
+            "name": "Data check",
+            "description": "When the agent finishes a turn: run pipeline/check.py on the built data (npm run check:data), only if data/ or pipeline/ changed since the last run. It checks the figures of BRIEF.md section 4 step 11 and writes reports/data-check.md. Exit 1 hands the failure back to the agent; after 3 failures in a row it reports it for a person to look at. Disabled until the check exists. Its own time limit (160 s, below the hook timeout) ends the whole process tree, so no test runner, server or browser is left running.",
+            "trigger": "Stop",
+            "action": {
+                "type": "command",
+                "command": "node .kiro/hooks/scripts/run-on-change.mjs data-check --watch data,pipeline --timeout 160 -- npm run check:data"
+            },
+            "timeout": 180,
+            "enabled": false
+        }
+    ]
+}
