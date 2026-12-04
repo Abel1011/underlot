@@ -2,7 +2,7 @@
 reports/
 node_modules/
 dist/
-.netlify/
+.vercel/
 __pycache__/
 .pytest_cache/
 .venv/

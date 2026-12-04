@@ -1,6 +1,6 @@
 ---
 inclusion: fileMatch
-fileMatchPattern: ["src/**/*.ts", "*.html", "vite.config.ts", "netlify.toml"]
+fileMatchPattern: ["src/**/*.ts", "*.html", "vite.config.ts", "public/vercel.json"]
 ---
 # App rules
 

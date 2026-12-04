@@ -15,7 +15,7 @@ index.html viewer.html report.html verify.html
 tests/                   fast Playwright set and fast-check property sequences
 e2e/                     full Playwright scenarios and recorded fixtures
 sanborn-key.md           the key in prose (deliverable, BRIEF.md section 6)
-netlify.toml             publishing settings
+public/vercel.json       publishing settings (headers), copied into dist/
 .kiro/                   steering, specs, hooks, agents, MCP (hooks, agents and MCP are the user's: do not edit)
 .tmp/  reports/         local only, in .gitignore
 ```

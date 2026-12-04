@@ -8,7 +8,7 @@ inclusion: always
 - App: Vite + TypeScript with plain modules, multi-page (`index.html`, `viewer.html`, `report.html`, `verify.html`). No UI framework. Leaflet 1.9 for the map. three.js with OrbitControls and CSS2DRenderer for the 3D viewer. Fonts are self-hosted with `@fontsource/barlow-condensed` (700), `@fontsource/ibm-plex-sans` (400, 600) and `@fontsource/ibm-plex-mono` (400, 500), Latin subset only, imported from the entry modules so Vite bundles the files.
 - Pipeline: Python 3.12 with OpenCV and NumPy, command-line tools in `pipeline/`. Polygon work (intersection, union, IoU, hull, point distance) uses shapely.
 - Tests: Playwright on the built site served by `vite preview`, fast-check for property sequences, pytest for the pipeline.
-- Publishing: static site on Netlify (`dist/` with `data/`).
+- Publishing: static site on Vercel (`dist/` with `data/`), deployed with the Vercel CLI.
 
 ## Dependencies
 
@@ -18,7 +18,7 @@ State on this machine when the specs were written:
 
 | Present | Missing (install when the task needs it) |
 |---|---|
-| Python 3.12.10 with numpy 2.5.4 and pillow 13.0.0, Node 24, npm 11, git 2.54 | opencv-python-headless, shapely, pytest, vite, typescript, leaflet, three, the three @fontsource packages, @playwright/test and its Chromium, fast-check, netlify-cli |
+| Python 3.12.10 with numpy 2.5.4 and pillow 13.0.0, Node 24, npm 11, git 2.54 | opencv-python-headless, shapely, pytest, vite, typescript, leaflet, three, the three @fontsource packages, @playwright/test and its Chromium, fast-check; the Vercel CLI is already installed for the user |
 
 Look up current library APIs with the context7 MCP server before using an API from memory (Leaflet, three.js, Vite, Playwright, OpenCV, shapely).
 

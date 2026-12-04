@@ -10,7 +10,7 @@ inclusion: always
 3. `03-pipeline-all-blocks`: the pipeline on every block of both cities, with the data tests (11.3).
 4. `04-app`: map, card and search; then 3D, report, About and verification; last, the reveal and the polish.
 5. A QA pass and a layer audit close each of 2, 3, 4 and 6.
-6. `06-publishing`: Netlify.
+6. `06-publishing`: Vercel.
 
 Specs are in `.kiro/specs/<number>-<name>/` (requirements, design, tasks). Start the next spec only when the user asks. Each spec ends with its two closing tasks, then stops for the user's review.
 
@@ -55,7 +55,7 @@ After 3 failures in a row a hook stops handing the failure back: read its output
 - Run the relevant tests before every commit. Do not commit a red tree. `npm run test:py` runs the fast pytest set (`-m "not slow"`); `npm run test:py:all` runs the whole suite, including the end-to-end tests marked `slow`. Run the whole suite once at the end of each spec.
 - Specs 03 and 04 run back to back. Stop only for a decision that changes the published data or the design. Anything else goes in the spec's report and the work continues.
 - A check or test fails twice for the same reason: stop guessing, read the output, and either fix the cause or report it. Do not loosen a test or a threshold to get green.
-- Hard-to-reverse or outside actions need the user's yes first: deleting data, anything that goes on the network beyond the listed APIs, creating a Netlify site, a production deploy.
+- Hard-to-reverse or outside actions need the user's yes first: deleting data, anything that goes on the network beyond the listed APIs, creating the Vercel project, a production deploy.
 
 ## Network politeness
 
