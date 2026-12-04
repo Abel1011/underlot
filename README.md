@@ -88,6 +88,66 @@ Every numeric threshold lives once in `pipeline/params.py`, and two runs of the 
 
 `assets/` holds the inputs as delivered (sheet crops, readings, corrections, OpenStreetMap extract, the OldInsuranceMaps.net index and the person's verification) and is never written. Blocks added later live in `data/new-orleans/extension/`, with crops fetched by the crop download tool (`python -m pipeline.download`).
 
+## How it works
+
+### Architecture
+
+```
+sheet crops (Library of Congress)
+control points (OldInsuranceMaps.net)   -->  pipeline/ (Python, OpenCV)  -->  data/<city>/lots.json + images  -->  static site
+streets and buildings (OpenStreetMap)          one CLI per step                 built ahead of time                 Vite, TypeScript,
+                                                                                                                    Leaflet, three.js
+```
+
+Everything heavy happens ahead of time. The site only reads `data/`, so it runs on any static host with no server code, and its only outside services are the map tiles and the address search.
+
+### Tracing a sheet (`pipeline/trace.py`)
+
+- **Ink:** a pixel is ink when its gray value is below 100, or below 170 and 28 below the mean of its 41 x 41 neighborhood. The ink mask gives the line drawing and the long street lines.
+- **Block edges:** long vertical and horizontal runs of ink are merged into lines, and each block edge snaps to the nearest long line. On sheets with no drawn block corners (Williams), a street is a gap at least 38 ft wide with under 3% Sanborn color and under 12% ink, and among those gaps the pair whose block length matches the length expected from the OpenStreetMap crossings within 10% is chosen.
+- **Buildings by color:** each Sanborn material has its own HSV range: pink brick, yellow wood, blue stone and gray iron. Yellowed paper looks like wood, so when a crop has enough yellow paper the wood threshold is set for that sheet with Otsu's method.
+- **Clean outlines:** morphological open and close separate walls and parts, strips narrower than 5 ft and hand-drawn crayon marks are filtered out, and an outline is dropped when it covers more than 25% of its block or its solidity is under 0.5 (yards, frames, whole-block shapes).
+
+Every one of these numbers lives once in `pipeline/params.py`.
+
+### Reading and review
+
+Each crop is cut into overlapping strips with green tick marks every 100 px labeled in full-crop coordinates, so the reader can give each label its exact pixel. The reader writes one readings file per block and year (label as written, use, floors, material, risk type), a schema check validates it on save, and a reviewer confirms, corrects or rejects each proposed risk on its crop. The labels are then matched to the traced outlines. The same 27-entry key decodes them in Python and in TypeScript, and both are tested against shared vectors (see [sanborn-key.md](sanborn-key.md)).
+
+### Placing the sheet on today's map (`pipeline/georef.py`)
+
+- **Rectangular blocks:** a similarity transform (scale, rotation, shift) from the four street crossings on the crop to the same crossings in OpenStreetMap, each moved inward by half the street's width.
+- **Trapezoid blocks:** an affine transform from the OldInsuranceMaps.net control points of the sheet.
+- **Divided avenues:** a crossing where the streets meet at two or more nodes is the mean of those nodes, and the avenue uses the width written on the sheet.
+- **Location error:** the RMSE of the residuals at the control points, reported for every sheet with more than 3 points, plus a check of the fitted scale against the sheet's scale bar. The median is 1.06 m over 116 New Orleans sheets and 0.92 m over 7 Williams sheets.
+
+### The verdict (`src/analysis/analyze.ts`)
+
+One function, `analyzePoint`, computes everything the card, the report and the 3D panel show, so the three can never disagree. Each risk within 150 m gets a relation by distance:
+
+| Relation | Distance |
+|---|---|
+| on site | 3 m or less (10 m for a risk drawn as a point, such as a tank) |
+| adjoining | 25 m or less |
+| nearby | 60 m or less |
+| in the area | 150 m or less, context only |
+
+The stamp follows: **Risk on site** when the lot itself had a risk use, **Risk nearby** when one was adjoining or within 60 m, **No risk on the sheets** otherwise, and **Outside the read area** for a point beyond the read blocks. The record lists, for each year with a sheet, the building on the lot (or the one next door), its use and its material.
+
+### Finding the lot
+
+Geocoders interpolate house numbers along the street axis, so on a wide avenue the point lands in the roadway. When a search starts with a 2 to 5 digit number, Underlot looks for buildings within 80 m whose label on a sheet of 1908 or later carries that number (a range such as "2380-82" counts only the numbers of its own parity, one side of the street) and places the lot on that building.
+
+### Map, 3D and state
+
+- **Map:** each block's sheet is one image placed with a CSS `matrix()` so its four corners land on their computed positions, and clipped to the block polygon plus 6 m.
+- **3D:** three.js extrudes each outline by its floors (3 m per floor), colors it by material, and lays the 1,600 px sheet, today's map or the line drawing underneath.
+- **State in the URL:** the city and the lot live in the query and the view in the hash, so Back, Forward, reload and shared links all restore the same screen.
+
+### The data contract
+
+`data/<city>/lots.json` holds the blocks, the sheets with their transforms and precision, the buildings (outline, use, label, floors, material, history across years, today's OpenStreetMap footprint, risk) and the risk points. New Orleans is 11.1 MB raw and 0.8 MB gzipped. `data/CONTRACT.md` documents every field, and the data check validates both cities against it.
+
 ## Run the tests
 
 ```
@@ -102,13 +162,13 @@ Every test drives a public interface: the app in a real browser, and the pipelin
 
 ![Built in Kiro, layer by layer: steering, specs, correctness properties, bugfix specs and tested code, with hooks, custom agents, MCP, an assets guard and the crop download tool alongside](docs/images/built-with-kiro.png)
 
-Underlot was built in the Kiro IDE from `BRIEF.md`, a written brief that Kiro treats as the specification. The order was fixed from the start: specs first, reviewed by the author, and no code until they were approved. Then the pipeline on two test blocks, every block of both cities, the app, and publishing. Everything Kiro used is in `.kiro/`.
+Underlot was built in the Kiro IDE with spec-driven development. Every part of the work started as a spec in `.kiro/specs/` (requirements, a design and a task list), the specs were reviewed before any code was written, and Kiro then worked through the tasks in order: the pipeline on two test blocks, every block of both cities, the app, and publishing. Everything Kiro used is in `.kiro/`.
 
 ### Steering (`.kiro/steering/`, 10 files)
 
 | File | Loaded | What it holds |
 |---|---|---|
-| `product.md` | always | What Underlot claims and what it does not, who it is for, and the table of 19 approved deviations from the brief |
+| `product.md` | always | What Underlot claims and what it does not, who it is for, and the table of 19 decisions approved after reading the specs |
 | `structure.md` | always | Repository and data layout |
 | `tech.md` | always | Stack, pinned dependencies, npm scripts, machine notes |
 | `workflow.md` | always | Work order, git rules, when to call each agent, the hooks |
@@ -119,7 +179,7 @@ Underlot was built in the Kiro IDE from `BRIEF.md`, a written brief that Kiro tr
 | `sanborn-domain.md` | key, analysis, card, report, viewer, tests | The Sanborn key, the risk names and the labels that match no key entry |
 | `testing.md` | tests, e2e, pytest config | Behavior tests on public interfaces only |
 
-The deviation table is how decisions survive between sessions. When Kiro read the brief, wrote the specs and found a point the brief left open or a figure the data could not meet, it stopped and asked. Each answer became a numbered row in `product.md` (for example deviation 15, the Williams street rule, and deviation 19, the 16 added blocks), so later sessions read the decision instead of guessing it. One rule in that file shapes much of the work: never tune a parameter to make a published figure pass; report the measured value and stop.
+That table is how decisions survive between sessions. Whenever a spec left a point open, or the data could not meet a figure a requirement asked for, Kiro stopped and asked. Each answer became a numbered row in `product.md` (for example decision 15, the Williams street rule, and decision 19, the 16 added blocks), and the affected spec was updated, so later sessions read the decision instead of guessing it. One rule in that file shapes much of the work: never tune a parameter to make a figure pass; report the measured value and stop.
 
 ### Specs (`.kiro/specs/`)
 
@@ -163,8 +223,8 @@ The layer audit of spec 03 measured the sheets against today's streets and found
 | Hook | Trigger | What it does |
 |---|---|---|
 | Assets guard | before any file write or shell command | Blocks changes to `assets/`, the delivered input |
-| Reading schema | a readings file is saved | Validates it against the readings schema of the brief |
-| Sanborn key | `src/sanborn/key.ts` is saved | An agent hook that compares the key with the brief's table and checks that every risk label decodes |
+| Reading schema | a readings file is saved | Validates it against the readings schema (known case, points inside the crop, allowed risks, field types) |
+| Sanborn key | `src/sanborn/key.ts` is saved | An agent hook that compares the key with the 27-entry key table and checks that every risk label in the data decodes |
 | Pipeline tests | the agent finishes a turn | `npm run test:py` when `pipeline/` changed |
 | Data check | the agent finishes a turn | `npm run check:data` when `data/` or `pipeline/` changed |
 | Behavior tests | the agent finishes a turn | `npm test` when `src/`, `tests/` or `e2e/` changed |
@@ -190,7 +250,7 @@ Narrow write access is what makes the agents easy to trust: a reader can only wr
 
 ### Growing the data
 
-Spec 03 also built a crop download tool. It fits the OldInsuranceMaps.net control points of a sheet and downloads only the IIIF tiles that cover a new block plus its streets. It later carried the New Orleans corridor from 27 to 43 blocks, from Desire St to France St: the tool fetched the 1951 crops, `sanborn-reader` read them, the risks were reviewed on the crops, and the data check counts them apart from the blocks a person verified, all without touching `assets/` (approved deviation 19).
+Spec 03 also built a crop download tool. It fits the OldInsuranceMaps.net control points of a sheet and downloads only the IIIF tiles that cover a new block plus its streets. It later carried the New Orleans corridor from 27 to 43 blocks, from Desire St to France St: the tool fetched the 1951 crops, `sanborn-reader` read them, the risks were reviewed on the crops, and the data check counts them apart from the blocks a person verified, all without touching `assets/` (decision 19).
 
 ### Publishing
 
