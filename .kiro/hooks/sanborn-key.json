@@ -3,14 +3,14 @@
     "hooks": [
         {
             "name": "Sanborn key",
-            "description": "After src/sanborn/key.ts is saved: compare its entries with the Sanborn key table of BRIEF.md section 6 and check that every risk label in data/<city>/lots.json decodes to at least one risk abbreviation. Its output is a report. Disabled until the key exists.",
+            "description": "After src/sanborn/key.ts is saved: compare its entries with the Sanborn key table of BRIEF.md section 6 and check that every risk label in data/<city>/lots.json decodes to at least one risk abbreviation. Its output is a report.",
             "trigger": "PostFileSave",
             "matcher": "(^|[\\\\/])src[\\\\/]sanborn[\\\\/]key\\.ts$",
             "action": {
                 "type": "agent",
                 "prompt": "src/sanborn/key.ts was just saved. Compare its entries with the Sanborn key table in BRIEF.md section 6: the 27 entries in the same order, each with the sheet text, the period English, today's meaning and the risk mark. Then take every `risk.label` and `risk_points[].label` in data/*/lots.json and check that `decode` of it returns at least one entry marked as risk. Report each difference as `entry - expected vs found` and each label without a risk entry as `city - label`, or write \"clear\". Your output is this report; leave the files as they are."
             },
-            "enabled": false
+            "enabled": true
         }
     ]
 }

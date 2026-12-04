@@ -63,7 +63,7 @@ Do not start until the user has approved the specs. Run the relevant tests befor
 - [x] 10. Build the driver and the end-to-end test
   - `pipeline/run.py` with `--only`, `--reviewer`, the order of the design, and the `pipeline` npm script. A failing case prints its case and cause, the run goes on with the other cases, and the exit code is 1 (test it with one broken case in a fixture).
   - pytest: `c11s` from `assets/` to `data/` (buildings, risks, precision, contract). Run it. Run the whole chain twice and compare the files (byte-identical).
-  - Commit. Tell the user the Pipeline tests hook can now be turned on.
+  - Commit. Let the Pipeline tests hook run once and confirm it passes.
   - _Requirements: 2.2, 2.4, 13.1, 13.7_
 
 - [x] 11. Read the test blocks again (step 3)
@@ -79,7 +79,7 @@ Do not start until the user has approved the specs. Run the relevant tests befor
   - [x] 13.1 `check.py` with the checks of requirement 12.1, the risk comparison and the example-label check (one building each).
   - [x] 13.2 The comparison run (`work/compare/`) on the new readings, reader agreement and `pipeline_check.json` with the matching rule.
   - [x] 13.3 Run the published chain on `c11s` and `c14n` from `assets/`, then the comparison. Write `reports/data-check.md`. Report every measured value. If a check with a fixed expectation fails, stop and tell the user. Do not change a parameter to pass it.
-  - [x] 13.4 Commit the data. Tell the user the Data check hook can now be turned on.
+  - [x] 13.4 Commit the data. Let the Data check hook run once and confirm it passes.
   - _Requirements: 12.1, 12.2, 12.3, 12.4, 12.5_
 
 - [x] 14. Layer audit (closing task)
@@ -89,5 +89,5 @@ Do not start until the user has approved the specs. Run the relevant tests befor
 
 - [x] 15. QA pass (closing task)
   - `qa-judge` needs a running app, so do the pipeline QA pass of the design directly: contact sheet, each risk crop, each precision figure, a second run compared byte by byte, bad inputs, and `assets/` untouched. Write `reports/qa-02.md`. Fix or list each finding.
-  - Commit. Summarize for the user in plain language: what was built, the measured results of the test blocks (reader agreement, location error, risks found against the assets), the findings that are still open, and which hooks can be turned on. Stop and wait for the user's review before spec 03.
+  - Commit. Summarize for the user in plain language: what was built, the measured results of the test blocks (reader agreement, location error, risks found against the assets), and the findings that are still open. Stop and wait for the user's review before spec 03.
   - _Requirements: 14.2, 14.3, 14.4_

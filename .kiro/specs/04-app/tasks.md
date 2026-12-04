@@ -19,7 +19,7 @@ Mark each task `[x]` as soon as it is done. A task that is left undone keeps its
 - [x] 2. Build geometry and the Sanborn key
   - [x] 2.1 `src/geo` with the same functions and shared test points as the pipeline.
   - [x] 2.2 `src/sanborn/key.ts` with the 27 entries, `decode` and `describeRisk`. Run the conformance vectors of spec 02 through a Node script and compare with every `risk.name` and `risk.detail` in the data.
-  - [x] 2.3 Tell the user the Sanborn key hook can now be turned on.
+  - [x] 2.3 Save `key.ts` once and read the Sanborn key hook report.
   - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5_
 
 - [x] 3. Build the analysis
@@ -58,7 +58,7 @@ Mark each task `[x]` as soon as it is done. A task that is left undone keeps its
     - **Validates: Requirements 5.6, 5.7, 14.1**
   - [x] 7.5 The "Empty lot" row of the point example. Run `npm test`.
     - _Requirements: 3.7, 14.1, 14.4_
-  - Commit. Tell the user the Behavior tests hook can now be turned on.
+  - Commit. Let the Behavior tests hook run once and confirm it passes.
   - _Requirements: 14.1, 14.4, 2.3_
 
 - [x] 8. Checkpoint for stage A
@@ -134,7 +134,7 @@ Mark each task `[x]` as soon as it is done. A task that is left undone keeps its
 
 - [x] 18. Write the full scenarios
   - The table of 11.3 at phone and desktop. Run `npm run test:e2e`.
-  - Commit. Tell the user the Browser scenarios hook can now be turned on.
+  - Commit. Let the Browser scenarios hook run once and confirm it passes.
   - _Requirements: 14.3, 14.4, 1.6_
 
 - [x] 19. Measure performance

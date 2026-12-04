@@ -44,11 +44,11 @@ Independent calls in the same turn run in parallel: run the readers in batches o
 | Reading schema | on | After a save in `data/<city>/readings/`, validates the file (known case, points inside the crop, allowed risks, types). Fix every problem it lists. |
 | Pipeline tests | on | Runs `npm run test:py` (the fast set) when `pipeline/` changed. |
 | Data check | on | Runs `npm run check:data` when `data/` or `pipeline/` changed. |
-| Behavior tests | off | Runs `npm test` when `src/`, `tests/` or `e2e/` changed. |
-| Browser scenarios | off | Runs `npm run test:e2e` when `src/`, `e2e/` or `data/` changed. |
-| Sanborn key | off | Compares `src/sanborn/key.ts` with BRIEF.md section 6. |
+| Behavior tests | on | Runs `npm test` when `src/`, `tests/` or `e2e/` changed. |
+| Browser scenarios | on | Runs `npm run test:e2e` when `src/`, `e2e/` or `data/` changed. |
+| Sanborn key | on | Compares `src/sanborn/key.ts` with BRIEF.md section 6. |
 
-The user turns the "off" hooks on. When the thing a hook runs first exists, tell the user in the task summary that it can be turned on. After 3 failures in a row a hook stops handing the failure back: read its output and fix it, or ask the user.
+After 3 failures in a row a hook stops handing the failure back: read its output and fix it, or ask the user.
 
 ## Checkpoints
 
