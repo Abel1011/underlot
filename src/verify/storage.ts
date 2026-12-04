@@ -31,6 +31,29 @@ export function loadAnswers(city: string): Answers {
   return { risks: {}, random: {} };
 }
 
+/** True when this browser already holds answers for the city. */
+export function hasStoredAnswers(city: string): boolean {
+  try { return localStorage.getItem(key(city)) != null; } catch { return false; }
+}
+
+/** Fills the risk answers from the city's verification file (block, year and label match), so a new reviewer
+ * starts from the confirmations already recorded. Returns how many risks were filled. */
+export function seedFromVerification(sample: SampleFile, a: Answers,
+  v: { risks?: { block: string; year: number; label: string; legible: boolean | null; in_place: boolean | null }[] }): number {
+  const ans = (b: boolean | null | undefined) => (b === true ? 'yes' : b === false ? 'no' : undefined);
+  let n = 0;
+  for (const r of sample.risks) {
+    const m = v.risks?.find((x) => x.block === r.block && x.year === r.year && x.label === r.label);
+    if (!m) continue;
+    const legible = m.legible === null ? 'unsure' : ans(m.legible);
+    const inPlace = ans(m.in_place);
+    if (!legible && !inPlace) continue;
+    a.risks[r.id] = { ...(legible ? { legible } : {}), ...(inPlace ? { in_place: inPlace } : {}) };
+    n++;
+  }
+  return n;
+}
+
 export function saveAnswers(city: string, a: Answers): void {
   try { localStorage.setItem(key(city), JSON.stringify(a)); } catch { /* storage full or blocked */ }
 }

@@ -1,4 +1,5 @@
 import { h } from '../dom';
+import { withGlossary } from './glossary';
 import type { Analysis, RiskHit } from '../analysis/analyze';
 import type { CityData } from '../data/types';
 import { NONE_WITHIN_60 } from '../analysis/texts';
@@ -28,15 +29,19 @@ function legend(): HTMLElement {
     h('ul', null,
       sw('brick', 'Brick'), sw('wood', 'Wood'), sw('stone', 'Stone or concrete'), sw('iron', 'Iron'),
       h('li', null, h('i.hatch-dense.key-sw'), ' Risk use'),
-      h('li', null, h('i.key-sw.dashed'), ' Block read'),
+      h('li', null, h('i.key-sw.dashed'), ' Block read by Underlot'),
     ),
+    // The four distance words used by the card, the report and the 3D panel, with their limits (BRIEF.md section 7).
+    h('p.legend-distances', null,
+      h('b', null, 'Distance to a risk: '),
+      'on site, 3 m or less · adjoining, 25 m · nearby, 60 m · in the area, 150 m (context only).'),
   );
 }
 
 export function sideFooter(onAbout: () => void): HTMLElement {
   return h('div.side-footer', null,
     legend(),
-    h('p.about-line', null, 'A quick reference before a Phase I study. ',
+    h('p.about-line', null, ...withGlossary('A quick reference before a Phase I study. '),
       h('a', { href: '#about', onclick: (e: Event) => { e.preventDefault(); onAbout(); } }, 'The Sanborn key, how it works and sources →')),
   );
 }
@@ -59,7 +64,7 @@ function nextSteps(data: CityData, a: Analysis): HTMLElement {
   return h('ul.steps', null,
     h('li', null, 'Look up the address in the ', h('a', { href: reg.url, target: '_blank', rel: 'noopener' }, reg.name), '.'),
     h('li', null, 'Ask the seller for tank removal papers.'),
-    a.verdict !== 'green' && h('li', null, 'If doubt remains, commission a Phase I study.'),
+    a.verdict !== 'green' && h('li', null, ...withGlossary('If doubt remains, commission a Phase I study.')),
   );
 }
 
@@ -71,7 +76,7 @@ export function lotCard(data: CityData, a: Analysis, address: string, hd: CardHa
     h('div.verdict-parts', null,
       stampEl(a),
       h('h2.headline.display', null, a.headline),
-      h('p.advice', null, a.advice),
+      h('p.advice', null, ...withGlossary(a.advice)),
       h('p.place', null, place || `${a.lat.toFixed(5)}, ${a.lon.toFixed(5)}`),
       h('div.buttons', null,
         h('button.btn.primary', { type: 'button', onclick: hd.onReport }, 'Printable report'),

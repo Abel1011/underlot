@@ -77,3 +77,7 @@ input[type='text']:focus, input[type='search']:focus { outline: none; box-shadow
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* Technical terms explained on hover or focus (src/card/glossary.ts). */
+abbr.term { text-decoration: underline dotted; text-underline-offset: 3px; cursor: help; }
+abbr.term:focus-visible { outline-offset: 2px; }

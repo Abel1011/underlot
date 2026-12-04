@@ -30,7 +30,8 @@ export function lotRecord(a: Analysis, opts: RecordOptions): HTMLElement {
           h('span.rec-year', null, String(r.year)),
           h('span.sw' + (r.material ? '.' + r.material : '.none')),
           h('span.rec-text', null, r.text),
-          h('span.rec-hatch.hatch-' + r.hatch, { 'aria-label': r.hatch === 'dense' ? 'Risk use on site' : r.hatch === 'loose' ? 'Within 60 m' : null }),
+          h('span.rec-hatch.hatch-' + r.hatch, { 'aria-label': r.hatch === 'dense' ? 'Risk use on site' : r.hatch === 'loose' ? 'Within 60 m' : null,
+            title: r.hatch === 'dense' ? 'A risk use on this lot that year' : r.hatch === 'loose' ? 'A risk use within 60 m that year' : 'No risk use within 60 m that year' }),
         ),
       ),
     );

@@ -1,4 +1,5 @@
 import { h } from '../dom';
+import { withGlossary } from './glossary';
 import type { RiskHit } from '../analysis/analyze';
 import { assetUrl } from '../data/load';
 import { decodeChain } from './decode';
@@ -38,7 +39,7 @@ export function riskCard(city: string, hit: RiskHit): HTMLElement {
       hit.inDoubt && h('span.tag.plain.doubt', null, 'reading in doubt'),
       h('p.sheet-reads', null, h('span.k', null, 'The sheet reads'), ' ', h('span.hl', null, r.label)),
       chain,
-      h('p.detail', null, r.detail),
+      h('p.detail', null, ...withGlossary(r.detail)),
       h('p.source', null, sheetLink(hit)),
       h('p.readby', null, readByLine(hit)),
     ),

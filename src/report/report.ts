@@ -1,4 +1,5 @@
 import { h } from '../dom';
+import { withGlossary } from '../card/glossary';
 import type { Analysis, RiskHit } from '../analysis/analyze';
 import { NOTICE } from '../analysis/texts';
 import type { CityData } from '../data/types';
@@ -100,7 +101,7 @@ function finding(city: string, x: RiskHit): HTMLElement {
       h('p.f-use', null, place),
       h('p.sheet-reads', null, h('span.k', null, 'The sheet reads'), ' ', h('span.hl', null, r.label)),
       decodeChain(x.decodeLabel),
-      h('p.detail', null, r.detail),
+      h('p.detail', null, ...withGlossary(r.detail)),
       h('p.evidence', null, `Evidence: ${ev}. Source: `, link(r.source, r.source), '.'),
       h('p.readby', null, readByLine(x))));
 }
@@ -159,12 +160,12 @@ export function reportBody(data: CityData, a: Analysis, address: string): HTMLEl
     h('div.verdict-parts', { 'data-verdict': a.verdict },
       stampEl(a),
       h('h1.headline.display', null, a.headline),
-      advice && h('p.advice', null, advice)),
+      advice && h('p.advice', null, ...withGlossary(advice))),
     h('dl.meta', null,
       h('div', null, h('dt', null, 'Lot'), h('dd', null, lot)),
       h('div', null, h('dt', null, 'Block'), h('dd', null, a.blockName ?? 'not processed')),
       h('div', null, h('dt', null, 'Date'), h('dd', null, dateText()))),
-    h('p.notice', null, NOTICE),
+    h('p.notice', null, ...withGlossary(NOTICE)),
     sec(1, 'Sources reviewed', sourcesTable(a, data)),
     sec(2, 'Lot record', outside ? h('p.none', null, S.OUTSIDE_RECORD) : recordTable(a, data)),
     sec(3, 'Risk uses at the point and around it (up to 150 m)',

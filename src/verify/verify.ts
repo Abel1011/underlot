@@ -4,7 +4,7 @@ import type { SampleFile, SampleRisk, SampleRandom } from '../data/types';
 import { decodeChain } from '../card/decode';
 import { logoSvg } from '../shell/topbar';
 import {
-  RANDOM_FIELDS, loadAnswers, saveAnswers, summarize, buildResults, type Answers,
+  RANDOM_FIELDS, loadAnswers, saveAnswers, summarize, buildResults, hasStoredAnswers, seedFromVerification, type Answers,
 } from './storage';
 
 const FIELD_NAME: Record<string, string> = { material: 'Material', floors: 'Floors', use: 'Use', risk: 'Risk', outline: 'Outline' };
@@ -69,6 +69,17 @@ export async function startVerify(root: HTMLElement): Promise<void> {
   }
 
   const answers: Answers = loadAnswers(city);
+  // A first visit starts from the confirmations already recorded for the city, so it shows what was checked.
+  let seeded: { n: number; date: string } | null = null;
+  if (!hasStoredAnswers(city)) {
+    try {
+      const v = await fetchJson<{ date: string | null; risks?: { block: string; year: number; label: string; legible: boolean | null; in_place: boolean | null }[] }>(assetUrl(city, 'verification.json'));
+      if (v.date) {
+        const n = seedFromVerification(sample, answers, v);
+        if (n) { seeded = { n, date: v.date }; saveAnswers(city, answers); }
+      }
+    } catch { /* no verification file: start empty */ }
+  }
   const summaryEl = h('section.summary', { 'aria-label': 'Review progress' });
   const download = h<HTMLButtonElement>('button.btn.primary', { type: 'button' }, 'Download results');
 
@@ -80,6 +91,7 @@ export async function startVerify(root: HTMLElement): Promise<void> {
         h('span.sum', { id: 'sum-reviewed' }, `Reviewed: ${s.reviewed}/${s.total}`),
         h('span.sum', { id: 'sum-risks' }, `Risks confirmed: ${s.confirmed}/${s.risks}`),
       ),
+      ...(seeded ? [h('p.sum-note', null, `${seeded.n} risk answers come from the review of ${seeded.date}. Change any answer if you see it differently.`)] : []),
       h('ul.rates', null, s.fields.map((f) =>
         h('li', { 'data-field': f.field }, `${FIELD_NAME[f.field]}: ${f.answered ? Math.round((100 * f.right) / f.answered) + ' %' : '–'} (${f.right}/${f.answered})`))),
       download,

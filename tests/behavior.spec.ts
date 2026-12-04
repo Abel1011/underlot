@@ -254,22 +254,25 @@ test.describe('embedded views, About and verification', () => {
   test('verification answers persist across a reload and download in the format of the assets file (Property 10)', async ({ page }) => {
     const local = await routeLocal(page);
     await open(page, '/verify.html?city=new-orleans');
-    const first = page.getByRole('group', { name: /Legible\?/ }).first();
-    await first.getByText('Yes', { exact: true }).click();
-    await page.getByRole('group', { name: /In place\?/ }).first().getByText('Yes', { exact: true }).click();
-    await expect(page.getByText(/Risks confirmed: 1\//)).toBeVisible();
-    await page.reload({ waitUntil: 'domcontentloaded' });
-    await expect(page.getByText(/Risks confirmed: 1\//)).toBeVisible();
+    // A first visit starts from the 26 confirmations recorded for the city.
+    await expect(page.getByText(/Risks confirmed: 26\/26/)).toBeVisible();
+    await expect(page.getByText(/26 risk answers come from the review of/)).toBeVisible();
     await expect(page.getByRole('group', { name: /Legible\?/ }).first().getByRole('radio', { name: 'Yes' })).toBeChecked();
+    // Change one answer: it persists across a reload.
+    await page.getByRole('group', { name: /In place\?/ }).first().getByText('No', { exact: true }).click();
+    await expect(page.getByText(/Risks confirmed: 25\/26/)).toBeVisible();
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await expect(page.getByText(/Risks confirmed: 25\/26/)).toBeVisible();
+    await expect(page.getByRole('group', { name: /In place\?/ }).first().getByRole('radio', { name: 'No' })).toBeChecked();
     const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download results' }).click()]);
     expect(download.suggestedFilename()).toBe('verification.json');
     const out = JSON.parse(fs.readFileSync((await download.path())!, 'utf8'));
     const asset = JSON.parse(fs.readFileSync('assets/new-orleans/verification.json', 'utf8'));
     for (const k of Object.keys(asset)) expect(Object.keys(out), `key ${k}`).toContain(k);
     expect(out.seed).toBe(JSON.parse(fs.readFileSync('data/new-orleans/verification/sample.json', 'utf8')).seed);
-    expect(out.confirmed).toBe(1);
-    expect(out.risks).toHaveLength(1);
-    expect(out.risks[0]).toMatchObject({ legible: true, in_place: true });
+    expect(out.confirmed).toBe(25);
+    expect(out.risks).toHaveLength(26);
+    expect(out.risks[0]).toMatchObject({ legible: true, in_place: false });
     for (const k of Object.keys(asset.risks[0])) expect(Object.keys(out.risks[0])).toContain(k);
     expectClean(local);
   });
