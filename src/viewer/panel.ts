@@ -73,9 +73,10 @@ export function createPanel(area: Area, state: ViewState, hooks: PanelHooks): Pa
     : null;
 
   const blockNames = area.blocks.map((b) => data.lots.blocks[b] ?? b);
-  const desc = h('p.v-desc', null,
-    `${data.lots.name}: ${area.blocks.length} ${area.blocks.length === 1 ? 'block' : 'blocks'} within ${BLOCK_RADIUS_M} m of the point. `,
-    h('span.v-desc-blocks', null, blockNames.join('; ')));
+  // The block names are long; they sit in a collapsed list under the count.
+  const desc = h('div.v-desc', null,
+    h('p', null, `${data.lots.name}: ${area.blocks.length} ${area.blocks.length === 1 ? 'block' : 'blocks'} within ${BLOCK_RADIUS_M} m of the point.`),
+    h('details.v-details.v-desc-blocks', null, h('summary', null, 'Blocks'), h('ul', null, blockNames.map((name) => h('li', null, name)))));
 
   // Year slider: the years, then Today.
   const n = area.years.length; // index n is Today

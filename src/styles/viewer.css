@@ -14,6 +14,14 @@ body.viewer-page { height: 100vh; height: 100dvh; overflow: hidden; }
   position: absolute; left: 12px; bottom: 10px; margin: 0; z-index: 3; pointer-events: none;
   font: 400 11px/1.3 var(--font-mono); color: var(--soft); background: color-mix(in srgb, var(--paper) 80%, transparent); padding: 3px 6px;
 }
+.v-history-hint {
+  position: absolute; right: 12px; bottom: 10px; z-index: 4; min-height: 40px; padding: 0 14px;
+  font: 500 12px/1 var(--font-mono); color: #13171a; background: var(--acid); border: 1.5px solid #13171a; cursor: pointer;
+}
+.v-history-hint[hidden] { display: none; }
+/* A summary styled as flex loses its marker: draw the disclosure arrow. */
+.v-details summary::before { content: '▸'; margin-right: 8px; transition: transform 0.15s; }
+.v-details[open] summary::before { transform: rotate(90deg); }
 /* Risk labels: acid green with an ink border, mono 11 px, at most 190 px. */
 .v-risk-label {
   max-width: 190px; padding: 3px 6px; background: var(--acid); color: #13171a; border: 1.5px solid #13171a;
@@ -38,7 +46,10 @@ body.viewer-page { height: 100vh; height: 100dvh; overflow: hidden; }
 .v-brand { display: flex; align-items: center; gap: 10px; }
 .v-brand-text { font: 700 20px/1 var(--font-display); text-transform: uppercase; letter-spacing: 0.01em; }
 .v-desc { margin: 6px 0 0; font-size: 13px; color: var(--soft); }
-.v-desc-blocks { display: block; font: 400 11px/1.4 var(--font-mono); }
+.v-desc p { margin: 0; }
+.v-desc-blocks { margin-top: 4px; }
+.v-desc-blocks summary { min-height: 32px; letter-spacing: 0.1em; }
+.v-desc-blocks ul { margin: 0; padding-left: 16px; font: 400 11px/1.5 var(--font-mono); }
 .v-sec { min-width: 0; }
 .v-muted { color: var(--soft); font-size: 13px; }
 .v-year-big { font-size: 34px; margin-top: 2px; }

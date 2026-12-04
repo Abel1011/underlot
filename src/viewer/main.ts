@@ -157,7 +157,21 @@ function run(area: Area) {
     highlightSelection();
     panel.showLot(selection);
     sc.requestRender();
+    if (next && narrow.matches) showHistoryHint();
   });
+
+  // On a phone the panel sits under the 3D view: a tap fills "Lot history" out of sight, so point to it.
+  const narrow = window.matchMedia('(max-width: 820px)');
+  const hint = h<HTMLButtonElement>('button.v-history-hint', { type: 'button', hidden: true,
+    onclick: () => { hint.hidden = true; document.getElementById('v-lot')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); } },
+    'See its history below ↓');
+  stage.appendChild(hint);
+  let hintTimer = 0;
+  function showHistoryHint() {
+    hint.hidden = false;
+    window.clearTimeout(hintTimer);
+    hintTimer = window.setTimeout(() => { hint.hidden = true; }, 6000);
+  }
 
   dark.addEventListener('change', () => apply());
   document.addEventListener('visibilitychange', () => (document.hidden ? decl.stop() : decl.start()));
