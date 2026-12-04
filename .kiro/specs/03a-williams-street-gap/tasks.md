@@ -24,5 +24,5 @@
   - **Property 4: Other cases keep their result**
   - _Requirements: 2.2, 3.1, 3.2, 3.3, 3.4_
 
-- [ ] 5. Settle the Williams building figure
-  - The check expects about 130 (approved deviation 17, set before this fix) and now measures 143, which is within 3% of the brief's 140. Waiting for the user's choice.
+- [x] 5. Settle the Williams building figure
+  - The check expected about 130 (set before this fix) and measured 143. The user chose the brief's about 140: 143 is inside 136 to 144, and the data check reports 0 failed and 0 MISS.

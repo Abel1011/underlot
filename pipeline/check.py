@@ -34,10 +34,10 @@ EXAMPLES = (
 
 
 # BRIEF.md 11.3 says about 8,400 buildings in New Orleans and about 140 in Williams, each within 3%. The author accepted
-# about 7,900 and about 130 as the figures of this data (approved deviation 17).
-BRIEF_BUILDINGS = {"new-orleans": 7900, "williams": 130}
+# about 7,900 for New Orleans (approved deviation 17); Williams keeps the brief's about 140.
+BRIEF_BUILDINGS = {"new-orleans": 7900, "williams": 140}
 BRIEF_FIGURE_TEXT = {"new-orleans": "BRIEF.md 11.3 says about 8,400; about 7,900 is approved deviation 17",
-                     "williams": "BRIEF.md 11.3 says about 140; about 130 is approved deviation 17"}
+                     "williams": "BRIEF.md 11.3"}
 
 
 def label_test(kind, text, label):
