@@ -5,6 +5,13 @@
    "reader": "Claude Sonnet",
    "proposed": 4,
    "correct": 3
+  },
+  "extension_1951": {
+   "reader": "Claude Sonnet",
+   "proposed": 16,
+   "correct": 12,
+   "published": true,
+   "note": "Blocks c16n to c23s, 1951: each proposed risk checked on the crop. The three risks read at the left edge of c18n are the c17n buildings across Congress St and were removed from c18n. The circle read as a gasoline tank in the coffee roasting plant of c23s carries no G.T. label and is not counted."
   }
  },
  "changes": [

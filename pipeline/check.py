@@ -34,9 +34,10 @@ EXAMPLES = (
 
 
 # BRIEF.md 11.3 says about 8,400 buildings in New Orleans and about 140 in Williams, each within 3%. The author accepted
-# about 7,900 for New Orleans (approved deviation 17); Williams keeps the brief's about 140.
-BRIEF_BUILDINGS = {"new-orleans": 7900, "williams": 140}
-BRIEF_FIGURE_TEXT = {"new-orleans": "BRIEF.md 11.3 says about 8,400; about 7,900 is approved deviation 17",
+# about 7,900 for the 27 delivered New Orleans blocks (approved deviation 17), about 8,500 with the 16 added blocks
+# (approved deviation 19); Williams keeps the brief's about 140.
+BRIEF_BUILDINGS = {"new-orleans": 8500, "williams": 140}
+BRIEF_FIGURE_TEXT = {"new-orleans": "BRIEF.md 11.3 says about 8,400; about 8,500 with the added blocks is approved deviation 19",
                      "williams": "BRIEF.md 11.3"}
 
 
@@ -150,7 +151,7 @@ def check_city(city: C.City, blocks: list[str] | None, rep: Report, expect_risks
     rep.add(f"{city.id}: risks (against the risks of assets/ with their corrections)", f"{n_risks} ({len(lots['risk_points'])} as points)",
             f"{len(exp)}", got == exp)
     if expect_risks is not None:
-        rep.add(f"{city.id}: risk uses, figure of BRIEF.md 11.3" + (" (approved deviation 11: the brief says 27)" if city.id == "new-orleans" else ""),
+        rep.add(f"{city.id}: risk uses, figure of BRIEF.md 11.3" + (" (approved deviations 11 and 19: 26 in the delivered blocks, 12 in the added ones)" if city.id == "new-orleans" else ""),
                 n_risks, expect_risks, n_risks == expect_risks)
     for x in sorted(set(got) - set(exp)) + sorted(set(exp) - set(got)):
         rep.notes.append(f"risk differs: {x} {'built but not expected' if x in got and x not in exp else 'expected but not built'}")
@@ -176,14 +177,14 @@ def check_city(city: C.City, blocks: list[str] | None, rep: Report, expect_risks
     shared = [(k, r) for k, p in prec.items() for r in p.get("risks_sharing_an_outline", [])]
     for k, r in shared:
         rep.notes.append(f"risk sharing an outline in {k}: «{r['label']}» is kept as a risk point next to {r['id']}")
-    # --- sizes (what the app reads, and the full crops that the build takes from assets/)
+    # --- sizes (what the app reads and publishes)
     import gzip
     raw = (city.data / "lots.json").read_bytes()
     imgs = [p for sub in ("sheets", "crops") for p in (city.data / sub).glob("*") if p.is_file()] if (city.data / "sheets").exists() else []
-    full = [city.assets / "sheets" / Path(s["image"]).name for s in lots["sheets"].values()]
+    full = [city.data / s["image"] for s in lots["sheets"].values()]
     rep.info(f"{city.id}: lots.json", f"{len(raw) / 1e6:.1f} MB raw, {len(gzip.compress(raw, 6)) / 1e6:.1f} MB gzip")
-    rep.info(f"{city.id}: images in data/ (web, lines, evidence crops)", f"{len(imgs)} files, {sum(p.stat().st_size for p in imgs) / 1e6:.0f} MB")
-    rep.info(f"{city.id}: full crops taken from assets/ by the build", f"{len(full)} files, {sum(p.stat().st_size for p in full if p.exists()) / 1e6:.0f} MB")
+    rep.info(f"{city.id}: images in data/ (web, 3D, lines, evidence crops)", f"{len(imgs)} files, {sum(p.stat().st_size for p in imgs) / 1e6:.0f} MB")
+    rep.info(f"{city.id}: 3D versions of the crops (1,600 px)", f"{len(full)} files, {sum(p.stat().st_size for p in full if p.exists()) / 1e6:.0f} MB")
     # --- verification
     vpath = city.data / "verification.json"
     if vpath.exists():
@@ -196,10 +197,14 @@ def check_city(city: C.City, blocks: list[str] | None, rep: Report, expect_risks
         unmatched = [v for v in mine if (v["block"], v["year"], v["label"]) not in have]
         for v in unmatched:
             rep.notes.append(f"verified risk without a match: {v['block']} {v['year']} «{v['label']}»")
+        # the verification covers the delivered blocks; the added blocks are reviewed by the model (approved deviation 19)
+        added = {c["block"] for c in city.cases if c.get("extension")}
+        delivered = {k for k in have if k[0] not in added}
         if ver.get("date") is not None and full:
-            rep.add(f"{city.id}: risks confirmed by a person", f"{len(verified)} of {len(have)}",
-                    f"{len(have)} of {len(have)}" + (" (26 of 26, approved deviation 11)" if city.id == "new-orleans" else ""),
-                    len(verified) == len(have) and not unmatched)
+            rep.add(f"{city.id}: risks of the delivered blocks confirmed by a person", f"{len(verified)} of {len(delivered)}",
+                    f"{len(delivered)} of {len(delivered)}", len(verified) == len(delivered) and not unmatched)
+            if added:
+                rep.info(f"{city.id}: risks of the added blocks, reviewed on the crops", f"{len(have) - len(delivered)}")
         elif ver.get("date") is not None:
             rep.info(f"{city.id}: risks confirmed by a person in these blocks", f"{len(verified)} of {len(have)}")
     return lots
@@ -239,7 +244,7 @@ def main(argv=None) -> int:
     cities = args.city or [d.name for d in sorted((C.root() / "data").iterdir()) if (d / "lots.json").exists()]
     blocks = args.only.split(",") if args.only else None
     rep = Report()
-    brief_risks = {"new-orleans": 26, "williams": 8}       # BRIEF.md 11.3 says 27 for New Orleans; 26 is approved deviation 11
+    brief_risks = {"new-orleans": 38, "williams": 8}       # 26 in the delivered blocks (deviation 11) and 12 in the added ones (deviation 19)
     for cid in cities:
         city = C.City(cid)
         lots = check_city(city, blocks, rep, brief_risks.get(cid) if not blocks else None)

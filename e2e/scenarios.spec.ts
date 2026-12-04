@@ -286,19 +286,24 @@ test.describe('fit, dark mode and the data figures', () => {
 
   test('New Orleans data figures', async () => {
     const l = lots('new-orleans');
-    expect(Object.keys(l.blocks)).toHaveLength(27);
-    expect(Object.keys(l.sheets)).toHaveLength(104);
-    // approved deviation 17: about 7,900 buildings, within 3%
-    expect(l.buildings.length).toBeGreaterThanOrEqual(7900 * 0.97);
-    expect(l.buildings.length).toBeLessThanOrEqual(7900 * 1.03);
-    // approved deviation 11: 26 risk uses, about half as points
+    // approved deviation 19: the corridor goes on to France St with 16 blocks of 1951
+    expect(Object.keys(l.blocks)).toHaveLength(43);
+    expect(Object.keys(l.sheets)).toHaveLength(120);
+    expect(l.buildings.length).toBeGreaterThanOrEqual(8500 * 0.97);
+    expect(l.buildings.length).toBeLessThanOrEqual(8500 * 1.03);
+    // approved deviations 11 and 19: 26 risk uses in the delivered blocks and 12 in the added ones, about half as points
     const risks = l.buildings.filter((b: any) => b.risk).length + l.risk_points.length;
-    expect(risks).toBe(26);
+    expect(risks).toBe(38);
     expect(l.risk_points.length / risks).toBeGreaterThan(0.35);
     expect(l.risk_points.length / risks).toBeLessThan(0.65);
     const sheets = Object.values<any>(l.precision.sheets);
-    const withOutline = sheets.reduce((s, x) => s + x.readings.with_outline, 0);
-    const used = sheets.reduce((s, x) => s + x.readings.used, 0);
+    // readings with an outline: the brief's figure (about 89%) is measured on the 104 delivered sheets; the readings of
+    // the added blocks also cover house numbers and the far side of the streets
+    const added = new Set(JSON.parse(fs.readFileSync('data/new-orleans/extension/city.json', 'utf8')).cases.map((c: any) => `${c.block}_${c.year}`));
+    const delivered = Object.entries<any>(l.precision.sheets).filter(([k]) => !added.has(k)).map(([, v]) => v);
+    expect(delivered).toHaveLength(104);
+    const withOutline = delivered.reduce((s, x) => s + x.readings.with_outline, 0);
+    const used = delivered.reduce((s, x) => s + x.readings.used, 0);
     expect(withOutline / used).toBeGreaterThan(0.88);
     const errs = sheets.map((s) => s.location_error_m).filter((v) => v != null).sort((a: number, b: number) => a - b);
     expect(errs[Math.floor(errs.length / 2)]).toBeGreaterThan(1.0);

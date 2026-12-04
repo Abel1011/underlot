@@ -1,0 +1,518 @@
+{
+  "case": "c20s_1951",
+  "reader": "Claude Sonnet",
+  "source": "assets",
+  "path": "data/new-orleans/extension/readings/c20s_1951.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        1351,
+        908
+      ],
+      "label": "FRANCIS. T. NICHOLLS' PUBLIC HIGH SCHOOL",
+      "use": "Public high school",
+      "floors": 3,
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        653,
+        1025
+      ],
+      "label": "3",
+      "use": "School building, 3 stories",
+      "floors": 3,
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        1318,
+        961
+      ],
+      "label": "39'",
+      "use": "School wing height mark",
+      "height_ft": 39,
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        1285,
+        1000
+      ],
+      "label": "BUILT 1939",
+      "use": "School wing, built 1939",
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        878,
+        1288
+      ],
+      "label": "3 STAIRS (TILE)",
+      "use": "Stairs, tile",
+      "floors": 3,
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        1330,
+        1545
+      ],
+      "label": "Fireproof Constn. CONC. FR., FLS. & RF. -12\" CONC. CURTAIN WALLS",
+      "use": "School, fireproof construction, concrete frame floors and roof, concrete curtain walls",
+      "floors": 3,
+      "material_label": "CONC.",
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        1290,
+        1872
+      ],
+      "label": "20 - W. G. SKYL'TS",
+      "use": "Wire glass skylights",
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        923,
+        2141
+      ],
+      "label": "3 STAIRS (TILE)",
+      "use": "Stairs, tile",
+      "floors": 3,
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        1704,
+        2124
+      ],
+      "label": "3 STAIRS (TILE)",
+      "use": "Stairs, tile",
+      "floors": 3,
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        978,
+        2321
+      ],
+      "label": "3 TILE 1ST-CONC. 2.&3.",
+      "use": "Stairs/hall, tile first floor, concrete 2nd and 3rd",
+      "floors": 3,
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        948,
+        2363
+      ],
+      "label": "(F.T.N.P.S.)",
+      "use": "School abbreviation note",
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        1073,
+        2341
+      ],
+      "label": "BALC.",
+      "use": "Balcony",
+      "color": "blue",
+      "material": "concrete",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        1290,
+        2310
+      ],
+      "label": "54' HYDS., 50' 1½\" HOSE STAGE CONC.",
+      "use": "Auditorium stage, concrete",
+      "height_ft": 54,
+      "material_label": "Conc.",
+      "color": "blue",
+      "material": "concrete",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        1340,
+        2460
+      ],
+      "label": "AUDITORIUM (CONC.)",
+      "use": "Auditorium",
+      "material_label": "Conc.",
+      "color": "blue",
+      "material": "concrete",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        1300,
+        2528
+      ],
+      "label": "IR. RF. ON STEEL TRUSSES",
+      "use": "Auditorium roof, iron on steel trusses",
+      "material_label": "Ir.",
+      "color": "blue",
+      "material": "concrete",
+      "roof": "iron on steel trusses",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        1296,
+        2718
+      ],
+      "label": "BALCONY",
+      "use": "Auditorium balcony",
+      "color": "blue",
+      "material": "concrete",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 16,
+      "source": "assets",
+      "point_px": [
+        1330,
+        3040
+      ],
+      "label": "54' V.P.S., 50' 1½\" HOSE 1. & BALC.",
+      "use": "Auditorium standpipe note, first floor and balcony",
+      "height_ft": 54,
+      "color": "blue",
+      "material": "concrete",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 17,
+      "source": "assets",
+      "point_px": [
+        1326,
+        3078
+      ],
+      "label": "(F.T.N.P.S.)",
+      "use": "School abbreviation note",
+      "color": "blue",
+      "material": "concrete",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 18,
+      "source": "assets",
+      "point_px": [
+        1884,
+        2410
+      ],
+      "label": "BLR. RM. FIREPROOF CONSTN EXCEPT EXPOSED STEEL IN RF. BR. WALLS, CONC. FL. & RF.",
+      "use": "Boiler room, fireproof construction",
+      "floors": 1,
+      "material_label": "Br.",
+      "color": "pink",
+      "material": "brick",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 19,
+      "source": "assets",
+      "point_px": [
+        1914,
+        2508
+      ],
+      "label": "ELEC. METER",
+      "use": "Electric meter",
+      "color": "pink",
+      "material": "brick",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 20,
+      "source": "assets",
+      "point_px": [
+        1814,
+        2548
+      ],
+      "label": "Fireproof Constn. N.O. BR. WALLS, CONC. FL. & RF.",
+      "use": "Small fireproof structure, brick walls, concrete floor and roof",
+      "floors": 1,
+      "material_label": "Br.",
+      "color": "olive",
+      "material": "brick",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 21,
+      "source": "assets",
+      "point_px": [
+        197,
+        1964
+      ],
+      "label": "D 1",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 22,
+      "source": "assets",
+      "point_px": [
+        194,
+        2019
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 23,
+      "source": "assets",
+      "point_px": [
+        197,
+        2218
+      ],
+      "label": "D 1",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 24,
+      "source": "assets",
+      "point_px": [
+        228,
+        2513
+      ],
+      "label": "H",
+      "use": "Unclear (H or A), partly cut off",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 25,
+      "source": "assets",
+      "point_px": [
+        233,
+        3108
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 26,
+      "source": "assets",
+      "point_px": [
+        2369,
+        906
+      ],
+      "label": "S",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 27,
+      "source": "assets",
+      "point_px": [
+        2361,
+        1096
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 28,
+      "source": "assets",
+      "point_px": [
+        2369,
+        1491
+      ],
+      "label": "A",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 29,
+      "source": "assets",
+      "point_px": [
+        2392,
+        1580
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 30,
+      "source": "assets",
+      "point_px": [
+        2389,
+        2421
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 31,
+      "source": "assets",
+      "point_px": [
+        2359,
+        2503
+      ],
+      "label": "A",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 32,
+      "source": "assets",
+      "point_px": [
+        2386,
+        2713
+      ],
+      "label": "(O.U.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 33,
+      "source": "assets",
+      "point_px": [
+        2361,
+        3126
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    }
+  ],
+  "street_width_labels": [],
+  "mapped": []
+}

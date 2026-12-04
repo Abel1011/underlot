@@ -1,0 +1,61 @@
+{
+  "case": "c17n_1951",
+  "sides": {
+    "x0": {
+      "street": "Gallier St",
+      "typical_ft": 50.0,
+      "edge_px": 637.4,
+      "facing_px": 124.0,
+      "center_px": 380.7,
+      "measured_ft": 85.3,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 74.1,
+      "status": "in doubt",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Congress St",
+      "typical_ft": 50.0,
+      "edge_px": 1911.0,
+      "facing_px": null,
+      "center_px": 2061.5,
+      "measured_ft": null,
+      "labeled_ft": 46.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 590.5,
+      "facing_px": 292.5,
+      "center_px": 441.5,
+      "measured_ft": 49.5,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2028.0,
+      "facing_px": null,
+      "center_px": 2413.2,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

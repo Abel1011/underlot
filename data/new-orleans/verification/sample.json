@@ -356,6 +356,198 @@
     },
     {
       "kind": "building",
+      "id": "c16n-1951-18",
+      "block": "c16n",
+      "year": 1951,
+      "label": "AUTO REP. CONC. FL. PAINT SPRAY'G",
+      "use": "Auto repair with paint spraying",
+      "crop": "verification/crops/c16n-1951-18.jpg",
+      "risk": {
+        "type": "auto_repair",
+        "name": "Auto repair with painting",
+        "detail": "Auto repair shop with painting: oils, solvents and paints with metals"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "building",
+      "id": "c17n-1951-30",
+      "block": "c17n",
+      "year": 1951,
+      "label": "IRON WK'S",
+      "use": "Iron works + Fire protection note: concrete floor, 100 ft of 1½-inch hose, chemical extinguishers + Auto repair and painting",
+      "crop": "verification/crops/c17n-1951-30.jpg",
+      "risk": {
+        "type": "foundry",
+        "name": "Foundry",
+        "detail": "Foundry: heavy metals and slag"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "building",
+      "id": "c17n-1951-35",
+      "block": "c17n",
+      "year": 1951,
+      "label": "FILL'G STA. CONC. FL.",
+      "use": "Store + Filling station + Unlabeled annex",
+      "crop": "verification/crops/c17n-1951-35.jpg",
+      "risk": {
+        "type": "gas_station",
+        "name": "Gas station",
+        "detail": "Gas station: possible buried tanks and fuel spills"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "point",
+      "id": "c17n-1951-pt01",
+      "block": "c17n",
+      "year": 1951,
+      "label": "AUTO REP. & PAINT'G",
+      "use": "Auto repair and painting (shares the outline of c17n-1951-30 with another risk use)",
+      "crop": "verification/crops/c17n-1951-pt01.jpg",
+      "risk": {
+        "type": "auto_repair",
+        "name": "Auto repair with painting",
+        "detail": "Auto repair shop with painting: oils, solvents and paints with metals"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "point",
+      "id": "c17n-1951-pt02",
+      "block": "c17n",
+      "year": 1951,
+      "label": "GT'S.",
+      "use": "Gasoline tanks (no color outline: open area)",
+      "crop": "verification/crops/c17n-1951-pt02.jpg",
+      "risk": {
+        "type": "gas_station",
+        "name": "Gasoline tank",
+        "detail": "Gasoline tank: possible fuel leaks and spills"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "building",
+      "id": "c19n-1951-38",
+      "block": "c19n",
+      "year": 1951,
+      "label": "AUTO REP.",
+      "use": "Auto repair + Unreadable label on building next to auto repair + Dry cleaning with solvent tank",
+      "crop": "verification/crops/c19n-1951-38.jpg",
+      "risk": {
+        "type": "auto_repair",
+        "name": "Dry cleaner with solvent tank",
+        "detail": "Dry cleaner with a solvent tank: chlorinated solvents such as PCE"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "point",
+      "id": "c19n-1951-pt01",
+      "block": "c19n",
+      "year": 1951,
+      "label": "DRY CLEAN'G. SOLVENT T'K. CONC. FL. 12'",
+      "use": "Dry cleaning with solvent tank (shares the outline of c19n-1951-38 with another risk use)",
+      "crop": "verification/crops/c19n-1951-pt01.jpg",
+      "risk": {
+        "type": "dry_cleaner",
+        "name": "Dry cleaner with solvent tank",
+        "detail": "Dry cleaner with a solvent tank: chlorinated solvents such as PCE"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "point",
+      "id": "c19n-1951-pt02",
+      "block": "c19n",
+      "year": 1951,
+      "label": "G.T.",
+      "use": "Gasoline tank (underground, circle at sidewalk) (no color outline: open area)",
+      "crop": "verification/crops/c19n-1951-pt02.jpg",
+      "risk": {
+        "type": "gas_station",
+        "name": "Gasoline tank",
+        "detail": "Gasoline tank: possible fuel leaks and spills"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "point",
+      "id": "c19n-1951-pt03",
+      "block": "c19n",
+      "year": 1951,
+      "label": "G.T.",
+      "use": "Gasoline tank (circle in sidewalk) (no color outline: open area)",
+      "crop": "verification/crops/c19n-1951-pt03.jpg",
+      "risk": {
+        "type": "gas_station",
+        "name": "Gasoline tank",
+        "detail": "Gasoline tank: possible fuel leaks and spills"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "building",
+      "id": "c21s-1951-03",
+      "block": "c21s",
+      "year": 1951,
+      "label": "FILL'G STA.",
+      "use": "Filling station",
+      "crop": "verification/crops/c21s-1951-03.jpg",
+      "risk": {
+        "type": "gas_station",
+        "name": "Gas station",
+        "detail": "Gas station: possible buried tanks and fuel spills"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "point",
+      "id": "c21s-1951-pt01",
+      "block": "c21s",
+      "year": 1951,
+      "label": "G.T'S",
+      "use": "Gasoline tanks (two circles) (no color outline: open area)",
+      "crop": "verification/crops/c21s-1951-pt01.jpg",
+      "risk": {
+        "type": "gas_station",
+        "name": "Gasoline tank",
+        "detail": "Gasoline tank: possible fuel leaks and spills"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "building",
+      "id": "c23s-1951-22",
+      "block": "c23s",
+      "year": 1951,
+      "label": "BATTERY REP.",
+      "use": "Battery repair shop",
+      "crop": "verification/crops/c23s-1951-22.jpg",
+      "risk": {
+        "type": "auto_repair",
+        "name": "Auto repair",
+        "detail": "Auto repair shop or garage: oils, solvents and metals"
+      },
+      "read_by": "Claude Sonnet",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "building",
       "id": "m395-1951-06",
       "block": "m395",
       "year": 1951,
@@ -513,19 +705,6 @@
     },
     {
       "kind": "building",
-      "id": "c08s-1887-60",
-      "block": "c08s",
-      "year": 1887,
-      "label": "124 1/2, 124",
-      "use": "Unlabeled building (probably a dwelling)",
-      "material": "wood",
-      "floors": 1,
-      "floors_source": "number of floors on the sheet",
-      "risk": null,
-      "crop": "verification/crops/c08s-1887-60.jpg"
-    },
-    {
-      "kind": "building",
       "id": "c08s-1887-90",
       "block": "c08s",
       "year": 1887,
@@ -536,19 +715,6 @@
       "floors_source": "number of floors on the sheet",
       "risk": null,
       "crop": "verification/crops/c08s-1887-90.jpg"
-    },
-    {
-      "kind": "building",
-      "id": "c09n-1896-10",
-      "block": "c09n",
-      "year": 1896,
-      "label": "2826 D.",
-      "use": "Dwelling",
-      "material": "wood",
-      "floors": 1,
-      "floors_source": "number of floors on the sheet",
-      "risk": null,
-      "crop": "verification/crops/c09n-1896-10.jpg"
     },
     {
       "kind": "building",
@@ -588,19 +754,6 @@
       "floors_source": "number of floors on the sheet",
       "risk": null,
       "crop": "verification/crops/c11n-1908-54.jpg"
-    },
-    {
-      "kind": "building",
-      "id": "c11s-1951-69",
-      "block": "c11s",
-      "year": 1951,
-      "label": "A.  (1029⅓)",
-      "use": "Private garage",
-      "material": "wood",
-      "floors": 1,
-      "floors_source": "number of floors on the sheet",
-      "risk": null,
-      "crop": "verification/crops/c11s-1951-69.jpg"
     },
     {
       "kind": "building",
@@ -656,29 +809,68 @@
     },
     {
       "kind": "building",
-      "id": "c14s-1951-05",
-      "block": "c14s",
+      "id": "c18s-1951-31",
+      "block": "c18s",
       "year": 1951,
-      "label": "D. (3228) | D. (3230)",
+      "label": "D. | D.",
       "use": "Dwelling",
       "material": "wood",
       "floors": 1,
       "floors_source": "number of floors on the sheet",
       "risk": null,
-      "crop": "verification/crops/c14s-1951-05.jpg"
+      "crop": "verification/crops/c18s-1951-31.jpg"
     },
     {
       "kind": "building",
-      "id": "m369-1908-110",
-      "block": "m369",
-      "year": 1908,
-      "label": "2535 D",
-      "use": "Dwelling",
+      "id": "c22s-1951-25",
+      "block": "c22s",
+      "year": 1951,
+      "label": "STGE",
+      "use": "Storage",
       "material": "wood",
-      "floors": 2,
+      "floors": 1,
       "floors_source": "number of floors on the sheet",
       "risk": null,
-      "crop": "verification/crops/m369-1908-110.jpg"
+      "crop": "verification/crops/c22s-1951-25.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "c23s-1951-12",
+      "block": "c23s",
+      "year": 1951,
+      "label": "A",
+      "use": "Auto house / garage",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/c23s-1951-12.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m394-1896-65",
+      "block": "m394",
+      "year": 1896,
+      "label": "2407 D.",
+      "use": "Dwelling",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m394-1896-65.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m395-1896-20",
+      "block": "m395",
+      "year": 1896,
+      "label": "Dray 1½",
+      "use": "Carriage house",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m395-1896-20.jpg"
     }
   ]
 }

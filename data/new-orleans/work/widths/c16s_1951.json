@@ -1,0 +1,70 @@
+{
+  "case": "c16s_1951",
+  "sides": {
+    "x0": {
+      "street": "Desire St",
+      "typical_ft": 50.0,
+      "edge_px": 647.6,
+      "facing_px": null,
+      "center_px": 497.1,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "x1": {
+      "street": "Gallier St",
+      "typical_ft": 50.0,
+      "edge_px": 2074.6,
+      "facing_px": null,
+      "center_px": 2225.1,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 865.0,
+      "facing_px": null,
+      "center_px": 479.8,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "128'",
+          "point_px": [
+            626,
+            471
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 3191.7,
+      "facing_px": null,
+      "center_px": 3342.2,
+      "measured_ft": null,
+      "labeled_ft": 45.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

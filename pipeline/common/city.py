@@ -82,6 +82,8 @@ class City:
         self.data = data_dir(city_id)
         self.cfg = read_json(self.assets / "city.json")
         self.osm = read_json(self.assets / "osm.json")
+        self.extension = self.data / "extension"
+        self._extend()
         self.origin = tuple(self.cfg["local_origin"])
         self.blocks: dict = self.cfg["blocks"]
         self.cases: list = self.cfg["cases"]
@@ -91,6 +93,42 @@ class City:
         self.median_avenues: set = set(self.cfg.get("median_avenues", [])) | set(P.MEDIAN_AVENUES.get(city_id, []))
         self._streets_by_short: dict | None = None
         self.refined_crossings: dict = {}
+
+    def _extend(self) -> None:
+        """Blocks added after the delivery (BRIEF.md section 4, "Adding blocks").
+
+        assets/ stays as delivered, so new blocks live in data/<city>/extension/: a city.json with `blocks`,
+        `crossings`, `cases`, `street_widths_ft` and, optionally, `description`, `years` and `corridor_cross_streets`, plus an osm.json with
+        the `buildings`, `streets` and `crossings` of the new area, and the crops and readings of the new cases.
+        Each extension case is marked so its crop and readings are read from the extension folder.
+        """
+        cfg_path, osm_path = self.extension / "city.json", self.extension / "osm.json"
+        if not cfg_path.exists():
+            return
+        ext = read_json(cfg_path)
+        self.cfg = dict(self.cfg)
+        self.cfg["blocks"] = {**self.cfg["blocks"], **ext.get("blocks", {})}
+        self.cfg["crossings"] = list(self.cfg["crossings"]) + list(ext.get("crossings", []))
+        self.cfg["cases"] = list(self.cfg["cases"]) + [{**c, "extension": True} for c in ext.get("cases", [])]
+        self.cfg["street_widths_ft"] = {**self.cfg["street_widths_ft"], **ext.get("street_widths_ft", {})}
+        for k in ("description", "years"):
+            if k in ext:
+                self.cfg[k] = ext[k]
+        if ext.get("corridor_cross_streets") and self.cfg.get("corridor"):
+            cor = dict(self.cfg["corridor"])
+            cor["cross_streets"] = list(cor["cross_streets"]) + [s for s in ext["corridor_cross_streets"] if s not in cor["cross_streets"]]
+            self.cfg["corridor"] = cor
+        if osm_path.exists():
+            eo = read_json(osm_path)
+            self.osm = dict(self.osm)
+            seen = {b["osm_id"] for b in self.osm["buildings"]}
+            self.osm["buildings"] = list(self.osm["buildings"]) + [b for b in eo.get("buildings", []) if b["osm_id"] not in seen]
+            self.osm["streets"] = list(self.osm["streets"]) + list(eo.get("streets", []))
+            self.osm["crossings"] = {**self.osm["crossings"], **eo.get("crossings", {})}
+
+    def case_dir(self, case) -> Path:
+        """The folder that holds a case's crop and readings: assets/ for delivered cases, the extension otherwise."""
+        return self.extension if case.get("extension") else self.assets
 
     # --- cases
     def case_key(self, case) -> str:
@@ -112,7 +150,7 @@ class City:
         return out
 
     def crop_path(self, case) -> Path:
-        return self.assets / case["image"]
+        return self.case_dir(case) / case["image"]
 
     # --- streets and crossings
     def street_width_ft(self, block_id: str, street: str) -> float:

@@ -1,0 +1,61 @@
+{
+  "case": "c17s_1951",
+  "sides": {
+    "x0": {
+      "street": "Gallier St",
+      "typical_ft": 50.0,
+      "edge_px": 599.9,
+      "facing_px": 300.0,
+      "center_px": 449.9,
+      "measured_ft": 49.8,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Congress St",
+      "typical_ft": 50.0,
+      "edge_px": 1893.5,
+      "facing_px": 2166.4,
+      "center_px": 2030.0,
+      "measured_ft": 45.3,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 850.5,
+      "facing_px": null,
+      "center_px": 465.3,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 3214.5,
+      "facing_px": 3478.7,
+      "center_px": 3346.6,
+      "measured_ft": 43.9,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

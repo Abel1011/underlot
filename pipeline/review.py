@@ -32,7 +32,7 @@ def load_corrections(city: C.City, variant: str) -> dict:
             if keep(pt):
                 merged["risk_points"].append({**pt, "source": source})
         for key, rv in (doc.get("risk_review") or {}).items():
-            if source == "assets" or variant == "compare":
+            if source == "assets" or variant == "compare" or rv.get("published") is True:
                 merged["risk_review"].append({"key": key, **rv, "source": source})
     return merged
 

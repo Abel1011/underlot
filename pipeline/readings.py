@@ -26,7 +26,7 @@ def reading_path(city: C.City, case: dict, variant: str):
         new = city.data / "readings" / f'{city.case_key(case)}.json'
         if new.exists():
             return new, "data"
-    return city.assets / case["readings"], "assets"
+    return city.case_dir(case) / case["readings"], "assets"
 
 
 def keep_material_label(label):

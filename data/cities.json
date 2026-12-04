@@ -3,7 +3,7 @@
     "id": "new-orleans",
     "name": "New Orleans, Louisiana",
     "short_name": "New Orleans",
-    "description": "St. Claude Ave corridor (Marigny, St. Roch and Bywater): 27 blocks between Elysian Fields Ave and Desire St.",
+    "description": "St. Claude Ave corridor (Marigny, St. Roch and Bywater): 43 blocks between Elysian Fields Ave and France St.",
     "center": [
       -90.051,
       29.969
@@ -14,7 +14,7 @@
       "note": "Search by address or site name; records that are not online can be requested as a public records request."
     },
     "located_sheets": 1711,
-    "blocks_processed": 27,
+    "blocks_processed": 43,
     "years": [
       1887,
       1893,

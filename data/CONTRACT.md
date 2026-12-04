@@ -16,11 +16,11 @@ Paths inside `lots.json` are relative to `data/<city>/`.
 | `data/<city>/verification/sample.json` + `verification/crops/` | the sample for the verification page |
 | `data/<city>/pipeline_check.json` | reader agreement of the test blocks |
 | `data/<city>/sheets/<block>_<year>_web.jpg`, `_lines.png` | 1,400 px web image for the map, line drawing for "Lines only" |
-| `data/<city>/sheets/<block>_<year>.jpg` | the full crop, **supplied by the build from `assets/<city>/sheets/`** (not stored in `data/`) |
+| `data/<city>/sheets/<block>_<year>_3d.jpg` | 1,600 px version of the crop for the 3D viewer (the full crops stay in `assets/`, approved deviation 4) |
 | `data/<city>/crops/<id>.jpg` | evidence crop of each risk |
 
-Built figures: New Orleans 7,748 buildings, 26 risk uses (12 as risk points); Williams 143 buildings, 8 risk uses (2 as risk points).
-`BRIEF.md` 11.3 says 27 risk uses in New Orleans; 26 is approved deviation 11.
+Built figures: New Orleans 8,509 buildings, 38 risk uses (18 as risk points); Williams 143 buildings, 8 risk uses (2 as risk points).
+`BRIEF.md` 11.3 says 27 risk uses in New Orleans; 26 is approved deviation 11, and the 16 blocks added to France St bring it to 38 (deviation 19).
 
 ## `cities.json`
 
@@ -31,7 +31,7 @@ A list. Each entry: `id`, `name`, `short_name`, `description`, `center` [lon, la
   "id": "new-orleans",
   "name": "New Orleans, Louisiana",
   "short_name": "New Orleans",
-  "description": "St. Claude Ave corridor (Marigny, St. Roch and Bywater): 27 blocks between Elysian Fields Ave and Desire St.",
+  "description": "St. Claude Ave corridor (Marigny, St. Roch and Bywater): 43 blocks between Elysian Fields Ave and France St.",
   "center": [
     -90.051,
     29.969
@@ -42,7 +42,7 @@ A list. Each entry: `id`, `name`, `short_name`, `description`, `center` [lon, la
     "note": "Search by address or site name; records that are not online can be requested as a public records request."
   },
   "located_sheets": 1711,
-  "blocks_processed": 27,
+  "blocks_processed": 43,
   "years": [
     1887,
     1893,
@@ -69,7 +69,7 @@ Top-level keys: `city`, `name`, `description`, `local_origin` (`lon`, `lat`), `y
   "sheet_number": "913",
   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0913",
-  "image": "sheets/c11s_1951.jpg",
+  "image": "sheets/c11s_1951_3d.jpg",
   "image_web": "sheets/c11s_1951_web.jpg",
   "image_lines": "sheets/c11s_1951_lines.png",
   "crop_to_sheet": [

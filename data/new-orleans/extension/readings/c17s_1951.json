@@ -1,0 +1,673 @@
+{
+ "case": "c17s_1951",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    2199,
+    931
+   ],
+   "label": "S. (3600)",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2292,
+    926
+   ],
+   "label": "D. (360?)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    2186,
+    1119
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    2204,
+    1341
+   ],
+   "label": "A. (1041)",
+   "use": "Automobile house (garage)",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    2299,
+    1256
+   ],
+   "label": "(O.U.)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    211,
+    1011
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    206,
+    1256
+   ],
+   "label": "(O.U.)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    246,
+    1980
+   ],
+   "label": "D. (1024)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    246,
+    2170
+   ],
+   "label": "D. (1020)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    216,
+    2310
+   ],
+   "label": "D. (1018)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    249,
+    2562
+   ],
+   "label": "D. (1012)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    261,
+    2804
+   ],
+   "label": "(O.U.)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    261,
+    3159
+   ],
+   "label": "D. (3431)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    736,
+    2125
+   ],
+   "label": "SISTERS CONVENT CONC. FLS. WOOD RF.",
+   "use": "Convent",
+   "floors": 2,
+   "height_ft": 28,
+   "color": "pink",
+   "material": "brick",
+   "roof": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1096,
+    1865
+   ],
+   "label": "Bnd Rm",
+   "use": "Boiler/band room (faint, under paste-over slip)",
+   "color": null,
+   "material": null,
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1290,
+    1756
+   ],
+   "label": "Fire Proof Constn.",
+   "use": "Construction note",
+   "color": null,
+   "material": null,
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1254,
+    1880
+   ],
+   "label": "BOILER R'M 1ST",
+   "use": "Boiler room",
+   "floors": 1,
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1319,
+    1925
+   ],
+   "label": "1ST BR.",
+   "use": "Annex room, first story",
+   "floors": 1,
+   "material_label": "Br.",
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1354,
+    2135
+   ],
+   "label": "AUDITORIUM & GYM.",
+   "use": "Auditorium and gymnasium",
+   "floors": 2,
+   "height_ft": 26,
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1001,
+    2385
+   ],
+   "label": "Fire Pro[of]",
+   "use": "Construction note (covered passage)",
+   "color": "olive gray",
+   "material": "concrete",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1191,
+    2519
+   ],
+   "label": "PROOF CONC. RF.",
+   "use": "Covered passage, fireproof, concrete roof",
+   "color": "olive gray",
+   "material": "concrete",
+   "roof": "concrete",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    759,
+    2549
+   ],
+   "label": "OPEN. 1ST",
+   "use": "Open shed",
+   "floors": 1,
+   "color": null,
+   "material": null,
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    736,
+    2959
+   ],
+   "label": "FEMALE ORPHAN ASYLUM OF THE IMMACULATE CONCEPTION",
+   "use": "Orphanage",
+   "floors": 3,
+   "height_ft": 44,
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1116,
+    2759
+   ],
+   "label": "CHAPEL OF THE HOLY CROSS",
+   "use": "Chapel",
+   "floors": 2,
+   "height_ft": 24,
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1016,
+    3151
+   ],
+   "label": "2 (circled)",
+   "use": "Round structure at chapel base",
+   "floors": 2,
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    899,
+    2651
+   ],
+   "label": "3",
+   "use": "Unlabeled annex",
+   "floors": 3,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    946,
+    2787
+   ],
+   "label": "1",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    906,
+    3044
+   ],
+   "label": "2ND",
+   "use": "Unlabeled annex",
+   "floors": 2,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    894,
+    3127
+   ],
+   "label": "1",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    894,
+    3194
+   ],
+   "label": "1",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1269,
+    3024
+   ],
+   "label": "2ND",
+   "use": "Unlabeled annex",
+   "floors": 2,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1599,
+    2779
+   ],
+   "label": "ACADEMY OF HOLY ANGELS (3523)",
+   "use": "School",
+   "floors": 3,
+   "height_ft": 47,
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1584,
+    2882
+   ],
+   "label": "WOOD POSTS",
+   "use": "Support note (wood posts)",
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2204,
+    1453
+   ],
+   "label": "D. (1039)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    2259,
+    1673
+   ],
+   "label": "D. (1033)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2214,
+    1788
+   ],
+   "label": "D. (1031)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2216,
+    1870
+   ],
+   "label": "D. (1029)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2214,
+    1997
+   ],
+   "label": "D. (1027)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2214,
+    2077
+   ],
+   "label": "D. (1025)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2219,
+    2415
+   ],
+   "label": "D. (1017)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2224,
+    2479
+   ],
+   "label": "D. (1015)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2222,
+    2619
+   ],
+   "label": "D. (1013)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2224,
+    2697
+   ],
+   "label": "D. (1011)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2222,
+    2779
+   ],
+   "label": "D. (1009)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2226,
+    3159
+   ],
+   "label": "D. (3601)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2304,
+    3159
+   ],
+   "label": "D. (360?)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    2272,
+    2889
+   ],
+   "label": "(O.U.)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1379,
+    3529
+   ],
+   "label": "D. (3516)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1479,
+    3534
+   ],
+   "label": "A. (3518)",
+   "use": "Automobile house (garage)",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1534,
+    3524
+   ],
+   "label": "A.",
+   "use": "Automobile house (garage)",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1859,
+    3519
+   ],
+   "label": "D. (940)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  }
+ ],
+ "street_width_labels": []
+}

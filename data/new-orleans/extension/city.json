@@ -1,0 +1,2710 @@
+{
+ "note": "Blocks added after the delivery: the St Claude Ave corridor from Desire St to France St, 1951 sheets only.",
+ "description": "St. Claude Ave corridor (Marigny, St. Roch and Bywater): 43 blocks between Elysian Fields Ave and France St.",
+ "blocks": {
+  "c16n": {
+   "name": "St Claude Ave between Desire St and Gallier St (Marais St side)",
+   "streets": {
+    "x0": "Desire St",
+    "x1": "Gallier St",
+    "y0": "Marais St",
+    "y1": "St Claude Ave"
+   }
+  },
+  "c16s": {
+   "name": "St Claude Ave between Desire St and Gallier St (N Rampart St side)",
+   "streets": {
+    "x0": "Desire St",
+    "x1": "Gallier St",
+    "y0": "St Claude Ave",
+    "y1": "N Rampart St"
+   }
+  },
+  "c17n": {
+   "name": "St Claude Ave between Gallier St and Congress St (Marais St side)",
+   "streets": {
+    "x0": "Gallier St",
+    "x1": "Congress St",
+    "y0": "Marais St",
+    "y1": "St Claude Ave"
+   }
+  },
+  "c17s": {
+   "name": "St Claude Ave between Gallier St and Congress St (N Rampart St side)",
+   "streets": {
+    "x0": "Gallier St",
+    "x1": "Congress St",
+    "y0": "St Claude Ave",
+    "y1": "N Rampart St"
+   }
+  },
+  "c18n": {
+   "name": "St Claude Ave between Congress St and Independence St (Marais St side)",
+   "streets": {
+    "x0": "Congress St",
+    "x1": "Independence St",
+    "y0": "Marais St",
+    "y1": "St Claude Ave"
+   }
+  },
+  "c18s": {
+   "name": "St Claude Ave between Congress St and Independence St (N Rampart St side)",
+   "streets": {
+    "x0": "Congress St",
+    "x1": "Independence St",
+    "y0": "St Claude Ave",
+    "y1": "N Rampart St"
+   }
+  },
+  "c19n": {
+   "name": "St Claude Ave between Independence St and Pauline St (Marais St side)",
+   "streets": {
+    "x0": "Independence St",
+    "x1": "Pauline St",
+    "y0": "Marais St",
+    "y1": "St Claude Ave"
+   }
+  },
+  "c19s": {
+   "name": "St Claude Ave between Independence St and Pauline St (N Rampart St side)",
+   "streets": {
+    "x0": "Independence St",
+    "x1": "Pauline St",
+    "y0": "St Claude Ave",
+    "y1": "N Rampart St"
+   }
+  },
+  "c20n": {
+   "name": "St Claude Ave between Pauline St and Alvar St (Marais St side)",
+   "streets": {
+    "x0": "Pauline St",
+    "x1": "Alvar St",
+    "y0": "Marais St",
+    "y1": "St Claude Ave"
+   }
+  },
+  "c20s": {
+   "name": "St Claude Ave between Pauline St and Alvar St (N Rampart St side)",
+   "streets": {
+    "x0": "Pauline St",
+    "x1": "Alvar St",
+    "y0": "St Claude Ave",
+    "y1": "N Rampart St"
+   }
+  },
+  "c21n": {
+   "name": "St Claude Ave between Alvar St and Bartholomew St (Marais St side)",
+   "streets": {
+    "x0": "Alvar St",
+    "x1": "Bartholomew St",
+    "y0": "Marais St",
+    "y1": "St Claude Ave"
+   }
+  },
+  "c21s": {
+   "name": "St Claude Ave between Alvar St and Bartholomew St (N Rampart St side)",
+   "streets": {
+    "x0": "Alvar St",
+    "x1": "Bartholomew St",
+    "y0": "St Claude Ave",
+    "y1": "N Rampart St"
+   }
+  },
+  "c22n": {
+   "name": "St Claude Ave between Bartholomew St and Mazant St (Marais St side)",
+   "streets": {
+    "x0": "Bartholomew St",
+    "x1": "Mazant St",
+    "y0": "Marais St",
+    "y1": "St Claude Ave"
+   }
+  },
+  "c22s": {
+   "name": "St Claude Ave between Bartholomew St and Mazant St (N Rampart St side)",
+   "streets": {
+    "x0": "Bartholomew St",
+    "x1": "Mazant St",
+    "y0": "St Claude Ave",
+    "y1": "N Rampart St"
+   }
+  },
+  "c23n": {
+   "name": "St Claude Ave between Mazant St and France St (Marais St side)",
+   "streets": {
+    "x0": "Mazant St",
+    "x1": "France St",
+    "y0": "Marais St",
+    "y1": "St Claude Ave"
+   }
+  },
+  "c23s": {
+   "name": "St Claude Ave between Mazant St and France St (N Rampart St side)",
+   "streets": {
+    "x0": "Mazant St",
+    "x1": "France St",
+    "y0": "St Claude Ave",
+    "y1": "N Rampart St"
+   }
+  }
+ },
+ "crossings": [
+  [
+   "Gallier St",
+   "Marais St",
+   "Gallier St x Marais St"
+  ],
+  [
+   "Gallier St",
+   "St Claude Ave",
+   "Gallier St x St Claude Ave"
+  ],
+  [
+   "Gallier St",
+   "N Rampart St",
+   "Gallier St x N Rampart St"
+  ],
+  [
+   "Congress St",
+   "Marais St",
+   "Congress St x Marais St"
+  ],
+  [
+   "Congress St",
+   "St Claude Ave",
+   "Congress St x St Claude Ave"
+  ],
+  [
+   "Congress St",
+   "N Rampart St",
+   "Congress St x N Rampart St"
+  ],
+  [
+   "Independence St",
+   "Marais St",
+   "Independence St x Marais St"
+  ],
+  [
+   "Independence St",
+   "St Claude Ave",
+   "Independence St x St Claude Ave"
+  ],
+  [
+   "Independence St",
+   "N Rampart St",
+   "Independence St x N Rampart St"
+  ],
+  [
+   "Pauline St",
+   "Marais St",
+   "Pauline St x Marais St"
+  ],
+  [
+   "Pauline St",
+   "St Claude Ave",
+   "Pauline St x St Claude Ave"
+  ],
+  [
+   "Pauline St",
+   "N Rampart St",
+   "Pauline St x N Rampart St"
+  ],
+  [
+   "Alvar St",
+   "Marais St",
+   "Alvar St x Marais St"
+  ],
+  [
+   "Alvar St",
+   "St Claude Ave",
+   "Alvar St x St Claude Ave"
+  ],
+  [
+   "Alvar St",
+   "N Rampart St",
+   "Alvar St x N Rampart St"
+  ],
+  [
+   "Bartholomew St",
+   "Marais St",
+   "Bartholomew St x Marais St"
+  ],
+  [
+   "Bartholomew St",
+   "St Claude Ave",
+   "Bartholomew St x St Claude Ave"
+  ],
+  [
+   "Bartholomew St",
+   "N Rampart St",
+   "Bartholomew St x N Rampart St"
+  ],
+  [
+   "Mazant St",
+   "Marais St",
+   "Mazant St x Marais St"
+  ],
+  [
+   "Mazant St",
+   "St Claude Ave",
+   "Mazant St x St Claude Ave"
+  ],
+  [
+   "Mazant St",
+   "N Rampart St",
+   "Mazant St x N Rampart St"
+  ],
+  [
+   "France St",
+   "Marais St",
+   "France St x Marais St"
+  ],
+  [
+   "France St",
+   "St Claude Ave",
+   "France St x St Claude Ave"
+  ],
+  [
+   "France St",
+   "N Rampart St",
+   "France St x N Rampart St"
+  ]
+ ],
+ "cases": [
+  {
+   "block": "c16n",
+   "year": 1951,
+   "sheet_number": "916",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p916",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0916",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c16n_1951.jpg",
+   "readings": "readings/c16n_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p916",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       463,
+       575
+      ],
+      "lonlat": [
+       -90.0402336992144,
+       29.96769797914712
+      ]
+     },
+     {
+      "px": [
+       5243,
+       612
+      ],
+      "lonlat": [
+       -90.03778019086587,
+       29.96713166956195
+      ]
+     },
+     {
+      "px": [
+       5239,
+       7631
+      ],
+      "lonlat": [
+       -90.03869707331481,
+       29.964027943873077
+      ]
+     },
+     {
+      "px": [
+       446,
+       7626
+      ],
+      "lonlat": [
+       -90.04113242261971,
+       29.96457775810191
+      ]
+     },
+     {
+      "px": [
+       3146,
+       4589
+      ],
+      "lonlat": [
+       -90.03939731848376,
+       29.965623079063363
+      ]
+     },
+     {
+      "px": [
+       3552,
+       4584
+      ],
+      "lonlat": [
+       -90.0391808264351,
+       29.965570098077322
+      ]
+     },
+     {
+      "px": [
+       3145,
+       5235
+      ],
+      "lonlat": [
+       -90.03947070562239,
+       29.965334862209872
+      ]
+     },
+     {
+      "px": [
+       3552,
+       5231
+      ],
+      "lonlat": [
+       -90.03927256030704,
+       29.965292477264796
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999984,
+     0.005588,
+     -10.034567
+    ],
+    [
+     -0.005588,
+     0.999984,
+     141.448221
+    ]
+   ],
+   "px_per_ft": 6.019,
+   "block_corners_px": {
+    "nw": [
+     482.3,
+     451.4
+    ],
+    "ne": [
+     2206.0,
+     451.4
+    ],
+    "se": [
+     2210.1,
+     2422.6
+    ],
+    "sw": [
+     451.4,
+     2376.1
+    ]
+   }
+  },
+  {
+   "block": "c16s",
+   "year": 1951,
+   "sheet_number": "916",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p916",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0916",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c16s_1951.jpg",
+   "readings": "readings/c16s_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p916",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       463,
+       575
+      ],
+      "lonlat": [
+       -90.0402336992144,
+       29.96769797914712
+      ]
+     },
+     {
+      "px": [
+       5243,
+       612
+      ],
+      "lonlat": [
+       -90.03778019086587,
+       29.96713166956195
+      ]
+     },
+     {
+      "px": [
+       5239,
+       7631
+      ],
+      "lonlat": [
+       -90.03869707331481,
+       29.964027943873077
+      ]
+     },
+     {
+      "px": [
+       446,
+       7626
+      ],
+      "lonlat": [
+       -90.04113242261971,
+       29.96457775810191
+      ]
+     },
+     {
+      "px": [
+       3146,
+       4589
+      ],
+      "lonlat": [
+       -90.03939731848376,
+       29.965623079063363
+      ]
+     },
+     {
+      "px": [
+       3552,
+       4584
+      ],
+      "lonlat": [
+       -90.0391808264351,
+       29.965570098077322
+      ]
+     },
+     {
+      "px": [
+       3145,
+       5235
+      ],
+      "lonlat": [
+       -90.03947070562239,
+       29.965334862209872
+      ]
+     },
+     {
+      "px": [
+       3552,
+       5231
+      ],
+      "lonlat": [
+       -90.03927256030704,
+       29.965292477264796
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999783,
+     -0.020834,
+     12.739937
+    ],
+    [
+     0.020834,
+     0.999783,
+     2054.281547
+    ]
+   ],
+   "px_per_ft": 6.019,
+   "block_corners_px": {
+    "nw": [
+     451.4,
+     451.4
+    ],
+    "ne": [
+     2210.7,
+     451.4
+    ],
+    "se": [
+     2239.5,
+     3332.2
+    ],
+    "sw": [
+     542.8,
+     3352.1
+    ]
+   }
+  },
+  {
+   "block": "c17n",
+   "year": 1951,
+   "sheet_number": "916",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p916",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0916",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c17n_1951.jpg",
+   "readings": "readings/c17n_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p916",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       463,
+       575
+      ],
+      "lonlat": [
+       -90.0402336992144,
+       29.96769797914712
+      ]
+     },
+     {
+      "px": [
+       5243,
+       612
+      ],
+      "lonlat": [
+       -90.03778019086587,
+       29.96713166956195
+      ]
+     },
+     {
+      "px": [
+       5239,
+       7631
+      ],
+      "lonlat": [
+       -90.03869707331481,
+       29.964027943873077
+      ]
+     },
+     {
+      "px": [
+       446,
+       7626
+      ],
+      "lonlat": [
+       -90.04113242261971,
+       29.96457775810191
+      ]
+     },
+     {
+      "px": [
+       3146,
+       4589
+      ],
+      "lonlat": [
+       -90.03939731848376,
+       29.965623079063363
+      ]
+     },
+     {
+      "px": [
+       3552,
+       4584
+      ],
+      "lonlat": [
+       -90.0391808264351,
+       29.965570098077322
+      ]
+     },
+     {
+      "px": [
+       3145,
+       5235
+      ],
+      "lonlat": [
+       -90.03947070562239,
+       29.965334862209872
+      ]
+     },
+     {
+      "px": [
+       3552,
+       5231
+      ],
+      "lonlat": [
+       -90.03927256030704,
+       29.965292477264796
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999597,
+     -0.028382,
+     1760.03533
+    ],
+    [
+     0.028382,
+     0.999597,
+     116.482707
+    ]
+   ],
+   "px_per_ft": 6.019,
+   "block_corners_px": {
+    "nw": [
+     451.4,
+     451.4
+    ],
+    "ne": [
+     2034.8,
+     451.4
+    ],
+    "se": [
+     2088.1,
+     2383.2
+    ],
+    "sw": [
+     522.5,
+     2421.3
+    ]
+   }
+  },
+  {
+   "block": "c17s",
+   "year": 1951,
+   "sheet_number": "916",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p916",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0916",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c17s_1951.jpg",
+   "readings": "readings/c17s_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p916",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       463,
+       575
+      ],
+      "lonlat": [
+       -90.0402336992144,
+       29.96769797914712
+      ]
+     },
+     {
+      "px": [
+       5243,
+       612
+      ],
+      "lonlat": [
+       -90.03778019086587,
+       29.96713166956195
+      ]
+     },
+     {
+      "px": [
+       5239,
+       7631
+      ],
+      "lonlat": [
+       -90.03869707331481,
+       29.964027943873077
+      ]
+     },
+     {
+      "px": [
+       446,
+       7626
+      ],
+      "lonlat": [
+       -90.04113242261971,
+       29.96457775810191
+      ]
+     },
+     {
+      "px": [
+       3146,
+       4589
+      ],
+      "lonlat": [
+       -90.03939731848376,
+       29.965623079063363
+      ]
+     },
+     {
+      "px": [
+       3552,
+       4584
+      ],
+      "lonlat": [
+       -90.0391808264351,
+       29.965570098077322
+      ]
+     },
+     {
+      "px": [
+       3145,
+       5235
+      ],
+      "lonlat": [
+       -90.03947070562239,
+       29.965334862209872
+      ]
+     },
+     {
+      "px": [
+       3552,
+       5231
+      ],
+      "lonlat": [
+       -90.03927256030704,
+       29.965292477264796
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999992,
+     -0.00401,
+     1744.253505
+    ],
+    [
+     0.00401,
+     0.999992,
+     2098.355575
+    ]
+   ],
+   "px_per_ft": 6.019,
+   "block_corners_px": {
+    "nw": [
+     471.1,
+     451.4
+    ],
+    "ne": [
+     2037.3,
+     451.4
+    ],
+    "se": [
+     2057.6,
+     3301.4
+    ],
+    "sw": [
+     451.4,
+     3332.3
+    ]
+   }
+  },
+  {
+   "block": "c18n",
+   "year": 1951,
+   "sheet_number": "916",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p916",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0916",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c18n_1951.jpg",
+   "readings": "readings/c18n_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p916",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       463,
+       575
+      ],
+      "lonlat": [
+       -90.0402336992144,
+       29.96769797914712
+      ]
+     },
+     {
+      "px": [
+       5243,
+       612
+      ],
+      "lonlat": [
+       -90.03778019086587,
+       29.96713166956195
+      ]
+     },
+     {
+      "px": [
+       5239,
+       7631
+      ],
+      "lonlat": [
+       -90.03869707331481,
+       29.964027943873077
+      ]
+     },
+     {
+      "px": [
+       446,
+       7626
+      ],
+      "lonlat": [
+       -90.04113242261971,
+       29.96457775810191
+      ]
+     },
+     {
+      "px": [
+       3146,
+       4589
+      ],
+      "lonlat": [
+       -90.03939731848376,
+       29.965623079063363
+      ]
+     },
+     {
+      "px": [
+       3552,
+       4584
+      ],
+      "lonlat": [
+       -90.0391808264351,
+       29.965570098077322
+      ]
+     },
+     {
+      "px": [
+       3145,
+       5235
+      ],
+      "lonlat": [
+       -90.03947070562239,
+       29.965334862209872
+      ]
+     },
+     {
+      "px": [
+       3552,
+       5231
+      ],
+      "lonlat": [
+       -90.03927256030704,
+       29.965292477264796
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999894,
+     0.014586,
+     3293.54087
+    ],
+    [
+     -0.014586,
+     0.999894,
+     181.117255
+    ]
+   ],
+   "px_per_ft": 6.019,
+   "block_corners_px": {
+    "nw": [
+     481.1,
+     451.4
+    ],
+    "ne": [
+     1962.9,
+     451.4
+    ],
+    "se": [
+     1906.4,
+     2385.7
+    ],
+    "sw": [
+     451.4,
+     2383.7
+    ]
+   }
+  },
+  {
+   "block": "c18s",
+   "year": 1951,
+   "sheet_number": "916",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p916",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0916",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c18s_1951.jpg",
+   "readings": "readings/c18s_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p916",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       463,
+       575
+      ],
+      "lonlat": [
+       -90.0402336992144,
+       29.96769797914712
+      ]
+     },
+     {
+      "px": [
+       5243,
+       612
+      ],
+      "lonlat": [
+       -90.03778019086587,
+       29.96713166956195
+      ]
+     },
+     {
+      "px": [
+       5239,
+       7631
+      ],
+      "lonlat": [
+       -90.03869707331481,
+       29.964027943873077
+      ]
+     },
+     {
+      "px": [
+       446,
+       7626
+      ],
+      "lonlat": [
+       -90.04113242261971,
+       29.96457775810191
+      ]
+     },
+     {
+      "px": [
+       3146,
+       4589
+      ],
+      "lonlat": [
+       -90.03939731848376,
+       29.965623079063363
+      ]
+     },
+     {
+      "px": [
+       3552,
+       4584
+      ],
+      "lonlat": [
+       -90.0391808264351,
+       29.965570098077322
+      ]
+     },
+     {
+      "px": [
+       3145,
+       5235
+      ],
+      "lonlat": [
+       -90.03947070562239,
+       29.965334862209872
+      ]
+     },
+     {
+      "px": [
+       3552,
+       5231
+      ],
+      "lonlat": [
+       -90.03927256030704,
+       29.965292477264796
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999913,
+     0.013193,
+     3293.697377
+    ],
+    [
+     -0.013193,
+     0.999913,
+     2112.895027
+    ]
+   ],
+   "px_per_ft": 6.019,
+   "block_corners_px": {
+    "nw": [
+     480.1,
+     451.4
+    ],
+    "ne": [
+     1935.0,
+     451.4
+    ],
+    "se": [
+     1885.9,
+     3362.7
+    ],
+    "sw": [
+     451.4,
+     3301.3
+    ]
+   }
+  },
+  {
+   "block": "c19n",
+   "year": 1951,
+   "sheet_number": "917",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p917",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0917",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c19n_1951.jpg",
+   "readings": "readings/c19n_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p917",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       3370,
+       1896
+      ],
+      "lonlat": [
+       -90.03638297667031,
+       29.966197606768006
+      ]
+     },
+     {
+      "px": [
+       2064,
+       1896
+      ],
+      "lonlat": [
+       -90.03704456638452,
+       29.966346430269155
+      ]
+     },
+     {
+      "px": [
+       3377,
+       1093
+      ],
+      "lonlat": [
+       -90.03627582976752,
+       29.966555143088215
+      ]
+     },
+     {
+      "px": [
+       5408,
+       587
+      ],
+      "lonlat": [
+       -90.03511241373,
+       29.966571293696163
+      ]
+     },
+     {
+      "px": [
+       2049,
+       1079
+      ],
+      "lonlat": [
+       -90.03694250326056,
+       29.96671336794023
+      ]
+     },
+     {
+      "px": [
+       298,
+       535
+      ],
+      "lonlat": [
+       -90.03780253532386,
+       29.967160770489883
+      ]
+     },
+     {
+      "px": [
+       5406,
+       7643
+      ],
+      "lonlat": [
+       -90.03604937554142,
+       29.9634405779816
+      ]
+     },
+     {
+      "px": [
+       252,
+       7627
+      ],
+      "lonlat": [
+       -90.03870224870032,
+       29.964025784115947
+      ]
+     },
+     {
+      "px": [
+       3361,
+       3119
+      ],
+      "lonlat": [
+       -90.03655366990135,
+       29.965659806188583
+      ]
+     },
+     {
+      "px": [
+       2041,
+       3121
+      ],
+      "lonlat": [
+       -90.03719543072987,
+       29.965803109993814
+      ]
+     },
+     {
+      "px": [
+       2027,
+       4375
+      ],
+      "lonlat": [
+       -90.03737241963792,
+       29.96526104763427
+      ]
+     },
+     {
+      "px": [
+       3370,
+       4380
+      ],
+      "lonlat": [
+       -90.0367108866262,
+       29.965116391014305
+      ]
+     },
+     {
+      "px": [
+       2450,
+       5142
+      ],
+      "lonlat": [
+       -90.03725531628562,
+       29.964873342625452
+      ]
+     },
+     {
+      "px": [
+       2937,
+       5142
+      ],
+      "lonlat": [
+       -90.0370369704599,
+       29.964820141324708
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999997,
+     -0.002594,
+     -163.534289
+    ],
+    [
+     0.002594,
+     0.999997,
+     110.865852
+    ]
+   ],
+   "px_per_ft": 5.982,
+   "block_corners_px": {
+    "nw": [
+     474.7,
+     448.7
+    ],
+    "ne": [
+     2048.9,
+     448.7
+    ],
+    "se": [
+     2055.9,
+     2429.3
+    ],
+    "sw": [
+     448.7,
+     2385.7
+    ]
+   }
+  },
+  {
+   "block": "c19s",
+   "year": 1951,
+   "sheet_number": "917",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p917",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0917",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c19s_1951.jpg",
+   "readings": "readings/c19s_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p917",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       3370,
+       1896
+      ],
+      "lonlat": [
+       -90.03638297667031,
+       29.966197606768006
+      ]
+     },
+     {
+      "px": [
+       2064,
+       1896
+      ],
+      "lonlat": [
+       -90.03704456638452,
+       29.966346430269155
+      ]
+     },
+     {
+      "px": [
+       3377,
+       1093
+      ],
+      "lonlat": [
+       -90.03627582976752,
+       29.966555143088215
+      ]
+     },
+     {
+      "px": [
+       5408,
+       587
+      ],
+      "lonlat": [
+       -90.03511241373,
+       29.966571293696163
+      ]
+     },
+     {
+      "px": [
+       2049,
+       1079
+      ],
+      "lonlat": [
+       -90.03694250326056,
+       29.96671336794023
+      ]
+     },
+     {
+      "px": [
+       298,
+       535
+      ],
+      "lonlat": [
+       -90.03780253532386,
+       29.967160770489883
+      ]
+     },
+     {
+      "px": [
+       5406,
+       7643
+      ],
+      "lonlat": [
+       -90.03604937554142,
+       29.9634405779816
+      ]
+     },
+     {
+      "px": [
+       252,
+       7627
+      ],
+      "lonlat": [
+       -90.03870224870032,
+       29.964025784115947
+      ]
+     },
+     {
+      "px": [
+       3361,
+       3119
+      ],
+      "lonlat": [
+       -90.03655366990135,
+       29.965659806188583
+      ]
+     },
+     {
+      "px": [
+       2041,
+       3121
+      ],
+      "lonlat": [
+       -90.03719543072987,
+       29.965803109993814
+      ]
+     },
+     {
+      "px": [
+       2027,
+       4375
+      ],
+      "lonlat": [
+       -90.03737241963792,
+       29.96526104763427
+      ]
+     },
+     {
+      "px": [
+       3370,
+       4380
+      ],
+      "lonlat": [
+       -90.0367108866262,
+       29.965116391014305
+      ]
+     },
+     {
+      "px": [
+       2450,
+       5142
+      ],
+      "lonlat": [
+       -90.03725531628562,
+       29.964873342625452
+      ]
+     },
+     {
+      "px": [
+       2937,
+       5142
+      ],
+      "lonlat": [
+       -90.0370369704599,
+       29.964820141324708
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999557,
+     -0.029747,
+     -156.180362
+    ],
+    [
+     0.029747,
+     0.999557,
+     2035.879566
+    ]
+   ],
+   "px_per_ft": 5.982,
+   "block_corners_px": {
+    "nw": [
+     448.7,
+     448.7
+    ],
+    "ne": [
+     2056.5,
+     448.7
+    ],
+    "se": [
+     2100.1,
+     3350.2
+    ],
+    "sw": [
+     520.0,
+     3362.9
+    ]
+   }
+  },
+  {
+   "block": "c20n",
+   "year": 1951,
+   "sheet_number": "917",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p917",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0917",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c20n_1951.jpg",
+   "readings": "readings/c20n_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p917",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       3370,
+       1896
+      ],
+      "lonlat": [
+       -90.03638297667031,
+       29.966197606768006
+      ]
+     },
+     {
+      "px": [
+       2064,
+       1896
+      ],
+      "lonlat": [
+       -90.03704456638452,
+       29.966346430269155
+      ]
+     },
+     {
+      "px": [
+       3377,
+       1093
+      ],
+      "lonlat": [
+       -90.03627582976752,
+       29.966555143088215
+      ]
+     },
+     {
+      "px": [
+       5408,
+       587
+      ],
+      "lonlat": [
+       -90.03511241373,
+       29.966571293696163
+      ]
+     },
+     {
+      "px": [
+       2049,
+       1079
+      ],
+      "lonlat": [
+       -90.03694250326056,
+       29.96671336794023
+      ]
+     },
+     {
+      "px": [
+       298,
+       535
+      ],
+      "lonlat": [
+       -90.03780253532386,
+       29.967160770489883
+      ]
+     },
+     {
+      "px": [
+       5406,
+       7643
+      ],
+      "lonlat": [
+       -90.03604937554142,
+       29.9634405779816
+      ]
+     },
+     {
+      "px": [
+       252,
+       7627
+      ],
+      "lonlat": [
+       -90.03870224870032,
+       29.964025784115947
+      ]
+     },
+     {
+      "px": [
+       3361,
+       3119
+      ],
+      "lonlat": [
+       -90.03655366990135,
+       29.965659806188583
+      ]
+     },
+     {
+      "px": [
+       2041,
+       3121
+      ],
+      "lonlat": [
+       -90.03719543072987,
+       29.965803109993814
+      ]
+     },
+     {
+      "px": [
+       2027,
+       4375
+      ],
+      "lonlat": [
+       -90.03737241963792,
+       29.96526104763427
+      ]
+     },
+     {
+      "px": [
+       3370,
+       4380
+      ],
+      "lonlat": [
+       -90.0367108866262,
+       29.965116391014305
+      ]
+     },
+     {
+      "px": [
+       2450,
+       5142
+      ],
+      "lonlat": [
+       -90.03725531628562,
+       29.964873342625452
+      ]
+     },
+     {
+      "px": [
+       2937,
+       5142
+      ],
+      "lonlat": [
+       -90.0370369704599,
+       29.964820141324708
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999989,
+     0.004732,
+     1425.903148
+    ],
+    [
+     -0.004732,
+     0.999989,
+     118.343407
+    ]
+   ],
+   "px_per_ft": 5.982,
+   "block_corners_px": {
+    "nw": [
+     456.2,
+     448.7
+    ],
+    "ne": [
+     2141.1,
+     448.7
+    ],
+    "se": [
+     2104.6,
+     2441.0
+    ],
+    "sw": [
+     448.7,
+     2429.3
+    ]
+   }
+  },
+  {
+   "block": "c20s",
+   "year": 1951,
+   "sheet_number": "917",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p917",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0917",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c20s_1951.jpg",
+   "readings": "readings/c20s_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p917",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       3370,
+       1896
+      ],
+      "lonlat": [
+       -90.03638297667031,
+       29.966197606768006
+      ]
+     },
+     {
+      "px": [
+       2064,
+       1896
+      ],
+      "lonlat": [
+       -90.03704456638452,
+       29.966346430269155
+      ]
+     },
+     {
+      "px": [
+       3377,
+       1093
+      ],
+      "lonlat": [
+       -90.03627582976752,
+       29.966555143088215
+      ]
+     },
+     {
+      "px": [
+       5408,
+       587
+      ],
+      "lonlat": [
+       -90.03511241373,
+       29.966571293696163
+      ]
+     },
+     {
+      "px": [
+       2049,
+       1079
+      ],
+      "lonlat": [
+       -90.03694250326056,
+       29.96671336794023
+      ]
+     },
+     {
+      "px": [
+       298,
+       535
+      ],
+      "lonlat": [
+       -90.03780253532386,
+       29.967160770489883
+      ]
+     },
+     {
+      "px": [
+       5406,
+       7643
+      ],
+      "lonlat": [
+       -90.03604937554142,
+       29.9634405779816
+      ]
+     },
+     {
+      "px": [
+       252,
+       7627
+      ],
+      "lonlat": [
+       -90.03870224870032,
+       29.964025784115947
+      ]
+     },
+     {
+      "px": [
+       3361,
+       3119
+      ],
+      "lonlat": [
+       -90.03655366990135,
+       29.965659806188583
+      ]
+     },
+     {
+      "px": [
+       2041,
+       3121
+      ],
+      "lonlat": [
+       -90.03719543072987,
+       29.965803109993814
+      ]
+     },
+     {
+      "px": [
+       2027,
+       4375
+      ],
+      "lonlat": [
+       -90.03737241963792,
+       29.96526104763427
+      ]
+     },
+     {
+      "px": [
+       3370,
+       4380
+      ],
+      "lonlat": [
+       -90.0367108866262,
+       29.965116391014305
+      ]
+     },
+     {
+      "px": [
+       2450,
+       5142
+      ],
+      "lonlat": [
+       -90.03725531628562,
+       29.964873342625452
+      ]
+     },
+     {
+      "px": [
+       2937,
+       5142
+      ],
+      "lonlat": [
+       -90.0370369704599,
+       29.964820141324708
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999997,
+     -0.002313,
+     1402.383842
+    ],
+    [
+     0.002313,
+     0.999997,
+     2095.735707
+    ]
+   ],
+   "px_per_ft": 5.982,
+   "block_corners_px": {
+    "nw": [
+     484.7,
+     448.7
+    ],
+    "ne": [
+     2140.7,
+     448.7
+    ],
+    "se": [
+     2104.9,
+     3370.7
+    ],
+    "sw": [
+     448.7,
+     3350.3
+    ]
+   }
+  },
+  {
+   "block": "c21n",
+   "year": 1951,
+   "sheet_number": "917",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p917",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0917",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c21n_1951.jpg",
+   "readings": "readings/c21n_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p917",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       3370,
+       1896
+      ],
+      "lonlat": [
+       -90.03638297667031,
+       29.966197606768006
+      ]
+     },
+     {
+      "px": [
+       2064,
+       1896
+      ],
+      "lonlat": [
+       -90.03704456638452,
+       29.966346430269155
+      ]
+     },
+     {
+      "px": [
+       3377,
+       1093
+      ],
+      "lonlat": [
+       -90.03627582976752,
+       29.966555143088215
+      ]
+     },
+     {
+      "px": [
+       5408,
+       587
+      ],
+      "lonlat": [
+       -90.03511241373,
+       29.966571293696163
+      ]
+     },
+     {
+      "px": [
+       2049,
+       1079
+      ],
+      "lonlat": [
+       -90.03694250326056,
+       29.96671336794023
+      ]
+     },
+     {
+      "px": [
+       298,
+       535
+      ],
+      "lonlat": [
+       -90.03780253532386,
+       29.967160770489883
+      ]
+     },
+     {
+      "px": [
+       5406,
+       7643
+      ],
+      "lonlat": [
+       -90.03604937554142,
+       29.9634405779816
+      ]
+     },
+     {
+      "px": [
+       252,
+       7627
+      ],
+      "lonlat": [
+       -90.03870224870032,
+       29.964025784115947
+      ]
+     },
+     {
+      "px": [
+       3361,
+       3119
+      ],
+      "lonlat": [
+       -90.03655366990135,
+       29.965659806188583
+      ]
+     },
+     {
+      "px": [
+       2041,
+       3121
+      ],
+      "lonlat": [
+       -90.03719543072987,
+       29.965803109993814
+      ]
+     },
+     {
+      "px": [
+       2027,
+       4375
+      ],
+      "lonlat": [
+       -90.03737241963792,
+       29.96526104763427
+      ]
+     },
+     {
+      "px": [
+       3370,
+       4380
+      ],
+      "lonlat": [
+       -90.0367108866262,
+       29.965116391014305
+      ]
+     },
+     {
+      "px": [
+       2450,
+       5142
+      ],
+      "lonlat": [
+       -90.03725531628562,
+       29.964873342625452
+      ]
+     },
+     {
+      "px": [
+       2937,
+       5142
+      ],
+      "lonlat": [
+       -90.0370369704599,
+       29.964820141324708
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999844,
+     -0.017636,
+     3128.432566
+    ],
+    [
+     0.017636,
+     0.999844,
+     100.36418
+    ]
+   ],
+   "px_per_ft": 5.982,
+   "block_corners_px": {
+    "nw": [
+     448.7,
+     448.7
+    ],
+    "ne": [
+     2317.3,
+     448.7
+    ],
+    "se": [
+     2344.8,
+     2422.4
+    ],
+    "sw": [
+     456.8,
+     2441.3
+    ]
+   }
+  },
+  {
+   "block": "c21s",
+   "year": 1951,
+   "sheet_number": "917",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p917",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0917",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c21s_1951.jpg",
+   "readings": "readings/c21s_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p917",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       3370,
+       1896
+      ],
+      "lonlat": [
+       -90.03638297667031,
+       29.966197606768006
+      ]
+     },
+     {
+      "px": [
+       2064,
+       1896
+      ],
+      "lonlat": [
+       -90.03704456638452,
+       29.966346430269155
+      ]
+     },
+     {
+      "px": [
+       3377,
+       1093
+      ],
+      "lonlat": [
+       -90.03627582976752,
+       29.966555143088215
+      ]
+     },
+     {
+      "px": [
+       5408,
+       587
+      ],
+      "lonlat": [
+       -90.03511241373,
+       29.966571293696163
+      ]
+     },
+     {
+      "px": [
+       2049,
+       1079
+      ],
+      "lonlat": [
+       -90.03694250326056,
+       29.96671336794023
+      ]
+     },
+     {
+      "px": [
+       298,
+       535
+      ],
+      "lonlat": [
+       -90.03780253532386,
+       29.967160770489883
+      ]
+     },
+     {
+      "px": [
+       5406,
+       7643
+      ],
+      "lonlat": [
+       -90.03604937554142,
+       29.9634405779816
+      ]
+     },
+     {
+      "px": [
+       252,
+       7627
+      ],
+      "lonlat": [
+       -90.03870224870032,
+       29.964025784115947
+      ]
+     },
+     {
+      "px": [
+       3361,
+       3119
+      ],
+      "lonlat": [
+       -90.03655366990135,
+       29.965659806188583
+      ]
+     },
+     {
+      "px": [
+       2041,
+       3121
+      ],
+      "lonlat": [
+       -90.03719543072987,
+       29.965803109993814
+      ]
+     },
+     {
+      "px": [
+       2027,
+       4375
+      ],
+      "lonlat": [
+       -90.03737241963792,
+       29.96526104763427
+      ]
+     },
+     {
+      "px": [
+       3370,
+       4380
+      ],
+      "lonlat": [
+       -90.0367108866262,
+       29.965116391014305
+      ]
+     },
+     {
+      "px": [
+       2450,
+       5142
+      ],
+      "lonlat": [
+       -90.03725531628562,
+       29.964873342625452
+      ]
+     },
+     {
+      "px": [
+       2937,
+       5142
+      ],
+      "lonlat": [
+       -90.0370369704599,
+       29.964820141324708
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999971,
+     -0.007634,
+     3076.597619
+    ],
+    [
+     0.007634,
+     0.999971,
+     2097.119914
+    ]
+   ],
+   "px_per_ft": 5.982,
+   "block_corners_px": {
+    "nw": [
+     468.9,
+     448.7
+    ],
+    "ne": [
+     2357.0,
+     448.7
+    ],
+    "se": [
+     2345.9,
+     3387.7
+    ],
+    "sw": [
+     448.7,
+     3370.8
+    ]
+   }
+  },
+  {
+   "block": "c22n",
+   "year": 1951,
+   "sheet_number": "918",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p918",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0918",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c22n_1951.jpg",
+   "readings": "readings/c22n_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p918",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       954,
+       633
+      ],
+      "lonlat": [
+       -90.03509898954609,
+       29.966579080725367
+      ]
+     },
+     {
+      "px": [
+       4584,
+       594
+      ],
+      "lonlat": [
+       -90.03326374608903,
+       29.966134562619047
+      ]
+     },
+     {
+      "px": [
+       4589,
+       7642
+      ],
+      "lonlat": [
+       -90.03418742975668,
+       29.96302215546882
+      ]
+     },
+     {
+      "px": [
+       971,
+       7642
+      ],
+      "lonlat": [
+       -90.03606100910672,
+       29.963438915309567
+      ]
+     },
+     {
+      "px": [
+       2550,
+       1666
+      ],
+      "lonlat": [
+       -90.03445499487762,
+       29.96587866227452
+      ]
+     },
+     {
+      "px": [
+       2697,
+       1658
+      ],
+      "lonlat": [
+       -90.03437427813623,
+       29.965861047161823
+      ]
+     },
+     {
+      "px": [
+       2549,
+       2161
+      ],
+      "lonlat": [
+       -90.03452188331482,
+       29.965657826073453
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999959,
+     0.009104,
+     475.388534
+    ],
+    [
+     -0.009104,
+     0.999959,
+     171.868616
+    ]
+   ],
+   "px_per_ft": 5.997,
+   "block_corners_px": {
+    "nw": [
+     454.3,
+     449.8
+    ],
+    "ne": [
+     2323.3,
+     449.8
+    ],
+    "se": [
+     2337.5,
+     2419.1
+    ],
+    "sw": [
+     449.8,
+     2417.2
+    ]
+   }
+  },
+  {
+   "block": "c22s",
+   "year": 1951,
+   "sheet_number": "918",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p918",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0918",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c22s_1951.jpg",
+   "readings": "readings/c22s_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p918",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       954,
+       633
+      ],
+      "lonlat": [
+       -90.03509898954609,
+       29.966579080725367
+      ]
+     },
+     {
+      "px": [
+       4584,
+       594
+      ],
+      "lonlat": [
+       -90.03326374608903,
+       29.966134562619047
+      ]
+     },
+     {
+      "px": [
+       4589,
+       7642
+      ],
+      "lonlat": [
+       -90.03418742975668,
+       29.96302215546882
+      ]
+     },
+     {
+      "px": [
+       971,
+       7642
+      ],
+      "lonlat": [
+       -90.03606100910672,
+       29.963438915309567
+      ]
+     },
+     {
+      "px": [
+       2550,
+       1666
+      ],
+      "lonlat": [
+       -90.03445499487762,
+       29.96587866227452
+      ]
+     },
+     {
+      "px": [
+       2697,
+       1658
+      ],
+      "lonlat": [
+       -90.03437427813623,
+       29.965861047161823
+      ]
+     },
+     {
+      "px": [
+       2549,
+       2161
+      ],
+      "lonlat": [
+       -90.03452188331482,
+       29.965657826073453
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     0.999967,
+     0.008133,
+     466.986768
+    ],
+    [
+     -0.008133,
+     0.999967,
+     2139.011066
+    ]
+   ],
+   "px_per_ft": 5.997,
+   "block_corners_px": {
+    "nw": [
+     476.5,
+     449.8
+    ],
+    "ne": [
+     2364.3,
+     449.8
+    ],
+    "se": [
+     2343.1,
+     3358.7
+    ],
+    "sw": [
+     449.8,
+     3379.3
+    ]
+   }
+  },
+  {
+   "block": "c23n",
+   "year": 1951,
+   "sheet_number": "918",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p918",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0918",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c23n_1951.jpg",
+   "readings": "readings/c23n_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p918",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       954,
+       633
+      ],
+      "lonlat": [
+       -90.03509898954609,
+       29.966579080725367
+      ]
+     },
+     {
+      "px": [
+       4584,
+       594
+      ],
+      "lonlat": [
+       -90.03326374608903,
+       29.966134562619047
+      ]
+     },
+     {
+      "px": [
+       4589,
+       7642
+      ],
+      "lonlat": [
+       -90.03418742975668,
+       29.96302215546882
+      ]
+     },
+     {
+      "px": [
+       971,
+       7642
+      ],
+      "lonlat": [
+       -90.03606100910672,
+       29.963438915309567
+      ]
+     },
+     {
+      "px": [
+       2550,
+       1666
+      ],
+      "lonlat": [
+       -90.03445499487762,
+       29.96587866227452
+      ]
+     },
+     {
+      "px": [
+       2697,
+       1658
+      ],
+      "lonlat": [
+       -90.03437427813623,
+       29.965861047161823
+      ]
+     },
+     {
+      "px": [
+       2549,
+       2161
+      ],
+      "lonlat": [
+       -90.03452188331482,
+       29.965657826073453
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     1.0,
+     0.000282,
+     2352.743086
+    ],
+    [
+     -0.000282,
+     1.0,
+     150.825949
+    ]
+   ],
+   "px_per_ft": 5.997,
+   "block_corners_px": {
+    "nw": [
+     449.8,
+     449.8
+    ],
+    "ne": [
+     2195.7,
+     449.8
+    ],
+    "se": [
+     2198.3,
+     2420.0
+    ],
+    "sw": [
+     481.4,
+     2418.9
+    ]
+   }
+  },
+  {
+   "block": "c23s",
+   "year": 1951,
+   "sheet_number": "918",
+   "volume": "sanborn03376_034",
+   "title": "New Orleans, La. | 1951 | Vol. 9 p918",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401m:g4014m:g4014nm:g03376195009:03376_09_1950-0918",
+   "loc_url": "https://www.loc.gov/item/sanborn03376_034/",
+   "image": "sheets/c23s_1951.jpg",
+   "readings": "readings/c23s_1951.json",
+   "oim": {
+    "slug": "new_orleans_la_1951_vol_9_p918",
+    "offset": [
+     0.0,
+     0.0
+    ],
+    "control_points": [
+     {
+      "px": [
+       954,
+       633
+      ],
+      "lonlat": [
+       -90.03509898954609,
+       29.966579080725367
+      ]
+     },
+     {
+      "px": [
+       4584,
+       594
+      ],
+      "lonlat": [
+       -90.03326374608903,
+       29.966134562619047
+      ]
+     },
+     {
+      "px": [
+       4589,
+       7642
+      ],
+      "lonlat": [
+       -90.03418742975668,
+       29.96302215546882
+      ]
+     },
+     {
+      "px": [
+       971,
+       7642
+      ],
+      "lonlat": [
+       -90.03606100910672,
+       29.963438915309567
+      ]
+     },
+     {
+      "px": [
+       2550,
+       1666
+      ],
+      "lonlat": [
+       -90.03445499487762,
+       29.96587866227452
+      ]
+     },
+     {
+      "px": [
+       2697,
+       1658
+      ],
+      "lonlat": [
+       -90.03437427813623,
+       29.965861047161823
+      ]
+     },
+     {
+      "px": [
+       2549,
+       2161
+      ],
+      "lonlat": [
+       -90.03452188331482,
+       29.965657826073453
+      ]
+     }
+    ]
+   },
+   "crop_to_sheet": [
+    [
+     1.0,
+     -0.000367,
+     2385.243027
+    ],
+    [
+     0.000367,
+     1.0,
+     2119.602306
+    ]
+   ],
+   "px_per_ft": 5.997,
+   "block_corners_px": {
+    "nw": [
+     449.8,
+     449.8
+    ],
+    "ne": [
+     2166.7,
+     449.8
+    ],
+    "se": [
+     2185.4,
+     3327.5
+    ],
+    "sw": [
+     453.3,
+     3358.8
+    ]
+   }
+  }
+ ],
+ "street_widths_ft": {
+  "Gallier St": 50,
+  "Congress St": 50,
+  "Independence St": 50,
+  "Pauline St": 50,
+  "Alvar St": 50,
+  "Bartholomew St": 50,
+  "Mazant St": 50,
+  "France St": 50
+ },
+ "corridor_cross_streets": [
+  "Gallier Street",
+  "Congress Street",
+  "Independence Street",
+  "Pauline Street",
+  "Alvar Street",
+  "Bartholomew Street",
+  "Mazant Street",
+  "France Street"
+ ]
+}

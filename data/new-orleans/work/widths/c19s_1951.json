@@ -1,0 +1,70 @@
+{
+  "case": "c19s_1951",
+  "sides": {
+    "x0": {
+      "street": "Independence St",
+      "typical_ft": 50.0,
+      "edge_px": 633.9,
+      "facing_px": 250.5,
+      "center_px": 442.2,
+      "measured_ft": 64.1,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Pauline St",
+      "typical_ft": 50.0,
+      "edge_px": 1928.8,
+      "facing_px": null,
+      "center_px": 2078.3,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 819.5,
+      "facing_px": null,
+      "center_px": 436.7,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "128'",
+          "point_px": [
+            581,
+            438
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 3207.0,
+      "facing_px": null,
+      "center_px": 3356.6,
+      "measured_ft": null,
+      "labeled_ft": 45.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

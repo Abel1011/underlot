@@ -15,7 +15,7 @@ def digest(folder: Path):
 
 def test_every_c_block_of_new_orleans_is_generated_by_the_corridor_rule():
     r = run(PROJECT, "blocks", "generate", "--city", "new-orleans")           # reads the real city.json and osm.json
-    assert "27 generated, 27 in city.json" in r.stdout
+    assert "43 generated, 43 in city.json" in r.stdout          # 27 delivered and 16 added (approved deviation 19)
     assert "c blocks of city.json not generated: none" in r.stdout
     assert "c blocks with other streets: none" in r.stdout
     assert "generated but not in city.json: ['c05n', 'c05s', 'c06n', 'c06s']" in r.stdout    # the m394..m369 positions
@@ -57,7 +57,7 @@ def test_c11s_goes_from_assets_to_data_and_validates(tmp_path):
     for key, p in lots["precision"]["sheets"].items():
         assert p["location_error_m"] is not None and p["location_error_m"] < 3, (key, p["location_error_m"])
         assert 0.97 <= p["scale_ratio"] <= 1.03
-    assert lots["precision"]["risk_review"]["proposed"] == 25
+    assert lots["precision"]["risk_review"]["proposed"] == 41          # 25 delivered and 16 of the added blocks (deviation 19)
     ok = run(base, "common.contract", "--city", "new-orleans")
     assert "0 problem(s)" in ok.stdout
     chk = run(base, "check", "--city", "new-orleans", "--only", "c11s")

@@ -1,0 +1,1451 @@
+{
+  "case": "c18n_1951",
+  "reader": "Claude Sonnet",
+  "source": "assets",
+  "path": "data/new-orleans/extension/readings/c18n_1951.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        216,
+        631
+      ],
+      "label": "D. 2",
+      "use": "Dwelling",
+      "floors": 2,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        349,
+        641
+      ],
+      "label": "1128",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        346,
+        866
+      ],
+      "label": "1122",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        341,
+        1031
+      ],
+      "label": "1118",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        676,
+        626
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        581,
+        611
+      ],
+      "label": "1127",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        676,
+        696
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        583,
+        701
+      ],
+      "label": "1125",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        1041,
+        676
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        1126,
+        784
+      ],
+      "label": "A",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        678,
+        859
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        581,
+        831
+      ],
+      "label": "1123",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        676,
+        933
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        581,
+        921
+      ],
+      "label": "1121",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        1036,
+        909
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        1297,
+        578
+      ],
+      "label": "3616",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 16,
+      "source": "assets",
+      "point_px": [
+        1387,
+        581
+      ],
+      "label": "3618",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 17,
+      "source": "assets",
+      "point_px": [
+        1487,
+        586
+      ],
+      "label": "3620",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 18,
+      "source": "assets",
+      "point_px": [
+        1232,
+        644
+      ],
+      "label": "A",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 19,
+      "source": "assets",
+      "point_px": [
+        1302,
+        649
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 20,
+      "source": "assets",
+      "point_px": [
+        1362,
+        649
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 21,
+      "source": "assets",
+      "point_px": [
+        1522,
+        686
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 22,
+      "source": "assets",
+      "point_px": [
+        1747,
+        691
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 23,
+      "source": "assets",
+      "point_px": [
+        1815,
+        686
+      ],
+      "label": "1130",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 24,
+      "source": "assets",
+      "point_px": [
+        1739,
+        761
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 25,
+      "source": "assets",
+      "point_px": [
+        1810,
+        781
+      ],
+      "label": "1128",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 26,
+      "source": "assets",
+      "point_px": [
+        1327,
+        836
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 27,
+      "source": "assets",
+      "point_px": [
+        1702,
+        896
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 28,
+      "source": "assets",
+      "point_px": [
+        1782,
+        901
+      ],
+      "label": "1126",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 29,
+      "source": "assets",
+      "point_px": [
+        1362,
+        931
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 30,
+      "source": "assets",
+      "point_px": [
+        1700,
+        973
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 31,
+      "source": "assets",
+      "point_px": [
+        1787,
+        989
+      ],
+      "label": "1124",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 32,
+      "source": "assets",
+      "point_px": [
+        259,
+        1052
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 33,
+      "source": "assets",
+      "point_px": [
+        279,
+        1157
+      ],
+      "label": "A",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 34,
+      "source": "assets",
+      "point_px": [
+        266,
+        1240
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 35,
+      "source": "assets",
+      "point_px": [
+        341,
+        1250
+      ],
+      "label": "1114",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 36,
+      "source": "assets",
+      "point_px": [
+        336,
+        1405
+      ],
+      "label": "1110",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 37,
+      "source": "assets",
+      "point_px": [
+        221,
+        1470
+      ],
+      "label": "E ... ER'S",
+      "use": "Unreadable label cut off at left edge of crop",
+      "floors": null,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 38,
+      "source": "assets",
+      "point_px": [
+        226,
+        1642
+      ],
+      "label": "S.",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 39,
+      "source": "assets",
+      "point_px": [
+        226,
+        1737
+      ],
+      "label": "S.",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 40,
+      "source": "assets",
+      "point_px": [
+        341,
+        1660
+      ],
+      "label": "1102",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 41,
+      "source": "assets",
+      "point_px": [
+        339,
+        1790
+      ],
+      "label": "1100",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 42,
+      "source": "assets",
+      "point_px": [
+        676,
+        1058
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 43,
+      "source": "assets",
+      "point_px": [
+        571,
+        1050
+      ],
+      "label": "1119",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 44,
+      "source": "assets",
+      "point_px": [
+        671,
+        1128
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 45,
+      "source": "assets",
+      "point_px": [
+        569,
+        1140
+      ],
+      "label": "1117",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 46,
+      "source": "assets",
+      "point_px": [
+        1036,
+        1105
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 47,
+      "source": "assets",
+      "point_px": [
+        1123,
+        1262
+      ],
+      "label": "A",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 48,
+      "source": "assets",
+      "point_px": [
+        643,
+        1365
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 49,
+      "source": "assets",
+      "point_px": [
+        569,
+        1355
+      ],
+      "label": "1115",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 50,
+      "source": "assets",
+      "point_px": [
+        956,
+        1360
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 51,
+      "source": "assets",
+      "point_px": [
+        689,
+        1442
+      ],
+      "label": "A",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 52,
+      "source": "assets",
+      "point_px": [
+        953,
+        1520
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 53,
+      "source": "assets",
+      "point_px": [
+        691,
+        1530
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 54,
+      "source": "assets",
+      "point_px": [
+        1071,
+        1588
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 55,
+      "source": "assets",
+      "point_px": [
+        676,
+        1742
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 56,
+      "source": "assets",
+      "point_px": [
+        851,
+        1778
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 57,
+      "source": "assets",
+      "point_px": [
+        1695,
+        1100
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 58,
+      "source": "assets",
+      "point_px": [
+        1807,
+        1100
+      ],
+      "label": "1122",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 59,
+      "source": "assets",
+      "point_px": [
+        1692,
+        1168
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 60,
+      "source": "assets",
+      "point_px": [
+        1797,
+        1185
+      ],
+      "label": "1120",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 61,
+      "source": "assets",
+      "point_px": [
+        1357,
+        1135
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 62,
+      "source": "assets",
+      "point_px": [
+        1724,
+        1300
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 63,
+      "source": "assets",
+      "point_px": [
+        1795,
+        1298
+      ],
+      "label": "1118",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 64,
+      "source": "assets",
+      "point_px": [
+        1719,
+        1378
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 65,
+      "source": "assets",
+      "point_px": [
+        1790,
+        1385
+      ],
+      "label": "1116",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 66,
+      "source": "assets",
+      "point_px": [
+        1342,
+        1325
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 67,
+      "source": "assets",
+      "point_px": [
+        1722,
+        1490
+      ],
+      "label": "A.",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 68,
+      "source": "assets",
+      "point_px": [
+        1787,
+        1495
+      ],
+      "label": "1114",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 69,
+      "source": "assets",
+      "point_px": [
+        1227,
+        1655
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 70,
+      "source": "assets",
+      "point_px": [
+        1420,
+        1693
+      ],
+      "label": "(o.u.)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 71,
+      "source": "assets",
+      "point_px": [
+        1640,
+        1655
+      ],
+      "label": "B",
+      "use": "Building marked B (meaning unclear)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 72,
+      "source": "assets",
+      "point_px": [
+        1689,
+        1778
+      ],
+      "label": "A. IN B",
+      "use": "Auto garage (A.) in building B",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 73,
+      "source": "assets",
+      "point_px": [
+        678,
+        1945
+      ],
+      "label": "S. C.B.",
+      "use": "Store, concrete block",
+      "floors": null,
+      "material_label": "C.B.",
+      "color": "blue",
+      "material": "concrete",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 74,
+      "source": "assets",
+      "point_px": [
+        681,
+        2047
+      ],
+      "label": "3601",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 75,
+      "source": "assets",
+      "point_px": [
+        736,
+        2072
+      ],
+      "label": "3603",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 76,
+      "source": "assets",
+      "point_px": [
+        527,
+        2072
+      ],
+      "label": "3601",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 77,
+      "source": "assets",
+      "point_px": [
+        891,
+        2047
+      ],
+      "label": "3605 3607",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 78,
+      "source": "assets",
+      "point_px": [
+        1061,
+        2052
+      ],
+      "label": "3609 3611",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 79,
+      "source": "assets",
+      "point_px": [
+        1207,
+        2052
+      ],
+      "label": "3613",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 80,
+      "source": "assets",
+      "point_px": [
+        221,
+        2037
+      ],
+      "label": "3527",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 81,
+      "source": "assets",
+      "point_px": [
+        846,
+        1887
+      ],
+      "label": "S.",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 82,
+      "source": "assets",
+      "point_px": [
+        918,
+        1887
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 83,
+      "source": "assets",
+      "point_px": [
+        1026,
+        1915
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 84,
+      "source": "assets",
+      "point_px": [
+        1116,
+        1872
+      ],
+      "label": "DANCE SCHOOL",
+      "use": "Dance school",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 85,
+      "source": "assets",
+      "point_px": [
+        1229,
+        1944
+      ],
+      "label": "S.",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 86,
+      "source": "assets",
+      "point_px": [
+        1312,
+        2030
+      ],
+      "label": "C.B.",
+      "use": "Unlabeled annex",
+      "floors": null,
+      "material_label": "C.B.",
+      "color": "blue",
+      "material": "concrete",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 87,
+      "source": "assets",
+      "point_px": [
+        1422,
+        1987
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 88,
+      "source": "assets",
+      "point_px": [
+        1417,
+        2062
+      ],
+      "label": "3619",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 89,
+      "source": "assets",
+      "point_px": [
+        1295,
+        2064
+      ],
+      "label": "3615",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 90,
+      "source": "assets",
+      "point_px": [
+        1695,
+        1937
+      ],
+      "label": "D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 91,
+      "source": "assets",
+      "point_px": [
+        1637,
+        1969
+      ],
+      "label": "1B",
+      "use": "Dwelling floor marker 1B (one story with basement?)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 92,
+      "source": "assets",
+      "point_px": [
+        1637,
+        2009
+      ],
+      "label": "1B",
+      "use": "Dwelling floor marker 1B (one story with basement?)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 93,
+      "source": "assets",
+      "point_px": [
+        1669,
+        2070
+      ],
+      "label": "3625",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    }
+  ],
+  "street_width_labels": [
+    {
+      "text": "46'",
+      "point_px": [
+        466,
+        639
+      ]
+    },
+    {
+      "text": "46'",
+      "point_px": [
+        1932,
+        686
+      ]
+    },
+    {
+      "text": "49'",
+      "point_px": [
+        1407,
+        453
+      ]
+    },
+    {
+      "text": "128'",
+      "point_px": [
+        1727,
+        2392
+      ]
+    }
+  ],
+  "mapped": []
+}

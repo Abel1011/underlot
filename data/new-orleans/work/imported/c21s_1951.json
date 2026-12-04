@@ -1,0 +1,1254 @@
+{
+  "case": "c21s_1951",
+  "reader": "Claude Sonnet",
+  "source": "assets",
+  "path": "data/new-orleans/extension/readings/c21s_1951.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        698,
+        906
+      ],
+      "label": "S 3900",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        783,
+        904
+      ],
+      "label": "D. 3902",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        695,
+        1093
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        1155,
+        1103
+      ],
+      "label": "D 3912",
+      "use": "Dwelling",
+      "floors": 2,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        1250,
+        1108
+      ],
+      "label": "D 3914",
+      "use": "Dwelling",
+      "floors": 2,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        780,
+        1328
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        1203,
+        1356
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        1427,
+        1048
+      ],
+      "label": "D 3916",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        1609,
+        970
+      ],
+      "label": "D. 3920-22",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        1694,
+        970
+      ],
+      "label": "D. 3920-22",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        1854,
+        920
+      ],
+      "label": "S. 3926-28",
+      "use": "Store",
+      "floors": 2,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        1847,
+        1063
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        2107,
+        998
+      ],
+      "label": "FILL'G STA.",
+      "use": "Filling station",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": "gas_station",
+      "sure": true
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        2117,
+        1073
+      ],
+      "label": "CONC FLR",
+      "use": "Filling station, concrete floor part",
+      "floors": 1,
+      "material_label": "Conc.",
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        2262,
+        1028
+      ],
+      "label": "G.T'S",
+      "use": "Gasoline tanks (two circles)",
+      "color": "none",
+      "material": "tank",
+      "risk": "gas_station",
+      "sure": true
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        703,
+        1490
+      ],
+      "label": "A",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 16,
+      "source": "assets",
+      "point_px": [
+        1061,
+        1475
+      ],
+      "label": "A",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 17,
+      "source": "assets",
+      "point_px": [
+        1335,
+        1477
+      ],
+      "label": "A",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 18,
+      "source": "assets",
+      "point_px": [
+        735,
+        1590
+      ],
+      "label": "D 1033",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 19,
+      "source": "assets",
+      "point_px": [
+        735,
+        1660
+      ],
+      "label": "D 1031",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 20,
+      "source": "assets",
+      "point_px": [
+        1215,
+        1627
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 21,
+      "source": "assets",
+      "point_px": [
+        857,
+        1787
+      ],
+      "label": "D 1029",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 22,
+      "source": "assets",
+      "point_px": [
+        853,
+        1857
+      ],
+      "label": "D 1027",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 23,
+      "source": "assets",
+      "point_px": [
+        1310,
+        1822
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 24,
+      "source": "assets",
+      "point_px": [
+        903,
+        2050
+      ],
+      "label": "D 1025",
+      "use": "Dwelling",
+      "floors": 2,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 25,
+      "source": "assets",
+      "point_px": [
+        1163,
+        2032
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 26,
+      "source": "assets",
+      "point_px": [
+        736,
+        2337
+      ],
+      "label": "D 1017",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 27,
+      "source": "assets",
+      "point_px": [
+        731,
+        2410
+      ],
+      "label": "D 1015",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 28,
+      "source": "assets",
+      "point_px": [
+        1116,
+        2370
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 29,
+      "source": "assets",
+      "point_px": [
+        1655,
+        1382
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 30,
+      "source": "assets",
+      "point_px": [
+        2127,
+        1397
+      ],
+      "label": "W.HO. & A.",
+      "use": "Warehouse and auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 31,
+      "source": "assets",
+      "point_px": [
+        1962,
+        1455
+      ],
+      "label": "CISTERN",
+      "use": "Cistern",
+      "color": "blue",
+      "material": "water",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 32,
+      "source": "assets",
+      "point_px": [
+        2207,
+        1507
+      ],
+      "label": "D 1038",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 33,
+      "source": "assets",
+      "point_px": [
+        1897,
+        1514
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 34,
+      "source": "assets",
+      "point_px": [
+        2204,
+        1617
+      ],
+      "label": "D 1034",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 35,
+      "source": "assets",
+      "point_px": [
+        2201,
+        1690
+      ],
+      "label": "D 1032",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 36,
+      "source": "assets",
+      "point_px": [
+        1794,
+        1640
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 37,
+      "source": "assets",
+      "point_px": [
+        2203,
+        1798
+      ],
+      "label": "D 1030",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 38,
+      "source": "assets",
+      "point_px": [
+        2205,
+        1872
+      ],
+      "label": "D 1028",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 39,
+      "source": "assets",
+      "point_px": [
+        1850,
+        1834
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 40,
+      "source": "assets",
+      "point_px": [
+        2205,
+        1990
+      ],
+      "label": "D 1026",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 41,
+      "source": "assets",
+      "point_px": [
+        1755,
+        1990
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 42,
+      "source": "assets",
+      "point_px": [
+        2203,
+        2172
+      ],
+      "label": "D 1022",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 43,
+      "source": "assets",
+      "point_px": [
+        1780,
+        2168
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 44,
+      "source": "assets",
+      "point_px": [
+        2202,
+        2354
+      ],
+      "label": "D 1018",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 45,
+      "source": "assets",
+      "point_px": [
+        1866,
+        2350
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 46,
+      "source": "assets",
+      "point_px": [
+        1604,
+        2020
+      ],
+      "label": "A.",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 47,
+      "source": "assets",
+      "point_px": [
+        1615,
+        2199
+      ],
+      "label": "A",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 48,
+      "source": "assets",
+      "point_px": [
+        258,
+        2390
+      ],
+      "label": "R.RM. ROOF CONSTN EXPOSED IN RF. BR. CONC. FL. & RF.",
+      "use": "Room, roof construction exposed",
+      "material_label": "Br.",
+      "color": "pink",
+      "material": "brick",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 49,
+      "source": "assets",
+      "point_px": [
+        698,
+        2502
+      ],
+      "label": "A",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 50,
+      "source": "assets",
+      "point_px": [
+        1019,
+        2562
+      ],
+      "label": "A",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 51,
+      "source": "assets",
+      "point_px": [
+        1106,
+        2621
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 52,
+      "source": "assets",
+      "point_px": [
+        748,
+        2711
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 53,
+      "source": "assets",
+      "point_px": [
+        910,
+        2782
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 54,
+      "source": "assets",
+      "point_px": [
+        1258,
+        2699
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 55,
+      "source": "assets",
+      "point_px": [
+        701,
+        3122
+      ],
+      "label": "D 3901",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 56,
+      "source": "assets",
+      "point_px": [
+        785,
+        3122
+      ],
+      "label": "D 3903",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 57,
+      "source": "assets",
+      "point_px": [
+        913,
+        3126
+      ],
+      "label": "D 3905",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 58,
+      "source": "assets",
+      "point_px": [
+        1045,
+        3042
+      ],
+      "label": "D 3907",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 59,
+      "source": "assets",
+      "point_px": [
+        1223,
+        3126
+      ],
+      "label": "D 3913",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 60,
+      "source": "assets",
+      "point_px": [
+        1305,
+        3126
+      ],
+      "label": "D. 3915",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 61,
+      "source": "assets",
+      "point_px": [
+        988,
+        3578
+      ],
+      "label": "SUNDAY SCHOOL",
+      "use": "Sunday school",
+      "floors": 2,
+      "height_ft": 23,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 62,
+      "source": "assets",
+      "point_px": [
+        1414,
+        3557
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 63,
+      "source": "assets",
+      "point_px": [
+        2119,
+        2532
+      ],
+      "label": "D 1014",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 64,
+      "source": "assets",
+      "point_px": [
+        2117,
+        2654
+      ],
+      "label": "D 1012",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 65,
+      "source": "assets",
+      "point_px": [
+        2117,
+        2784
+      ],
+      "label": "D 1010",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 66,
+      "source": "assets",
+      "point_px": [
+        1770,
+        2524
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 67,
+      "source": "assets",
+      "point_px": [
+        1772,
+        2664
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 68,
+      "source": "assets",
+      "point_px": [
+        1772,
+        2794
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 69,
+      "source": "assets",
+      "point_px": [
+        2200,
+        2899
+      ],
+      "label": "D 1006A",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 70,
+      "source": "assets",
+      "point_px": [
+        1972,
+        2932
+      ],
+      "label": "D 1006",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    },
+    {
+      "index": 71,
+      "source": "assets",
+      "point_px": [
+        2192,
+        3084
+      ],
+      "label": "D 1002",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 72,
+      "source": "assets",
+      "point_px": [
+        2194,
+        3166
+      ],
+      "label": "D 1000",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 73,
+      "source": "assets",
+      "point_px": [
+        1845,
+        3149
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 74,
+      "source": "assets",
+      "point_px": [
+        1762,
+        3115
+      ],
+      "label": "CISTERN",
+      "use": "Cistern",
+      "color": "blue",
+      "material": "water",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 75,
+      "source": "assets",
+      "point_px": [
+        1607,
+        2977
+      ],
+      "label": "A",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 76,
+      "source": "assets",
+      "point_px": [
+        1472,
+        3032
+      ],
+      "label": "S.&D.",
+      "use": "Store and dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 77,
+      "source": "assets",
+      "point_px": [
+        1467,
+        2809
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 78,
+      "source": "assets",
+      "point_px": [
+        1590,
+        3537
+      ],
+      "label": "A",
+      "use": "Auto house",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 79,
+      "source": "assets",
+      "point_px": [
+        2112,
+        3534
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 80,
+      "source": "assets",
+      "point_px": [
+        1680,
+        3557
+      ],
+      "label": "(O.U)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": true
+    },
+    {
+      "index": 81,
+      "source": "assets",
+      "point_px": [
+        2110,
+        3594
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "material": "wood",
+      "risk": null,
+      "sure": false
+    }
+  ],
+  "street_width_labels": [
+    {
+      "text": "128'",
+      "point_px": [
+        2247,
+        433
+      ]
+    },
+    {
+      "text": "45'",
+      "point_px": [
+        2255,
+        3339
+      ]
+    }
+  ],
+  "mapped": []
+}

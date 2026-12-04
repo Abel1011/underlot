@@ -1,0 +1,806 @@
+{
+ "case": "c21n_1951",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    756,
+    686
+   ],
+   "label": "D. (1131)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    994,
+    686
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1124,
+    668
+   ],
+   "label": "A (3912)",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1206,
+    668
+   ],
+   "label": "D. (3914)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1232,
+    816
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    734,
+    860
+   ],
+   "label": "D. (1127)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    731,
+    931
+   ],
+   "label": "D. (1125)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1463,
+    831
+   ],
+   "label": "D. (3920)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1594,
+    736
+   ],
+   "label": "D. (3922)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1714,
+    738
+   ],
+   "label": "D. (3924-26)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1792,
+    738
+   ],
+   "label": "D. (3924-26)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1756,
+    938
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1908,
+    731
+   ],
+   "label": "D. (3928-30)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1976,
+    728
+   ],
+   "label": "D. (3928-30)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1946,
+    936
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2106,
+    723
+   ],
+   "label": "D. (3932-34)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2181,
+    721
+   ],
+   "label": "D. (3932-34)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2146,
+    933
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1566,
+    1033
+   ],
+   "label": "A.",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1699,
+    1043
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1839,
+    1023
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1881,
+    1023
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2006,
+    1018
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2073,
+    1018
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2156,
+    1036
+   ],
+   "label": "A.",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1028,
+    1071
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    746,
+    1266
+   ],
+   "label": "D. (1119)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1081,
+    1288
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1191,
+    1344
+   ],
+   "label": "CISTERN",
+   "use": "Cistern",
+   "color": "blue",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1136,
+    1431
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    679,
+    1477
+   ],
+   "label": "A. (1115)",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    739,
+    1561
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1265,
+    1492
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1085,
+    1661
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1546,
+    1203
+   ],
+   "label": "A.",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1751,
+    1231
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2076,
+    1188
+   ],
+   "label": "D. (1120)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2079,
+    1259
+   ],
+   "label": "D. (1118)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1628,
+    1391
+   ],
+   "label": "PIANO REP. CONC. FL. 10' (3921/2)",
+   "use": "Piano repair shop",
+   "floors": 1,
+   "height_ft": 10,
+   "material_label": "Conc.",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1849,
+    1381
+   ],
+   "label": "A 2",
+   "use": "Garage, two floors (gray fill)",
+   "floors": 2,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1926,
+    1439
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2166,
+    1398
+   ],
+   "label": "D. (1114)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2188,
+    1483
+   ],
+   "label": "A. (1112)",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "gray",
+   "material": "iron",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    2134,
+    1551
+   ],
+   "label": "A C.B.",
+   "use": "Private garage, concrete block",
+   "floors": 1,
+   "material_label": "C.B.",
+   "color": "blue",
+   "material": "concrete",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2123,
+    1640
+   ],
+   "label": "2 C.B. 1ST",
+   "use": "Building, two floors, concrete block first story",
+   "floors": 2,
+   "material_label": "C.B.",
+   "color": "blue",
+   "material": "concrete",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1978,
+    1624
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1781,
+    1498
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1499,
+    1756
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1663,
+    1756
+   ],
+   "label": "ASB. CL.",
+   "use": "Asbestos-clad building (store)",
+   "floors": 1,
+   "material_label": "Asb. Cl.",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1664,
+    1862
+   ],
+   "label": "S. (3921)",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1591,
+    1904
+   ],
+   "label": "C.B.",
+   "use": "Concrete block wall of store",
+   "material_label": "C.B.",
+   "color": "blue",
+   "material": "concrete",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1656,
+    1971
+   ],
+   "label": "2230'",
+   "use": "Unclear note inside store building",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1789,
+    1876
+   ],
+   "label": "D. (3925)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1946,
+    1957
+   ],
+   "label": "D. (3929-31)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2016,
+    1957
+   ],
+   "label": "D. (3929-31)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2172,
+    1971
+   ],
+   "label": "S. (3933-3935)",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    776,
+    1869
+   ],
+   "label": "D. (3903)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    723,
+    1981
+   ],
+   "label": "Photo (3901)",
+   "use": "Photographer's studio",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1075,
+    1859
+   ],
+   "label": "D. (3907)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1301,
+    1869
+   ],
+   "label": "D. (3913)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "49'",
+   "point_px": [
+    474,
+    653
+   ]
+  },
+  {
+   "text": "49'",
+   "point_px": [
+    2178,
+    458
+   ]
+  },
+  {
+   "text": "45",
+   "point_px": [
+    2331,
+    638
+   ]
+  },
+  {
+   "text": "128'",
+   "point_px": [
+    2234,
+    2402
+   ]
+  }
+ ]
+}

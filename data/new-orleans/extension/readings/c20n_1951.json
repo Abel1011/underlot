@@ -1,0 +1,557 @@
+{
+ "case": "c20n_1951",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    673,
+    643
+   ],
+   "label": "D. 1133",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    668,
+    713
+   ],
+   "label": "D. 1131",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1173,
+    665
+   ],
+   "label": "A.",
+   "use": "Auto house",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1091,
+    696
+   ],
+   "label": "(O.U.)",
+   "use": "Open under (raised on posts)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1750,
+    766
+   ],
+   "label": "WOODWORK'G.",
+   "use": "Woodworking shop",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1765,
+    686
+   ],
+   "label": "O. U. 2'",
+   "use": "Open under, 2 ft",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1750,
+    818
+   ],
+   "label": "15'",
+   "use": "Dimension under Woodwork'g (15 ft, likely height)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1250,
+    1908
+   ],
+   "label": "WASHINGTON PUBLIC SCHOOL",
+   "use": "School",
+   "floors": 3,
+   "material_label": "Br.",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1060,
+    1745
+   ],
+   "label": "Fire proof CONC FLS & RF",
+   "use": "School building note (fireproof, concrete floors and roof)",
+   "material_label": "Conc.",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1560,
+    1745
+   ],
+   "label": "Const'n - Built 1923 BR. WALLS. GYP. BL. PARTNS",
+   "use": "School construction note (brick walls, gypsum block partitions, built 1923)",
+   "material_label": "Br.",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    633,
+    1789
+   ],
+   "label": "3",
+   "use": "School floors (3 stories)",
+   "floors": 3,
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    618,
+    1603
+   ],
+   "label": "12 12 16",
+   "use": "School story heights (ft)",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1930,
+    1631
+   ],
+   "label": "12 12 16",
+   "use": "School story heights (ft)",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1278,
+    1834
+   ],
+   "label": "38'",
+   "use": "School height 38 ft",
+   "height_ft": 38,
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1290,
+    1285
+   ],
+   "label": "BLR. RM.",
+   "use": "Boiler room",
+   "floors": 1,
+   "height_ft": 12,
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1290,
+    1262
+   ],
+   "label": "12'",
+   "use": "Boiler room height 12 ft",
+   "height_ft": 12,
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1277,
+    1331
+   ],
+   "label": "AS",
+   "use": "Symbol in circle (asbestos or ash, uncertain)",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1413,
+    1504
+   ],
+   "label": "NS",
+   "use": "Symbol in diamond (uncertain)",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    756,
+    1368
+   ],
+   "label": "V.P.",
+   "use": "Vent pipe",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1810,
+    1381
+   ],
+   "label": "V.P.",
+   "use": "Vent pipe",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1180,
+    1544
+   ],
+   "label": "GYP. BL.",
+   "use": "Gypsum block partition",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1490,
+    1549
+   ],
+   "label": "2D & 3D",
+   "use": "Gypsum block partition on 2nd and 3rd floors",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1093,
+    1651
+   ],
+   "label": "GYP. BL.",
+   "use": "Gypsum block partition",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1530,
+    1656
+   ],
+   "label": "2D & 3D",
+   "use": "Gypsum block partition on 2nd and 3rd floors",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1218,
+    1621
+   ],
+   "label": "1ST",
+   "use": "First floor partition note",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1340,
+    1626
+   ],
+   "label": "1ST GYP. BL.",
+   "use": "First floor gypsum block partition",
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    238,
+    646
+   ],
+   "label": "A.",
+   "use": "Auto house (partly cut)",
+   "floors": 1,
+   "color": "gray",
+   "material": "other",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    208,
+    728
+   ],
+   "label": "D. 1128",
+   "use": "Dwelling (partly cut)",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    228,
+    825
+   ],
+   "label": "S.",
+   "use": "Store (partly cut)",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    208,
+    900
+   ],
+   "label": "D. 1124",
+   "use": "Dwelling (partly cut)",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    198,
+    1023
+   ],
+   "label": "D. 1120",
+   "use": "Dwelling (partly cut)",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    198,
+    1106
+   ],
+   "label": "D. 1116",
+   "use": "Dwelling (partly cut)",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    303,
+    646
+   ],
+   "label": "1130",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2277,
+    698
+   ],
+   "label": "1131",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2273,
+    848
+   ],
+   "label": "1127",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2265,
+    943
+   ],
+   "label": "1125",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2027,
+    1156
+   ],
+   "label": "1120",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2270,
+    1281
+   ],
+   "label": "1119",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2270,
+    1491
+   ],
+   "label": "1115",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1263,
+    2061
+   ],
+   "label": "3818",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2348,
+    1481
+   ],
+   "label": "A.",
+   "use": "Auto house",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2370,
+    1983
+   ],
+   "label": "Phot",
+   "use": "Photo (cut off, likely photographer or photo studio)",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    2340,
+    2073
+   ],
+   "label": "3901",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": false
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "49'",
+   "point_px": [
+    435,
+    650
+   ]
+  },
+  {
+   "text": "49'",
+   "point_px": [
+    2162,
+    653
+   ]
+  }
+ ]
+}

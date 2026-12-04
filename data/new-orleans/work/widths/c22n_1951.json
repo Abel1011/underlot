@@ -1,0 +1,61 @@
+{
+  "case": "c22n_1951",
+  "sides": {
+    "x0": {
+      "street": "Bartholomew St",
+      "typical_ft": 50.0,
+      "edge_px": 597.0,
+      "facing_px": 324.0,
+      "center_px": 460.5,
+      "measured_ft": 45.5,
+      "labeled_ft": 45.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 1.2,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Mazant St",
+      "typical_ft": 50.0,
+      "edge_px": 2217.5,
+      "facing_px": 2487.0,
+      "center_px": 2352.2,
+      "measured_ft": 44.9,
+      "labeled_ft": 45.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": -0.1,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 588.0,
+      "facing_px": null,
+      "center_px": 468.1,
+      "measured_ft": null,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2018.5,
+      "facing_px": null,
+      "center_px": 2402.3,
+      "measured_ft": null,
+      "labeled_ft": 128.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

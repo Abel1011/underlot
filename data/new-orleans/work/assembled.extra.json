@@ -47,6 +47,30 @@
     "c13s-1951-pt01": [
       3600,
       950
+    ],
+    "c17n-1951-pt01": [
+      1810,
+      1372
+    ],
+    "c17n-1951-pt02": [
+      1840,
+      1993
+    ],
+    "c19n-1951-pt01": [
+      1005,
+      1830
+    ],
+    "c19n-1951-pt02": [
+      968,
+      1996
+    ],
+    "c19n-1951-pt03": [
+      1014,
+      2086
+    ],
+    "c21s-1951-pt01": [
+      2262,
+      1028
     ]
   },
   "_mapped": [
@@ -31784,6 +31808,7808 @@
         "outline": "c15s-1951-82",
         "label": "(o.u.)",
         "use": "Unlabeled annex",
+        "risk": null
+      }
+    ],
+    "c16n_1951": [
+      {
+        "index": 0,
+        "outline": "c16n-1951-02",
+        "label": "D. (1131)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "c16n-1951-04",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "c16n-1951-03",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "c16n-1951-05",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": null,
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "c16n-1951-10",
+        "label": "D. (1127)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c16n-1951-10",
+        "label": "D. (1125)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c16n-1951-16",
+        "label": "D. (1123)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "c16n-1951-06",
+        "label": "A.",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "c16n-1951-08",
+        "label": "D. (1128)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": null,
+        "label": "1124 1/2",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "c16n-1951-13",
+        "label": "D. (1124)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": null,
+        "label": "D. (1129)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c16n-1951-16",
+        "label": "D. (1121)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "c16n-1951-21",
+        "label": "D. (1119)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": null,
+        "label": "WORK SHOP",
+        "use": "Workshop",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "c16n-1951-25",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "c16n-1951-32",
+        "label": "S. (1107 111)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "c16n-1951-45",
+        "label": "REST.",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": "c16n-1951-45",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c16n-1951-45",
+        "label": "2",
+        "use": "Upper floors of corner building (3401 3403 St. Claude)",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": "c16n-1951-45",
+        "label": "2",
+        "use": "Upper floors of corner building (3401 3403 St. Claude)",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": "c16n-1951-38",
+        "label": "D. (3405)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": "c16n-1951-38",
+        "label": "D. (3407)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "c16n-1951-47",
+        "label": "D. (3411)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": "c16n-1951-41",
+        "label": "D. (3413)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": "c16n-1951-41",
+        "label": "D. (3415)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": "c16n-1951-42",
+        "label": "D. (3417)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": "c16n-1951-42",
+        "label": "D. (3419)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": "c16n-1951-46",
+        "label": "D. (3421)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "c16n-1951-40",
+        "label": "D. (3425)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": "c16n-1951-40",
+        "label": "D. (3427 1/2)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": "c16n-1951-40",
+        "label": "A 1ST",
+        "use": "Garage on first floor",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": "c16n-1951-48",
+        "label": "D. (3429)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": "c16n-1951-48",
+        "label": "D. (3431)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": "c16n-1951-18",
+        "label": "AUTO REP. CONC. FL. PAINT SPRAY'G",
+        "use": "Auto repair with paint spraying",
+        "risk": "auto_repair"
+      },
+      {
+        "index": 42,
+        "outline": "c16n-1951-19",
+        "label": "1118 1/2",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": "c16n-1951-22",
+        "label": "D. (1118)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": null,
+        "label": "D. (1117)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": null,
+        "label": "D. (1115)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": "c16n-1951-29",
+        "label": "A.",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": null,
+        "label": "R. OF 3421 ST. CLAUDE",
+        "use": "Note: rear of 3421 St. Claude",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": null,
+        "label": "(OU)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": "c16n-1951-30",
+        "label": "D. (1114)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": null,
+        "label": "1110",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": null,
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": null,
+        "label": "DRS. OFF.",
+        "use": "Doctors' office",
+        "risk": null
+      }
+    ],
+    "c16s_1951": [
+      {
+        "index": 0,
+        "outline": "c16s-1951-07",
+        "label": "S. (3400)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "c16s-1951-04",
+        "label": "D. (3404)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "c16s-1951-10",
+        "label": "D. (3408)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "c16s-1951-08",
+        "label": "D. (3412)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "c16s-1951-08",
+        "label": "D. (3414)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "c16s-1951-06",
+        "label": "S. (3416)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c16s-1951-06",
+        "label": "S. (3418)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "c16s-1951-06",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c16s-1951-06",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "c16s-1951-05",
+        "label": "D. (3420)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "c16s-1951-05",
+        "label": "D. (3422)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "c16s-1951-03",
+        "label": "1B",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "c16s-1951-14",
+        "label": "1B (3424)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "c16s-1951-14",
+        "label": "D. (3424)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c16s-1951-14",
+        "label": "D. (3426)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "c16s-1951-14",
+        "label": "A. IN B.",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "c16s-1951-09",
+        "label": "D. (3430)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": null,
+        "label": "(OU)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "c16s-1951-14",
+        "label": "1B",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "O.U 18",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": "c16s-1951-10",
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": null,
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": "c16s-1951-22",
+        "label": "DRUG W. HO",
+        "use": "Drug warehouse",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c16s-1951-22",
+        "label": "2",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": "c16s-1951-26",
+        "label": "D. (1037)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": "c16s-1951-26",
+        "label": "D. (1035)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "c16s-1951-34",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": "c16s-1951-35",
+        "label": "D. (1027)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": "c16s-1951-35",
+        "label": "D. (1025)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": "c16s-1951-39",
+        "label": "D. (1023)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "c16s-1951-42",
+        "label": "A 3 CARS",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": "c16s-1951-50",
+        "label": "D. (1019)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": "c16s-1951-50",
+        "label": "D. (1017)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": "c16s-1951-23",
+        "label": "A (1036-1038)",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": "c16s-1951-32",
+        "label": "D. (1032)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": "c16s-1951-32",
+        "label": "D. (1030)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": "c16s-1951-29",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": "c16s-1951-36",
+        "label": "D. (1024)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": "c16s-1951-38",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": "c16s-1951-41",
+        "label": "D. (1020)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": "c16s-1951-47",
+        "label": "D. (1018)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": "c16s-1951-49",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": "c16s-1951-58",
+        "label": "D. (1013)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": "c16s-1951-58",
+        "label": "D. (1011)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 55,
+        "outline": "c16s-1951-66",
+        "label": "D. (1009)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 56,
+        "outline": "c16s-1951-66",
+        "label": "D. (1007)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 57,
+        "outline": null,
+        "label": "(o u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 60,
+        "outline": null,
+        "label": "A (3409)",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 61,
+        "outline": "c16s-1951-72",
+        "label": "D. (3411)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 62,
+        "outline": "c16s-1951-72",
+        "label": "D. (3413)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 63,
+        "outline": "c16s-1951-78",
+        "label": "A (3415)",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 64,
+        "outline": "c16s-1951-76",
+        "label": "D. (3417)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 65,
+        "outline": "c16s-1951-76",
+        "label": "D. (3419)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 66,
+        "outline": "c16s-1951-79",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 67,
+        "outline": "c16s-1951-73",
+        "label": "D. (3425)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 68,
+        "outline": "c16s-1951-73",
+        "label": "D. (3427)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 69,
+        "outline": "c16s-1951-75",
+        "label": "D. (3431)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 70,
+        "outline": "c16s-1951-57",
+        "label": "D. (1012)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 71,
+        "outline": null,
+        "label": "(ou)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 72,
+        "outline": null,
+        "label": "(ou)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 73,
+        "outline": null,
+        "label": "(ou)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 74,
+        "outline": null,
+        "label": "SISTERS CONVENT",
+        "use": "Convent",
+        "risk": null
+      },
+      {
+        "index": 75,
+        "outline": null,
+        "label": "FEMALE ORPHAN",
+        "use": "Orphan asylum",
+        "risk": null
+      },
+      {
+        "index": 76,
+        "outline": null,
+        "label": "D. (3400)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 77,
+        "outline": null,
+        "label": "D. (3402)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 78,
+        "outline": null,
+        "label": "D. (3408)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 79,
+        "outline": null,
+        "label": "D. (3412)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 80,
+        "outline": null,
+        "label": "D. (3414)",
+        "use": "Dwelling",
+        "risk": null
+      }
+    ],
+    "c17n_1951": [
+      {
+        "index": 0,
+        "outline": "c17n-1951-03",
+        "label": "D. (1129)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": null,
+        "label": "CISTERN",
+        "use": "Cistern",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": null,
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "c17n-1951-09",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "c17n-1951-09",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "",
+        "use": "Unlabeled annex (crossed)",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "c17n-1951-07",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c17n-1951-12",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "c17n-1951-10",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c17n-1951-04",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "c17n-1951-08",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "c17n-1951-01",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": null,
+        "label": "2ND",
+        "use": "Second-story projection",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "c17n-1951-02",
+        "label": "D. (1128)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c17n-1951-16",
+        "label": "D. (1122)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": null,
+        "label": "D. (1124)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": null,
+        "label": "D. (1127)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": null,
+        "label": "D. (1125)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": null,
+        "label": "D. (1123)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "D. (1121)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": null,
+        "label": "D. (1119)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": "c17n-1951-21",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "c17n-1951-26",
+        "label": "D. (1117)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": "c17n-1951-26",
+        "label": "D. (1115)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c17n-1951-26",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": "c17n-1951-26",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": "c17n-1951-27",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": null,
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": "c17n-1951-22",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": "c17n-1951-24",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": "c17n-1951-23",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": "c17n-1951-20",
+        "label": "D. (1118)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "c17n-1951-25",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": "c17n-1951-29",
+        "label": "D. (1114)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": null,
+        "label": "R. 3501 ST. CLAUDE",
+        "use": "Handwritten address note (rear of 3501 St Claude)",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": "c17n-1951-32",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": "c17n-1951-34",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": "c17n-1951-32",
+        "label": "",
+        "use": "Unlabeled building",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": "c17n-1951-34",
+        "label": "",
+        "use": "Unlabeled building",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": "c17n-1951-32",
+        "label": "DRS OFF.",
+        "use": "Doctors' office",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": "c17n-1951-32",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": null,
+        "label": "D. (1114)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": "c17n-1951-30",
+        "label": "IRON WK'S",
+        "use": "Iron works",
+        "risk": "foundry"
+      },
+      {
+        "index": 51,
+        "outline": "c17n-1951-30",
+        "label": "CONC. FL. 100' 1½\" HOSE CHEM. EXTGR'S.",
+        "use": "Fire protection note: concrete floor, 100 ft of 1½-inch hose, chemical extinguishers",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": "c17n-1951-30",
+        "label": "AUTO REP. & PAINT'G",
+        "use": "Auto repair and painting",
+        "risk": "auto_repair"
+      },
+      {
+        "index": 53,
+        "outline": "c17n-1951-31",
+        "label": "1B",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": "c17n-1951-35",
+        "label": "S. (1102)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 55,
+        "outline": "c17n-1951-35",
+        "label": "S. (1100)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 56,
+        "outline": "c17n-1951-35",
+        "label": "FILL'G STA. CONC. FL.",
+        "use": "Filling station",
+        "risk": "gas_station"
+      },
+      {
+        "index": 57,
+        "outline": "c17n-1951-35",
+        "label": "1B",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": "c17n-1951-36",
+        "label": "1B",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": null,
+        "label": "GT'S.",
+        "use": "Gasoline tanks",
+        "risk": "gas_station"
+      },
+      {
+        "index": 60,
+        "outline": null,
+        "label": "D. (1115)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 61,
+        "outline": null,
+        "label": "D. (1117)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 62,
+        "outline": null,
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 63,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 64,
+        "outline": "c17n-1951-33",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 65,
+        "outline": "c17n-1951-34",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 66,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 67,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 68,
+        "outline": null,
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 69,
+        "outline": null,
+        "label": "3501 ST. CLAUDE",
+        "use": "Street address",
+        "risk": null
+      },
+      {
+        "index": 70,
+        "outline": null,
+        "label": "3509",
+        "use": "Street address",
+        "risk": null
+      },
+      {
+        "index": 71,
+        "outline": null,
+        "label": "3519",
+        "use": "Street address",
+        "risk": null
+      },
+      {
+        "index": 72,
+        "outline": null,
+        "label": "3525 3523",
+        "use": "Street address",
+        "risk": null
+      },
+      {
+        "index": 73,
+        "outline": null,
+        "label": "ST. CLAUDE 3527",
+        "use": "Street address",
+        "risk": null
+      },
+      {
+        "index": 74,
+        "outline": null,
+        "label": "3601 ST. CLAUDE",
+        "use": "Street address",
+        "risk": null
+      }
+    ],
+    "c17s_1951": [
+      {
+        "index": 0,
+        "outline": null,
+        "label": "S. (3600)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": null,
+        "label": "D. (360?)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": null,
+        "label": "A. (1041)",
+        "use": "Automobile house (garage)",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": null,
+        "label": "D. (1024)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": null,
+        "label": "D. (1020)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": null,
+        "label": "D. (1018)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": null,
+        "label": "D. (1012)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": null,
+        "label": "D. (3431)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "c17s-1951-01",
+        "label": "SISTERS CONVENT CONC. FLS. WOOD RF.",
+        "use": "Convent",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": null,
+        "label": "Bnd Rm",
+        "use": "Boiler/band room (faint, under paste-over slip)",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": null,
+        "label": "Fire Proof Constn.",
+        "use": "Construction note",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c17s-1951-02",
+        "label": "BOILER R'M 1ST",
+        "use": "Boiler room",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "c17s-1951-02",
+        "label": "1ST BR.",
+        "use": "Annex room, first story",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "c17s-1951-02",
+        "label": "AUDITORIUM & GYM.",
+        "use": "Auditorium and gymnasium",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": null,
+        "label": "Fire Pro[of]",
+        "use": "Construction note (covered passage)",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": null,
+        "label": "PROOF CONC. RF.",
+        "use": "Covered passage, fireproof, concrete roof",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": "c17s-1951-04",
+        "label": "OPEN. 1ST",
+        "use": "Open shed",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": "c17s-1951-08",
+        "label": "FEMALE ORPHAN ASYLUM OF THE IMMACULATE CONCEPTION",
+        "use": "Orphanage",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": "c17s-1951-05",
+        "label": "CHAPEL OF THE HOLY CROSS",
+        "use": "Chapel",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "c17s-1951-12",
+        "label": "2 (circled)",
+        "use": "Round structure at chapel base",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": "c17s-1951-06",
+        "label": "3",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c17s-1951-06",
+        "label": "1",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": "c17s-1951-10",
+        "label": "2ND",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": "c17s-1951-11",
+        "label": "1",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": "c17s-1951-08",
+        "label": "1",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "c17s-1951-09",
+        "label": "2ND",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": "c17s-1951-07",
+        "label": "ACADEMY OF HOLY ANGELS (3523)",
+        "use": "School",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": "c17s-1951-07",
+        "label": "WOOD POSTS",
+        "use": "Support note (wood posts)",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "D. (1039)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": null,
+        "label": "D. (1033)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": null,
+        "label": "D. (1031)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": null,
+        "label": "D. (1029)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": null,
+        "label": "D. (1027)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": null,
+        "label": "D. (1025)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": null,
+        "label": "D. (1017)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": null,
+        "label": "D. (1015)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": null,
+        "label": "D. (1013)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": null,
+        "label": "D. (1011)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": null,
+        "label": "D. (1009)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": null,
+        "label": "D. (3601)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": null,
+        "label": "D. (360?)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": null,
+        "label": "D. (3516)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": null,
+        "label": "A. (3518)",
+        "use": "Automobile house (garage)",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": null,
+        "label": "A.",
+        "use": "Automobile house (garage)",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": null,
+        "label": "D. (940)",
+        "use": "Dwelling",
+        "risk": null
+      }
+    ],
+    "c18n_1951": [
+      {
+        "index": 0,
+        "outline": null,
+        "label": "D. 2",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": null,
+        "label": "1128",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": null,
+        "label": "1122",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": null,
+        "label": "1118",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "c18n-1951-01",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "1127",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "c18n-1951-01",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": null,
+        "label": "1125",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c18n-1951-06",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "c18n-1951-09",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": null,
+        "label": "1123",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "c18n-1951-09",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": null,
+        "label": "1121",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": null,
+        "label": "3616",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": null,
+        "label": "3618",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": null,
+        "label": "3620",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "c18n-1951-03",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "c18n-1951-05",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "c18n-1951-05",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": "c18n-1951-04",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": "1130",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "c18n-1951-04",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": null,
+        "label": "1128",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": "c18n-1951-12",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": null,
+        "label": "1126",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "c18n-1951-12",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": null,
+        "label": "1124",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": null,
+        "label": "1114",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": null,
+        "label": "1110",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": null,
+        "label": "E ... ER'S",
+        "use": "Unreadable label cut off at left edge of crop",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": null,
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": null,
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": null,
+        "label": "1102",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": null,
+        "label": "1100",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": "c18n-1951-14",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": null,
+        "label": "1119",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": "c18n-1951-14",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": null,
+        "label": "1117",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": "c18n-1951-20",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": "c18n-1951-23",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": null,
+        "label": "1115",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": "c18n-1951-27",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 55,
+        "outline": "c18n-1951-33",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 56,
+        "outline": "c18n-1951-32",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 57,
+        "outline": "c18n-1951-16",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": null,
+        "label": "1122",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": "c18n-1951-16",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 60,
+        "outline": null,
+        "label": "1120",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 61,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 62,
+        "outline": "c18n-1951-22",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 63,
+        "outline": null,
+        "label": "1118",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 64,
+        "outline": "c18n-1951-22",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 65,
+        "outline": null,
+        "label": "1116",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 66,
+        "outline": "c18n-1951-25",
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 67,
+        "outline": "c18n-1951-29",
+        "label": "A.",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 68,
+        "outline": null,
+        "label": "1114",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 69,
+        "outline": "c18n-1951-34",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 70,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 71,
+        "outline": "c18n-1951-31",
+        "label": "B",
+        "use": "Building marked B (meaning unclear)",
+        "risk": null
+      },
+      {
+        "index": 72,
+        "outline": "c18n-1951-38",
+        "label": "A. IN B",
+        "use": "Auto garage (A.) in building B",
+        "risk": null
+      },
+      {
+        "index": 73,
+        "outline": "c18n-1951-36",
+        "label": "S. C.B.",
+        "use": "Store, concrete block",
+        "risk": null
+      },
+      {
+        "index": 74,
+        "outline": null,
+        "label": "3601",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 75,
+        "outline": null,
+        "label": "3603",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 76,
+        "outline": null,
+        "label": "3601",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 77,
+        "outline": null,
+        "label": "3605 3607",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 78,
+        "outline": null,
+        "label": "3609 3611",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 79,
+        "outline": null,
+        "label": "3613",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 80,
+        "outline": null,
+        "label": "3527",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 81,
+        "outline": "c18n-1951-32",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 82,
+        "outline": "c18n-1951-32",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 83,
+        "outline": "c18n-1951-37",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 84,
+        "outline": "c18n-1951-37",
+        "label": "DANCE SCHOOL",
+        "use": "Dance school",
+        "risk": null
+      },
+      {
+        "index": 85,
+        "outline": "c18n-1951-34",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 86,
+        "outline": null,
+        "label": "C.B.",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 87,
+        "outline": "c18n-1951-39",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 88,
+        "outline": null,
+        "label": "3619",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 89,
+        "outline": null,
+        "label": "3615",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 90,
+        "outline": "c18n-1951-38",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 91,
+        "outline": "c18n-1951-38",
+        "label": "1B",
+        "use": "Dwelling floor marker 1B (one story with basement?)",
+        "risk": null
+      },
+      {
+        "index": 92,
+        "outline": null,
+        "label": "1B",
+        "use": "Dwelling floor marker 1B (one story with basement?)",
+        "risk": null
+      },
+      {
+        "index": 93,
+        "outline": null,
+        "label": "3625",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      }
+    ],
+    "c18s_1951": [
+      {
+        "index": 0,
+        "outline": "c18s-1951-06",
+        "label": "S. (3600)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "c18s-1951-06",
+        "label": "D. (3602)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "c18s-1951-07",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "c18s-1951-07",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "c18s-1951-06",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c18s-1951-12",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "c18s-1951-08",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c18s-1951-08",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "c18s-1951-04",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "c18s-1951-05",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "c18s-1951-09",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "c18s-1951-09",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "c18s-1951-13",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "c18s-1951-16",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "CISTERN",
+        "use": "Cistern",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": "c18s-1951-20",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": "c18s-1951-23",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": "c18s-1951-25",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c18s-1951-25",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": "c18s-1951-31",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": "c18s-1951-31",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": "c18s-1951-38",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": "c18s-1951-43",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": "c18s-1951-43",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "c18s-1951-17",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": "c18s-1951-21",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": "c18s-1951-21",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": "c18s-1951-26",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": "c18s-1951-26",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": "c18s-1951-33",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": "c18s-1951-33",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": "c18s-1951-40",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": "c18s-1951-42",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": "c18s-1951-45",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": "c18s-1951-48",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": "c18s-1951-48",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": "c18s-1951-48",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 55,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 56,
+        "outline": "c18s-1951-56",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 57,
+        "outline": "c18s-1951-56",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": "c18s-1951-59",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": "c18s-1951-59",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 60,
+        "outline": "c18s-1951-57",
+        "label": "D. 1½",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 61,
+        "outline": "c18s-1951-57",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 62,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 63,
+        "outline": "c18s-1951-45",
+        "label": "1B",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 64,
+        "outline": "c18s-1951-47",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 65,
+        "outline": null,
+        "label": "(o.u)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 66,
+        "outline": "c18s-1951-51",
+        "label": "ST'GE",
+        "use": "Storage",
+        "risk": null
+      },
+      {
+        "index": 67,
+        "outline": "c18s-1951-52",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 68,
+        "outline": "c18s-1951-60",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 69,
+        "outline": "c18s-1951-58",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 70,
+        "outline": "c18s-1951-58",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 71,
+        "outline": null,
+        "label": "2 D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 72,
+        "outline": null,
+        "label": "A. 3 CARS",
+        "use": "Auto house (3 cars)",
+        "risk": null
+      },
+      {
+        "index": 73,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 74,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 75,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      }
+    ],
+    "c19n_1951": [
+      {
+        "index": 0,
+        "outline": "c19n-1951-01",
+        "label": "D. (1131)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "c19n-1951-13",
+        "label": "D. (1127)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "c19n-1951-13",
+        "label": "D. (1125)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "c19n-1951-18",
+        "label": "D. (1123)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "c19n-1951-25",
+        "label": "D. (1117)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "c19n-1951-25",
+        "label": "D. (1115)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "c19n-1951-06",
+        "label": "D. (1128)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c19n-1951-12",
+        "label": "D. (1124)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "c19n-1951-24",
+        "label": "D. (1120)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c19n-1951-24",
+        "label": "D. (1116)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": null,
+        "label": "D. (1133)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": null,
+        "label": "D. (1131)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "c19n-1951-08",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "c19n-1951-08",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "c19n-1951-05",
+        "label": "2 D&A (3716)",
+        "use": "Dwelling and auto house",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c19n-1951-06",
+        "label": "2",
+        "use": "Two-story part of dwelling (1128)",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": null,
+        "label": "b",
+        "use": "Small building marked b",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": "c19n-1951-03",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": null,
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": "CISTERN",
+        "use": "Cistern",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "c19n-1951-11",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": "c19n-1951-22",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": "c19n-1951-23",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "c19n-1951-27",
+        "label": "A. (1113)",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": "c19n-1951-34",
+        "label": "A (1111)",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": "c19n-1951-35",
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": "c19n-1951-38",
+        "label": "AUTO REP.",
+        "use": "Auto repair",
+        "risk": "auto_repair"
+      },
+      {
+        "index": 35,
+        "outline": "c19n-1951-38",
+        "label": "(illegible, faded text under pasted slip)",
+        "use": "Unreadable label on building next to auto repair",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "c19n-1951-38",
+        "label": "DRY CLEAN'G. SOLVENT T'K. CONC. FL. 12'",
+        "use": "Dry cleaning with solvent tank",
+        "risk": "dry_cleaner"
+      },
+      {
+        "index": 37,
+        "outline": "c19n-1951-41",
+        "label": "A. IN B.",
+        "use": "Auto house in basement (reading uncertain)",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": "c19n-1951-41",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": "c19n-1951-41",
+        "label": "1B",
+        "use": "Building marked 1B",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": "c19n-1951-46",
+        "label": "1B",
+        "use": "Building marked 1B",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": "c19n-1951-45",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": "c19n-1951-45",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": "c19n-1951-44",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": "c19n-1951-44",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": "c19n-1951-42",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": "c19n-1951-42",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": "c19n-1951-43",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": "c19n-1951-43",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": null,
+        "label": "A.",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": null,
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": "c19n-1951-42",
+        "label": "(o.u.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": "c19n-1951-51",
+        "label": "S. (3725)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": null,
+        "label": "3",
+        "use": "Building (floor count only)",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": null,
+        "label": "G.T.",
+        "use": "Gasoline tank (underground, circle at sidewalk)",
+        "risk": "gas_station"
+      },
+      {
+        "index": 55,
+        "outline": null,
+        "label": "G.T.",
+        "use": "Gasoline tank (circle in sidewalk)",
+        "risk": "gas_station"
+      },
+      {
+        "index": 56,
+        "outline": null,
+        "label": "3716 →",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 57,
+        "outline": null,
+        "label": "3716",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": null,
+        "label": "3718",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": null,
+        "label": "3701",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 60,
+        "outline": null,
+        "label": "3705-07",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 61,
+        "outline": null,
+        "label": "3711",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 62,
+        "outline": null,
+        "label": "3713",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 63,
+        "outline": null,
+        "label": "3715",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 64,
+        "outline": null,
+        "label": "3717",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 65,
+        "outline": null,
+        "label": "3719",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 66,
+        "outline": null,
+        "label": "3721",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 67,
+        "outline": null,
+        "label": "3723",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 68,
+        "outline": null,
+        "label": "3725",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      }
+    ],
+    "c19s_1951": [
+      {
+        "index": 0,
+        "outline": null,
+        "label": "2 OP. 1ST",
+        "use": "Store and dwelling, open first story",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "c19s-1951-03",
+        "label": "S 1049-1051",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "c19s-1951-03",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "c19s-1951-04",
+        "label": "S. 3708",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "c19s-1951-04",
+        "label": "S. 3710",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "c19s-1951-11",
+        "label": "D 3714",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "c19s-1951-09",
+        "label": "A 1047",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c19s-1951-13",
+        "label": "D 1045",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c19s-1951-21",
+        "label": "D 1043",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "c19s-1951-21",
+        "label": "D 1041",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "c19s-1951-02",
+        "label": "1B",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "c19s-1951-12",
+        "label": "1B",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "c19s-1951-12",
+        "label": "D 3718",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c19s-1951-05",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "c19s-1951-07",
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "c19s-1951-07",
+        "label": "OFF. & D. 3726",
+        "use": "Office and dwelling",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "c19s-1951-15",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "c19s-1951-24",
+        "label": "D 1040",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": "c19s-1951-27",
+        "label": "D 1039",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "c19s-1951-34",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": "c19s-1951-35",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c19s-1951-36",
+        "label": "D 1035",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": "c19s-1951-39",
+        "label": "A 1033",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": "c19s-1951-42",
+        "label": "A. 1031",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": "c19s-1951-44",
+        "label": "D 1029",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": "c19s-1951-45",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": "c19s-1951-46",
+        "label": "D 1027",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": "c19s-1951-50",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "c19s-1951-53",
+        "label": "D 1023",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": "c19s-1951-56",
+        "label": "D. R. 1023 1/2",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": "c19s-1951-57",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": "c19s-1951-62",
+        "label": "D 1017",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": "c19s-1951-33",
+        "label": "D 1038",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": "c19s-1951-41",
+        "label": "D 1034",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": null,
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": "c19s-1951-49",
+        "label": "D 1026",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": "c19s-1951-49",
+        "label": "D 1024",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": "c19s-1951-52",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": "c19s-1951-54",
+        "label": "D 1020",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": "c19s-1951-60",
+        "label": "D 1018",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": "c19s-1951-60",
+        "label": "D 1016",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 55,
+        "outline": "c19s-1951-62",
+        "label": "A 1015",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 56,
+        "outline": "c19s-1951-65",
+        "label": "D 1013",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 57,
+        "outline": "c19s-1951-65",
+        "label": "D 1011",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": "c19s-1951-74",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 60,
+        "outline": "c19s-1951-78",
+        "label": "D 1007",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 61,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 62,
+        "outline": "c19s-1951-82",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 63,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 64,
+        "outline": "c19s-1951-86",
+        "label": "D 1003",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 65,
+        "outline": "c19s-1951-86",
+        "label": "D 1001",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 66,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 67,
+        "outline": "c19s-1951-87",
+        "label": "D 3711",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 68,
+        "outline": "c19s-1951-83",
+        "label": "D 3713",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 69,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 70,
+        "outline": "c19s-1951-64",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 71,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 72,
+        "outline": "c19s-1951-77",
+        "label": "D 3721",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 73,
+        "outline": "c19s-1951-77",
+        "label": "D 3723",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 74,
+        "outline": "c19s-1951-84",
+        "label": "D 3717",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 75,
+        "outline": "c19s-1951-84",
+        "label": "D 3719",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 76,
+        "outline": "c19s-1951-83",
+        "label": "D 3715",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 77,
+        "outline": "c19s-1951-80",
+        "label": "D. 3727",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 78,
+        "outline": "c19s-1951-80",
+        "label": "D. 3729",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 79,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      }
+    ],
+    "c20n_1951": [
+      {
+        "index": 0,
+        "outline": "c20n-1951-01",
+        "label": "D. 1133",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "c20n-1951-01",
+        "label": "D. 1131",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "c20n-1951-02",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Open under (raised on posts)",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "c20n-1951-04",
+        "label": "WOODWORK'G.",
+        "use": "Woodworking shop",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "O. U. 2'",
+        "use": "Open under, 2 ft",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "c20n-1951-04",
+        "label": "15'",
+        "use": "Dimension under Woodwork'g (15 ft, likely height)",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": null,
+        "label": "WASHINGTON PUBLIC SCHOOL",
+        "use": "School",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": null,
+        "label": "Fire proof CONC FLS & RF",
+        "use": "School building note (fireproof, concrete floors and roof)",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": null,
+        "label": "Const'n - Built 1923 BR. WALLS. GYP. BL. PARTNS",
+        "use": "School construction note (brick walls, gypsum block partitions, built 1923)",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": null,
+        "label": "3",
+        "use": "School floors (3 stories)",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": null,
+        "label": "12 12 16",
+        "use": "School story heights (ft)",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": null,
+        "label": "12 12 16",
+        "use": "School story heights (ft)",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": null,
+        "label": "38'",
+        "use": "School height 38 ft",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "c20n-1951-06",
+        "label": "BLR. RM.",
+        "use": "Boiler room",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "c20n-1951-06",
+        "label": "12'",
+        "use": "Boiler room height 12 ft",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c20n-1951-06",
+        "label": "AS",
+        "use": "Symbol in circle (asbestos or ash, uncertain)",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": null,
+        "label": "NS",
+        "use": "Symbol in diamond (uncertain)",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": null,
+        "label": "V.P.",
+        "use": "Vent pipe",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": null,
+        "label": "V.P.",
+        "use": "Vent pipe",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": null,
+        "label": "GYP. BL.",
+        "use": "Gypsum block partition",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "2D & 3D",
+        "use": "Gypsum block partition on 2nd and 3rd floors",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": null,
+        "label": "GYP. BL.",
+        "use": "Gypsum block partition",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": "2D & 3D",
+        "use": "Gypsum block partition on 2nd and 3rd floors",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": null,
+        "label": "1ST",
+        "use": "First floor partition note",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": null,
+        "label": "1ST GYP. BL.",
+        "use": "First floor gypsum block partition",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": null,
+        "label": "A.",
+        "use": "Auto house (partly cut)",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": null,
+        "label": "D. 1128",
+        "use": "Dwelling (partly cut)",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": null,
+        "label": "S.",
+        "use": "Store (partly cut)",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": null,
+        "label": "D. 1124",
+        "use": "Dwelling (partly cut)",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": null,
+        "label": "D. 1120",
+        "use": "Dwelling (partly cut)",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": null,
+        "label": "D. 1116",
+        "use": "Dwelling (partly cut)",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": null,
+        "label": "1130",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "1131",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": null,
+        "label": "1127",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": null,
+        "label": "1125",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": null,
+        "label": "1120",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": null,
+        "label": "1119",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": null,
+        "label": "1115",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": null,
+        "label": "3818",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": null,
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": null,
+        "label": "Phot",
+        "use": "Photo (cut off, likely photographer or photo studio)",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": null,
+        "label": "3901",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      }
+    ],
+    "c20s_1951": [
+      {
+        "index": 0,
+        "outline": null,
+        "label": "FRANCIS. T. NICHOLLS' PUBLIC HIGH SCHOOL",
+        "use": "Public high school",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": null,
+        "label": "3",
+        "use": "School building, 3 stories",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": null,
+        "label": "39'",
+        "use": "School wing height mark",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": null,
+        "label": "BUILT 1939",
+        "use": "School wing, built 1939",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": null,
+        "label": "3 STAIRS (TILE)",
+        "use": "Stairs, tile",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "Fireproof Constn. CONC. FR., FLS. & RF. -12\" CONC. CURTAIN WALLS",
+        "use": "School, fireproof construction, concrete frame floors and roof, concrete curtain walls",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": null,
+        "label": "20 - W. G. SKYL'TS",
+        "use": "Wire glass skylights",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c20s-1951-03",
+        "label": "3 STAIRS (TILE)",
+        "use": "Stairs, tile",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "c20s-1951-02",
+        "label": "3 STAIRS (TILE)",
+        "use": "Stairs, tile",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": null,
+        "label": "3 TILE 1ST-CONC. 2.&3.",
+        "use": "Stairs/hall, tile first floor, concrete 2nd and 3rd",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": null,
+        "label": "(F.T.N.P.S.)",
+        "use": "School abbreviation note",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": null,
+        "label": "BALC.",
+        "use": "Balcony",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": null,
+        "label": "54' HYDS., 50' 1½\" HOSE STAGE CONC.",
+        "use": "Auditorium stage, concrete",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": null,
+        "label": "AUDITORIUM (CONC.)",
+        "use": "Auditorium",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": null,
+        "label": "IR. RF. ON STEEL TRUSSES",
+        "use": "Auditorium roof, iron on steel trusses",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": null,
+        "label": "BALCONY",
+        "use": "Auditorium balcony",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": null,
+        "label": "54' V.P.S., 50' 1½\" HOSE 1. & BALC.",
+        "use": "Auditorium standpipe note, first floor and balcony",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": null,
+        "label": "(F.T.N.P.S.)",
+        "use": "School abbreviation note",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "c20s-1951-05",
+        "label": "BLR. RM. FIREPROOF CONSTN EXCEPT EXPOSED STEEL IN RF. BR. WALLS, CONC. FL. & RF.",
+        "use": "Boiler room, fireproof construction",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": null,
+        "label": "ELEC. METER",
+        "use": "Electric meter",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": null,
+        "label": "Fireproof Constn. N.O. BR. WALLS, CONC. FL. & RF.",
+        "use": "Small fireproof structure, brick walls, concrete floor and roof",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "D 1",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": "D 1",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": null,
+        "label": "H",
+        "use": "Unclear (H or A), partly cut off",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": null,
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": null,
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": null,
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      }
+    ],
+    "c21n_1951": [
+      {
+        "index": 0,
+        "outline": "c21n-1951-06",
+        "label": "D. (1131)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "c21n-1951-07",
+        "label": "A (3912)",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "c21n-1951-08",
+        "label": "D. (3914)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "c21n-1951-14",
+        "label": "D. (1127)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "c21n-1951-14",
+        "label": "D. (1125)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c21n-1951-16",
+        "label": "D. (3920)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "c21n-1951-10",
+        "label": "D. (3922)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c21n-1951-11",
+        "label": "D. (3924-26)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "c21n-1951-11",
+        "label": "D. (3924-26)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "c21n-1951-12",
+        "label": "D. (3928-30)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "c21n-1951-12",
+        "label": "D. (3928-30)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "c21n-1951-13",
+        "label": "D. (3932-34)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c21n-1951-13",
+        "label": "D. (3932-34)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "c21n-1951-20",
+        "label": "A.",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "c21n-1951-21",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "c21n-1951-22",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": "c21n-1951-22",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": "c21n-1951-23",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": "c21n-1951-23",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": null,
+        "label": "A.",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": "c21n-1951-24",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c21n-1951-28",
+        "label": "D. (1119)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": null,
+        "label": "CISTERN",
+        "use": "Cistern",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": "c21n-1951-36",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "c21n-1951-39",
+        "label": "A. (1115)",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": "c21n-1951-29",
+        "label": "A.",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "c21n-1951-26",
+        "label": "D. (1120)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": "c21n-1951-26",
+        "label": "D. (1118)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": "c21n-1951-32",
+        "label": "PIANO REP. CONC. FL. 10' (3921/2)",
+        "use": "Piano repair shop",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": "c21n-1951-34",
+        "label": "A 2",
+        "use": "Garage, two floors (gray fill)",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": "c21n-1951-38",
+        "label": "D. (1114)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": null,
+        "label": "A. (1112)",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": "c21n-1951-42",
+        "label": "A C.B.",
+        "use": "Private garage, concrete block",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": "c21n-1951-51",
+        "label": "2 C.B. 1ST",
+        "use": "Building, two floors, concrete block first story",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": "c21n-1951-47",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": "c21n-1951-48",
+        "label": "ASB. CL.",
+        "use": "Asbestos-clad building (store)",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": "c21n-1951-48",
+        "label": "S. (3921)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": null,
+        "label": "C.B.",
+        "use": "Concrete block wall of store",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": "c21n-1951-48",
+        "label": "2230'",
+        "use": "Unclear note inside store building",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": "c21n-1951-49",
+        "label": "D. (3925)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": "c21n-1951-50",
+        "label": "D. (3929-31)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": "c21n-1951-50",
+        "label": "D. (3929-31)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 55,
+        "outline": "c21n-1951-51",
+        "label": "S. (3933-3935)",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 56,
+        "outline": "c21n-1951-52",
+        "label": "D. (3903)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 57,
+        "outline": "c21n-1951-52",
+        "label": "Photo (3901)",
+        "use": "Photographer's studio",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": "c21n-1951-46",
+        "label": "D. (3907)",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": "c21n-1951-43",
+        "label": "D. (3913)",
+        "use": "Dwelling",
+        "risk": null
+      }
+    ],
+    "c21s_1951": [
+      {
+        "index": 0,
+        "outline": "c21s-1951-08",
+        "label": "S 3900",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "c21s-1951-08",
+        "label": "D. 3902",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "c21s-1951-08",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "c21s-1951-04",
+        "label": "D 3912",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "c21s-1951-04",
+        "label": "D 3914",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c21s-1951-06",
+        "label": "D 3916",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "c21s-1951-05",
+        "label": "D. 3920-22",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c21s-1951-05",
+        "label": "D. 3920-22",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "c21s-1951-02",
+        "label": "S. 3926-28",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "c21s-1951-02",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "c21s-1951-03",
+        "label": "FILL'G STA.",
+        "use": "Filling station",
+        "risk": "gas_station"
+      },
+      {
+        "index": 13,
+        "outline": "c21s-1951-07",
+        "label": "CONC FLR",
+        "use": "Filling station, concrete floor part",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": null,
+        "label": "G.T'S",
+        "use": "Gasoline tanks (two circles)",
+        "risk": "gas_station"
+      },
+      {
+        "index": 15,
+        "outline": "c21s-1951-18",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c21s-1951-15",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "c21s-1951-16",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "c21s-1951-24",
+        "label": "D 1033",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "c21s-1951-24",
+        "label": "D 1031",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": "c21s-1951-35",
+        "label": "D 1029",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": "c21s-1951-35",
+        "label": "D 1027",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "c21s-1951-43",
+        "label": "D 1025",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c21s-1951-49",
+        "label": "D 1017",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": "c21s-1951-49",
+        "label": "D 1015",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "c21s-1951-12",
+        "label": "W.HO. & A.",
+        "use": "Warehouse and auto house",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": null,
+        "label": "CISTERN",
+        "use": "Cistern",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": "c21s-1951-20",
+        "label": "D 1038",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": "c21s-1951-30",
+        "label": "D 1034",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": "c21s-1951-30",
+        "label": "D 1032",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": "c21s-1951-36",
+        "label": "D 1030",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": "c21s-1951-36",
+        "label": "D 1028",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": "c21s-1951-41",
+        "label": "D 1026",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": "c21s-1951-45",
+        "label": "D 1022",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": "c21s-1951-48",
+        "label": "D 1018",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": "c21s-1951-42",
+        "label": "A.",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": "c21s-1951-44",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": null,
+        "label": "R.RM. ROOF CONSTN EXPOSED IN RF. BR. CONC. FL. & RF.",
+        "use": "Room, roof construction exposed",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": "c21s-1951-51",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": "c21s-1951-55",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 55,
+        "outline": "c21s-1951-72",
+        "label": "D 3901",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 56,
+        "outline": "c21s-1951-72",
+        "label": "D 3903",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 57,
+        "outline": "c21s-1951-77",
+        "label": "D 3905",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": "c21s-1951-73",
+        "label": "D 3907",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": "c21s-1951-71",
+        "label": "D 3913",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 60,
+        "outline": "c21s-1951-71",
+        "label": "D. 3915",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 61,
+        "outline": null,
+        "label": "SUNDAY SCHOOL",
+        "use": "Sunday school",
+        "risk": null
+      },
+      {
+        "index": 62,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 63,
+        "outline": "c21s-1951-57",
+        "label": "D 1014",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 64,
+        "outline": "c21s-1951-64",
+        "label": "D 1012",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 65,
+        "outline": "c21s-1951-69",
+        "label": "D 1010",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 66,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 67,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 68,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 69,
+        "outline": "c21s-1951-75",
+        "label": "D 1006A",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 70,
+        "outline": "c21s-1951-75",
+        "label": "D 1006",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 71,
+        "outline": "c21s-1951-80",
+        "label": "D 1002",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 72,
+        "outline": "c21s-1951-80",
+        "label": "D 1000",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 73,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 74,
+        "outline": null,
+        "label": "CISTERN",
+        "use": "Cistern",
+        "risk": null
+      },
+      {
+        "index": 75,
+        "outline": "c21s-1951-76",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 76,
+        "outline": "c21s-1951-74",
+        "label": "S.&D.",
+        "use": "Store and dwelling",
+        "risk": null
+      },
+      {
+        "index": 77,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 78,
+        "outline": null,
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 79,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 80,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 81,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      }
+    ],
+    "c22n_1951": [
+      {
+        "index": 0,
+        "outline": "c22n-1951-01",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "c22n-1951-01",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": null,
+        "label": "1131",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": null,
+        "label": "4000",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": null,
+        "label": "1129",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c22n-1951-09",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": null,
+        "label": "1127",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "c22n-1951-13",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": null,
+        "label": "1125",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": null,
+        "label": "4026",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "c22n-1951-10",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": null,
+        "label": "4030",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "c22n-1951-11",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": null,
+        "label": "4034",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "c22n-1951-03",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": null,
+        "label": "4036",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "c22n-1951-08",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "1130",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": null,
+        "label": "1127",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": "1123",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "c22n-1951-13",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c22n-1951-08",
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": null,
+        "label": "1121",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": "c22n-1951-19",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": null,
+        "label": "1119",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "c22n-1951-19",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": "c22n-1951-27",
+        "label": "A 3 CHRS.",
+        "use": "Auto house for 3 cars",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "4005 1/3",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": "c22n-1951-28",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": "c22n-1951-33",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "c22n-1951-35",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": null,
+        "label": "4005 1/2",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": "c22n-1951-41",
+        "label": "2",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": "c22n-1951-21",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": "c22n-1951-31",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": "c22n-1951-22",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": "c22n-1951-23",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": null,
+        "label": "4034 1/2",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": "c22n-1951-24",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": "c22n-1951-34",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": null,
+        "label": "4017 1/2",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": null,
+        "label": "R. 4025 ST. CLAUDE",
+        "use": "Rear passage address label for 4025 St. Claude",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 55,
+        "outline": "c22n-1951-36",
+        "label": "12'",
+        "use": "Building (use not written), height mark",
+        "risk": null
+      },
+      {
+        "index": 56,
+        "outline": "c22n-1951-36",
+        "label": "12",
+        "use": "Dimension mark (reading uncertain)",
+        "risk": null
+      },
+      {
+        "index": 57,
+        "outline": "c22n-1951-36",
+        "label": "12",
+        "use": "Dimension mark (reading uncertain)",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": "c22n-1951-39",
+        "label": "DANCE SCHOOL",
+        "use": "Dance school",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": null,
+        "label": "(OU)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 60,
+        "outline": "c22n-1951-44",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 61,
+        "outline": "c22n-1951-44",
+        "label": "FR. 2D.",
+        "use": "Frame second floor on brick building",
+        "risk": null
+      },
+      {
+        "index": 62,
+        "outline": "c22n-1951-44",
+        "label": "(TILE)",
+        "use": "Roof note on dwelling",
+        "risk": null
+      },
+      {
+        "index": 63,
+        "outline": null,
+        "label": "1102",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 64,
+        "outline": null,
+        "label": "1100",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 65,
+        "outline": "c22n-1951-40",
+        "label": "A IN B.",
+        "use": "Auto house in basement (reading uncertain)",
+        "risk": null
+      },
+      {
+        "index": 66,
+        "outline": "c22n-1951-40",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 67,
+        "outline": "c22n-1951-40",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 68,
+        "outline": null,
+        "label": "(O.U.",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 69,
+        "outline": null,
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 70,
+        "outline": null,
+        "label": "A.",
+        "use": "Auto house (across Mazant",
+        "risk": null
+      },
+      {
+        "index": 71,
+        "outline": "c22n-1951-41",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 72,
+        "outline": "c22n-1951-41",
+        "label": "2",
+        "use": "Two-story part of dwelling",
+        "risk": null
+      },
+      {
+        "index": 73,
+        "outline": "c22n-1951-42",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 74,
+        "outline": "c22n-1951-37",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 75,
+        "outline": "c22n-1951-43",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 76,
+        "outline": null,
+        "label": "4005",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 77,
+        "outline": null,
+        "label": "4011",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 78,
+        "outline": null,
+        "label": "4013",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 79,
+        "outline": null,
+        "label": "4017",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 80,
+        "outline": "c22n-1951-38",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 81,
+        "outline": "c22n-1951-38",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 82,
+        "outline": null,
+        "label": "4021",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 83,
+        "outline": null,
+        "label": "4023",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 84,
+        "outline": null,
+        "label": "4025",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 85,
+        "outline": "c22n-1951-39",
+        "label": "2",
+        "use": "Two-story part of dance school",
+        "risk": null
+      },
+      {
+        "index": 86,
+        "outline": "c22n-1951-40",
+        "label": "1B",
+        "use": "Building marked 1B",
+        "risk": null
+      },
+      {
+        "index": 87,
+        "outline": "c22n-1951-45",
+        "label": "2",
+        "use": "Two-story part of building",
+        "risk": null
+      },
+      {
+        "index": 88,
+        "outline": null,
+        "label": "4031",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 89,
+        "outline": null,
+        "label": "4033-35",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 90,
+        "outline": null,
+        "label": "4037",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 91,
+        "outline": "c22n-1951-44",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 92,
+        "outline": null,
+        "label": "2",
+        "use": "Two stories (store)",
+        "risk": null
+      },
+      {
+        "index": 93,
+        "outline": null,
+        "label": "30'",
+        "use": "Height or width mark of store",
+        "risk": null
+      },
+      {
+        "index": 94,
+        "outline": null,
+        "label": "S.",
+        "use": "Store (across Mazant",
+        "risk": null
+      },
+      {
+        "index": 95,
+        "outline": null,
+        "label": "4101",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      }
+    ],
+    "c22s_1951": [
+      {
+        "index": 0,
+        "outline": null,
+        "label": "MOVIES (C.B)",
+        "use": "Movie theater",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": null,
+        "label": "TILE BOOTH WITH CONC. FL. & CEIL'G.",
+        "use": "Ticket booth, tile with concrete floor and ceiling",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": null,
+        "label": "2 20'",
+        "use": "Theater wing (two floors)",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": null,
+        "label": "2 20'",
+        "use": "Theater wing (two floors)",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": null,
+        "label": "PILAST'D. WALLS STEEL TRUSSES",
+        "use": "Movie theater, pilastered walls and steel trusses",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "c22s-1951-05",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "c22s-1951-03",
+        "label": "2",
+        "use": "Store (two floors, concrete block party walls)",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c22s-1951-03",
+        "label": "22'",
+        "use": "Store height",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "c22s-1951-03",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c22s-1951-03",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "c22s-1951-03",
+        "label": "C.B. 1ST.",
+        "use": "Store, first story concrete block",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "c22s-1951-03",
+        "label": "C.B. 1ST.",
+        "use": "Store, first story concrete block",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "c22s-1951-03",
+        "label": "C.B. 1ST.",
+        "use": "Store, first story concrete block",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "c22s-1951-04",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "c22s-1951-04",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "c22s-1951-04",
+        "label": "2",
+        "use": "Dwelling or rear part (two floors)",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "c22s-1951-02",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "c22s-1951-02",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "c22s-1951-02",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "c22s-1951-02",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": null,
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": "S'",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": null,
+        "label": "2",
+        "use": "Dwelling (two floors)",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": null,
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": null,
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": "c22s-1951-16",
+        "label": "D 1031",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "c22s-1951-18",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": "c22s-1951-21",
+        "label": "D 1025",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": "c22s-1951-27",
+        "label": "D 1023",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": "c22s-1951-27",
+        "label": "D 1021",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": "c22s-1951-34",
+        "label": "D 1019",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": "c22s-1951-34",
+        "label": "2",
+        "use": "Dwelling part (two floors)",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": "c22s-1951-25",
+        "label": "STGE",
+        "use": "Storage",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": "c22s-1951-44",
+        "label": "D 1011",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": "c22s-1951-44",
+        "label": "D. 1009",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": null,
+        "label": "R. 1011 BARTHOLOMEW",
+        "use": "Rear dwelling",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": null,
+        "label": "R. 1009 BARTHOLO- MEW",
+        "use": "Rear dwelling",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": "c22s-1951-40",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": "c22s-1951-52",
+        "label": "W. HO.",
+        "use": "Warehouse",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": "c22s-1951-59",
+        "label": "REST.",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 55,
+        "outline": "c22s-1951-60",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 56,
+        "outline": "c22s-1951-60",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 57,
+        "outline": "c22s-1951-50",
+        "label": "2",
+        "use": "Building (two floors)",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": "c22s-1951-05",
+        "label": "W. HO.",
+        "use": "Warehouse",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": "c22s-1951-11",
+        "label": "D 1038",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 60,
+        "outline": "c22s-1951-11",
+        "label": "D 1036",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 61,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 62,
+        "outline": "c22s-1951-19",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 63,
+        "outline": "c22s-1951-24",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 64,
+        "outline": "c22s-1951-20",
+        "label": "D 1034",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 65,
+        "outline": "c22s-1951-32",
+        "label": "D 1022",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 66,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 67,
+        "outline": "c22s-1951-33",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 68,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 69,
+        "outline": "c22s-1951-36",
+        "label": "D 1018",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 70,
+        "outline": "c22s-1951-36",
+        "label": "D 1016",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 71,
+        "outline": "c22s-1951-50",
+        "label": "A. IN B.",
+        "use": "Auto house in building",
+        "risk": null
+      },
+      {
+        "index": 72,
+        "outline": "c22s-1951-50",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 73,
+        "outline": "c22s-1951-50",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 74,
+        "outline": "c22s-1951-50",
+        "label": "1B",
+        "use": "Basement, one floor",
+        "risk": null
+      },
+      {
+        "index": 75,
+        "outline": "c22s-1951-61",
+        "label": "1B",
+        "use": "Basement, one floor",
+        "risk": null
+      },
+      {
+        "index": 76,
+        "outline": "c22s-1951-41",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 77,
+        "outline": "c22s-1951-39",
+        "label": "D 1014",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 78,
+        "outline": "c22s-1951-39",
+        "label": "D 1012",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 79,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 80,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 81,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 82,
+        "outline": "c22s-1951-47",
+        "label": "2",
+        "use": "Dwelling part (two floors)",
+        "risk": null
+      },
+      {
+        "index": 83,
+        "outline": "c22s-1951-48",
+        "label": "D 1008",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 84,
+        "outline": "c22s-1951-48",
+        "label": "D 1006",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 85,
+        "outline": "c22s-1951-55",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 86,
+        "outline": "c22s-1951-56",
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 87,
+        "outline": "c22s-1951-54",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 88,
+        "outline": "c22s-1951-54",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 89,
+        "outline": "c22s-1951-57",
+        "label": "D 1002",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 90,
+        "outline": "c22s-1951-57",
+        "label": "D 1000",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 91,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 92,
+        "outline": null,
+        "label": "D 1001",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 93,
+        "outline": null,
+        "label": "D 943",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 94,
+        "outline": null,
+        "label": "D 940",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 95,
+        "outline": null,
+        "label": "D 941",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 96,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 97,
+        "outline": null,
+        "label": "A",
+        "use": "Auto house",
+        "risk": null
+      },
+      {
+        "index": 98,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      }
+    ],
+    "c23n_1951": [
+      {
+        "index": 0,
+        "outline": "c23n-1951-03",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": null,
+        "label": "1127",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": null,
+        "label": "1130",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": null,
+        "label": "1130",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": null,
+        "label": "4138",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": null,
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": null,
+        "label": "FR. 2o",
+        "use": "Frame building, second-floor marking (reading uncertain)",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": null,
+        "label": "(TILE)",
+        "use": "Tile roof marking on dwelling",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": null,
+        "label": "1102",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": null,
+        "label": "1100",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "c23n-1951-09",
+        "label": "A.",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "c23n-1951-17",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c23n-1951-16",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": null,
+        "label": "(O.U)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "c23n-1951-14",
+        "label": "A",
+        "use": "Private garage",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": null,
+        "label": "(O.U.)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": null,
+        "label": "R. 4115 ST. CLAUDE",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": "c23n-1951-15",
+        "label": "2",
+        "use": "Two-story part of building",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": "c23n-1951-15",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": "O.U. 2'",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "c23n-1951-18",
+        "label": "FURNE.",
+        "use": "Furniture (abbreviation cut off, reading uncertain)",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": "c23n-1951-18",
+        "label": "12'",
+        "use": "Building height marking, front part of 4121",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c23n-1951-22",
+        "label": "12'",
+        "use": "Building height marking, blue front part of 4121",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": null,
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": null,
+        "label": "30'",
+        "use": "Building width marking on store",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": null,
+        "label": "4037",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "c23n-1951-17",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": "c23n-1951-20",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": "c23n-1951-20",
+        "label": "D.",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "4101",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": null,
+        "label": "4103",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": null,
+        "label": "4105",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": null,
+        "label": "4107",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": null,
+        "label": "4111",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": null,
+        "label": "4113-15",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": null,
+        "label": "4115",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": null,
+        "label": "4121",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": null,
+        "label": "4121",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": null,
+        "label": "4123",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": null,
+        "label": "4131",
+        "use": "Unlabeled building (probably a dwelling)",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": "c23n-1951-19",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      }
+    ],
+    "c23s_1951": [
+      {
+        "index": 0,
+        "outline": "c23s-1951-03",
+        "label": "S'.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "c23s-1951-03",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "c23s-1951-03",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "c23s-1951-03",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "c23s-1951-05",
+        "label": "2 OP.",
+        "use": "Store, two floors with open porch",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "c23s-1951-05",
+        "label": "2D",
+        "use": "Second-floor dwelling above store",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "c23s-1951-05",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "c23s-1951-05",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "c23s-1951-04",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "c23s-1951-04",
+        "label": "CONC. FL.",
+        "use": "Store, concrete floor",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "c23s-1951-04",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "c23s-1951-09",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": null,
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "c23s-1951-02",
+        "label": "2",
+        "use": "Store, two floors",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "c23s-1951-02",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "c23s-1951-02",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "c23s-1951-06",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "c23s-1951-14",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "c23s-1951-10",
+        "label": "A",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "c23s-1951-12",
+        "label": "A",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": "A",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": "c23s-1951-24",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": "c23s-1951-24",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "c23s-1951-31",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": "c23s-1951-31",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "c23s-1951-36",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": "c23s-1951-36",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": "c23s-1951-41",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": "c23s-1951-45",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "c23s-1951-18",
+        "label": "A",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": "c23s-1951-19",
+        "label": "A",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": "c23s-1951-42",
+        "label": "A.",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": "c23s-1951-46",
+        "label": "A",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "c23s-1951-17",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": "c23s-1951-22",
+        "label": "BATTERY REP.",
+        "use": "Battery repair shop",
+        "risk": "auto_repair"
+      },
+      {
+        "index": 38,
+        "outline": "c23s-1951-30",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": "c23s-1951-35",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": "c23s-1951-35",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": "c23s-1951-39",
+        "label": "A",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": "c23s-1951-43",
+        "label": "OFF.",
+        "use": "Office of coffee roasting plant",
+        "risk": null
+      },
+      {
+        "index": 43,
+        "outline": "c23s-1951-43",
+        "label": "COFFEE ROASTG & PACKING",
+        "use": "Coffee roasting and packing plant",
+        "risk": null
+      },
+      {
+        "index": 44,
+        "outline": "c23s-1951-43",
+        "label": "G.T.",
+        "use": "Tank (unlabeled circle)",
+        "risk": null
+      },
+      {
+        "index": 45,
+        "outline": "c23s-1951-43",
+        "label": "A.",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 46,
+        "outline": "c23s-1951-43",
+        "label": "CONC. FL. 1ST",
+        "use": "Coffee plant, concrete floor on first story",
+        "risk": null
+      },
+      {
+        "index": 47,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 48,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 49,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 50,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 51,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 52,
+        "outline": "c23s-1951-63",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 53,
+        "outline": "c23s-1951-60",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 54,
+        "outline": "c23s-1951-60",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 55,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 56,
+        "outline": "c23s-1951-49",
+        "label": "APTS",
+        "use": "Apartments",
+        "risk": null
+      },
+      {
+        "index": 57,
+        "outline": "c23s-1951-59",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 58,
+        "outline": "c23s-1951-58",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 59,
+        "outline": "c23s-1951-52",
+        "label": "A",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 60,
+        "outline": "c23s-1951-53",
+        "label": "A",
+        "use": "Auto house / garage",
+        "risk": null
+      },
+      {
+        "index": 61,
+        "outline": "c23s-1951-48",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 62,
+        "outline": "c23s-1951-48",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 63,
+        "outline": "c23s-1951-61",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 64,
+        "outline": "c23s-1951-61",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 65,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 66,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 67,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 68,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 69,
+        "outline": null,
+        "label": "D",
+        "use": "Dwelling",
         "risk": null
       }
     ]

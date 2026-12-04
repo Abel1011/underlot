@@ -1,0 +1,604 @@
+{
+ "case": "c23n_1951",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    809,
+    714
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    599,
+    709
+   ],
+   "label": "1127",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    374,
+    649
+   ],
+   "label": "1130",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2109,
+    644
+   ],
+   "label": "1130",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2029,
+    571
+   ],
+   "label": "4138",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    264,
+    1265
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    299,
+    1355
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    274,
+    1527
+   ],
+   "label": "FR. 2o",
+   "use": "Frame building, second-floor marking (reading uncertain)",
+   "material_label": "Fr.",
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    294,
+    1620
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "roof": "tile",
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    244,
+    1742
+   ],
+   "label": "(TILE)",
+   "use": "Tile roof marking on dwelling",
+   "roof": "tile",
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    379,
+    1610
+   ],
+   "label": "1102",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    379,
+    1795
+   ],
+   "label": "1100",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    684,
+    1370
+   ],
+   "label": "A.",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    729,
+    1602
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    694,
+    1730
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    892,
+    1617
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1069,
+    1820
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1057,
+    1403
+   ],
+   "label": "(O.U)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1211,
+    1555
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1404,
+    1455
+   ],
+   "label": "(O.U.)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1404,
+    1403
+   ],
+   "label": "R. 4115 ST. CLAUDE",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1349,
+    1568
+   ],
+   "label": "2",
+   "use": "Two-story part of building",
+   "floors": 2,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1399,
+    1770
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1652,
+    1450
+   ],
+   "label": "O.U. 2'",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1629,
+    1821
+   ],
+   "label": "FURNE.",
+   "use": "Furniture (abbreviation cut off, reading uncertain)",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1634,
+    1899
+   ],
+   "label": "12'",
+   "use": "Building height marking, front part of 4121",
+   "floors": 1,
+   "height_ft": 12,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    1639,
+    2009
+   ],
+   "label": "12'",
+   "use": "Building height marking, blue front part of 4121",
+   "floors": 1,
+   "height_ft": 12,
+   "color": "blue",
+   "material": "concrete",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    286,
+    1936
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 1,
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    279,
+    1996
+   ],
+   "label": "30'",
+   "use": "Building width marking on store",
+   "color": "pink",
+   "material": "brick",
+   "risk": null,
+   "sure": false
+  },
+  {
+   "point_px": [
+    286,
+    2046
+   ],
+   "label": "4037",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    709,
+    1934
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    867,
+    1934
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    931,
+    1934
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    667,
+    2044
+   ],
+   "label": "4101",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    751,
+    2044
+   ],
+   "label": "4103",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    844,
+    2044
+   ],
+   "label": "4105",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    927,
+    2044
+   ],
+   "label": "4107",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1057,
+    2046
+   ],
+   "label": "4111",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1384,
+    2047
+   ],
+   "label": "4113-15",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1394,
+    2079
+   ],
+   "label": "4115",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1634,
+    2049
+   ],
+   "label": "4121",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1579,
+    2084
+   ],
+   "label": "4121",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1684,
+    2084
+   ],
+   "label": "4123",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    1984,
+    2046
+   ],
+   "label": "4131",
+   "use": "Unlabeled building (probably a dwelling)",
+   "color": "none",
+   "material": "other",
+   "risk": null,
+   "sure": true
+  },
+  {
+   "point_px": [
+    2009,
+    1939
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "material": "wood",
+   "risk": null,
+   "sure": true
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "45'",
+   "point_px": [
+    494,
+    629
+   ]
+  },
+  {
+   "text": "49'",
+   "point_px": [
+    2046,
+    439
+   ]
+  },
+  {
+   "text": "44'",
+   "point_px": [
+    2224,
+    637
+   ]
+  },
+  {
+   "text": "128'",
+   "point_px": [
+    2069,
+    2394
+   ]
+  }
+ ]
+}
