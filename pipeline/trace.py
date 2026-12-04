@@ -1,0 +1,401 @@
+"""Step 2: tracing (BRIEF.md section 4, step 2). OpenCV, on each crop.
+
+    python -m pipeline.trace --city new-orleans [--block c11s] [--year 1951] [--overlay]
+
+Writes data/<city>/work/trace/<case>.json with the ink parameters, the long lines, the block edges,
+the outlines (polygons in crop pixels, with material) and the dropped parts with their reasons.
+Blocks without `block_corners_px` (Williams) are handled by `edges_without_corners` (spec 03).
+"""
+from __future__ import annotations
+
+import math
+from dataclasses import dataclass
+
+import cv2
+import numpy as np
+
+from . import params as P
+from .common import city as C
+
+
+# ====================================================================== ink and lines
+def ink_mask(gray: np.ndarray) -> np.ndarray:
+    """Ink: gray below 100, or below 170 and 28 below the local 41x41 mean; dilated 3x3. uint8 0/255."""
+    k = P.INK_LOCAL_MEAN_WINDOW
+    local = cv2.blur(gray, (k, k)).astype(np.int16)
+    g = gray.astype(np.int16)
+    ink = (g < P.INK_GRAY_DARK) | ((g < P.INK_GRAY_MEDIUM) & (g < local - P.INK_LOCAL_MEAN_DELTA))
+    ink = ink.astype(np.uint8) * 255
+    return cv2.dilate(ink, np.ones((P.INK_DILATE, P.INK_DILATE), np.uint8))
+
+
+@dataclass
+class Line:
+    pos: float        # x for a vertical line, y for a horizontal one
+    start: int        # extent along the line (inclusive)
+    end: int
+    length: int
+
+    def as_json(self):
+        return {"pos": round(self.pos, 1), "start": int(self.start), "end": int(self.end), "length": int(self.length)}
+
+
+def _longest_runs(mask_bool: np.ndarray):
+    """Per column: length and end row of the longest continuous run of True."""
+    h, w = mask_bool.shape
+    run = np.zeros(w, np.int32)
+    best = np.zeros(w, np.int32)
+    best_end = np.zeros(w, np.int32)
+    for i in range(h):
+        row = mask_bool[i]
+        run = np.where(row, run + 1, 0)
+        better = run > best
+        best = np.where(better, run, best)
+        best_end = np.where(better, i, best_end)
+    return best, best_end
+
+
+def long_lines(ink: np.ndarray, vertical: bool, min_len: int) -> list[Line]:
+    """Long lines of one direction.
+
+    Gaps of up to 16 px are closed along each column (or row). Columns with a continuous ink run of at
+    least `min_len` are candidates. Columns 3 px or closer form one line at their mean position, and lines
+    closer than 20 px are one line, the longest kept.
+    """
+    src = ink if vertical else ink.T
+    kernel = cv2.getStructuringElement(cv2.MORPH_RECT, (1, P.LINE_GAP_CLOSE_PX + 1))
+    closed = cv2.morphologyEx(np.ascontiguousarray(src), cv2.MORPH_CLOSE, kernel)
+    best, best_end = _longest_runs(closed > 0)
+    cols = np.nonzero(best >= min_len)[0]
+    if len(cols) == 0:
+        return []
+    groups, cur = [], [cols[0]]
+    for c in cols[1:]:
+        if c - cur[-1] <= P.LINE_MERGE_COLUMNS_PX:
+            cur.append(c)
+        else:
+            groups.append(cur)
+            cur = [c]
+    groups.append(cur)
+    lines = []
+    for g in groups:
+        g = np.array(g)
+        j = g[np.argmax(best[g])]
+        lines.append(Line(float(g.mean()), int(best_end[j] - best[j] + 1), int(best_end[j]), int(best[j])))
+    merged: list[Line] = []
+    for ln in lines:
+        if merged and ln.pos - merged[-1].pos < P.LINE_MERGE_LINES_PX:
+            if ln.length > merged[-1].length:
+                merged[-1] = ln
+        else:
+            merged.append(ln)
+    return merged
+
+
+# ====================================================================== colors
+def color_masks(bgr: np.ndarray):
+    """Material color masks (OpenCV HSV, H 0 to 179) and the parameters actually used."""
+    hsv = cv2.cvtColor(bgr, cv2.COLOR_BGR2HSV)
+    H, S, V = hsv[..., 0], hsv[..., 1], hsv[..., 2]
+
+    def hue_in(lo, hi):
+        return (H >= lo) & (H <= hi)
+
+    b = P.BRICK
+    brick = ((H >= b["h_lo"]) | (H <= b["h_hi"])) & (S >= b["s_min"]) & (V >= b["v_min"])
+    w = P.WOOD
+    st = P.STONE
+    stone = hue_in(st["h_lo"], st["h_hi"]) & (S >= st["s_min"]) & (V >= st["v_min"])
+    ir = P.IRON
+    iron = (S <= ir["s_max"]) & (V >= ir["v_lo"]) & (V <= ir["v_hi"])
+
+    yellow = hue_in(*P.YELLOW_PAPER_H) & (V >= P.YELLOW_PAPER_V_MIN)
+    n_yellow = int(yellow.sum())
+    params = {"yellow_pixels": n_yellow, "yellowed_paper": False, "wood_s_min": w["s_min"], "wood_v_min": w["v_min"]}
+    if n_yellow > P.YELLOW_PAPER_MIN_PIXELS:
+        sat = np.ascontiguousarray(S[yellow])
+        thr, _ = cv2.threshold(sat.reshape(-1, 1), 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+        thr = int(min(max(thr, P.YELLOW_OTSU_CLAMP[0]), P.YELLOW_OTSU_CLAMP[1]))
+        wood = hue_in(w["h_lo"], w["h_hi"]) & (S >= thr) & (V >= P.WOOD_YELLOWED_V_MIN)
+        params.update(yellowed_paper=True, wood_s_min=thr, wood_v_min=P.WOOD_YELLOWED_V_MIN)
+    else:
+        wood = hue_in(w["h_lo"], w["h_hi"]) & (S >= w["s_min"]) & (V >= w["v_min"])
+    masks = {"brick": brick, "wood": wood, "stone": stone, "iron": iron}
+    return masks, V, params
+
+
+# ====================================================================== block edges
+def _nearest(lines: list[Line], target: float, lo: float | None = None, hi: float | None = None):
+    best = None
+    for ln in lines:
+        d = abs(ln.pos - target)
+        if lo is not None and not (lo <= ln.pos <= hi):
+            continue
+        if best is None or d < best[0]:
+            best = (d, ln)
+    return best
+
+
+def edges_with_corners(city: C.City, case: dict, shape, v_lines, h_lines):
+    """Approximate edges from the block corners, snapped to long lines, with the facing edges (step 2)."""
+    s = city.blocks[case["block"]]["streets"]
+    ppf = case["px_per_ft"]
+    cn = case["block_corners_px"]
+    half = {k: city.street_width_ft(case["block"], s[k]) / 2 * ppf for k in ("x0", "x1", "y0", "y1")}
+    approx = {
+        "x0": (cn["nw"][0] + cn["sw"][0]) / 2 + half["x0"],
+        "x1": (cn["ne"][0] + cn["se"][0]) / 2 - half["x1"],
+        "y0": (cn["nw"][1] + cn["ne"][1]) / 2 + half["y0"],
+        "y1": (cn["sw"][1] + cn["se"][1]) / 2 - half["y1"],
+    }
+    lo_ft, hi_ft = P.FACING_MIN_FT * ppf, P.FACING_MAX_FT * ppf
+    edges, snapped, facing = {}, {}, {}
+    for key in ("x0", "x1", "y0", "y1"):
+        lines = v_lines if key[0] == "x" else h_lines
+        hit = _nearest(lines, approx[key])
+        if hit and hit[0] <= P.EDGE_SNAP_PX:
+            edges[key], snapped[key] = hit[1].pos, True
+        else:
+            edges[key], snapped[key] = approx[key], False
+        outward = -1 if key in ("x0", "y0") else 1      # x0, y0 are the left and top sides
+        t_lo, t_hi = sorted((edges[key] + outward * lo_ft, edges[key] + outward * hi_ft))
+        fhit = _nearest(lines, edges[key] + outward * (lo_ft + hi_ft) / 2, t_lo, t_hi)
+        # "the nearest long line 35 to 95 ft outward": nearest to the block edge within that range
+        cand = [ln for ln in lines if t_lo <= ln.pos <= t_hi]
+        if cand:
+            facing[key] = min(cand, key=lambda ln: abs(ln.pos - edges[key])).pos
+        else:
+            facing[key] = None
+    return edges, snapped, facing, approx
+
+
+def edges_without_corners(city: C.City, case: dict, ink, color_any, v_lines, h_lines):
+    raise NotImplementedError("tracing without block_corners_px (Williams) belongs to spec 03")
+
+
+# ====================================================================== cells and parts
+def _bbox_of(mask: np.ndarray):
+    ys, xs = np.nonzero(mask)
+    return xs.min(), ys.min(), xs.max() + 1, ys.max() + 1
+
+
+def cells(ink: np.ndarray, edges: dict, min_area_px: float):
+    """4-connected free regions inside the block of at least 40 ft2, with straight walls sealed."""
+    h, w = ink.shape
+    k = P.WALL_OPEN_PX
+    horiz = cv2.morphologyEx(ink, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_RECT, (k, 1)))
+    vert = cv2.morphologyEx(ink, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_RECT, (1, k)))
+    walls = cv2.bitwise_or(horiz, vert)
+    c = P.WALL_CLOSE_PX
+    walls = cv2.bitwise_or(
+        cv2.morphologyEx(walls, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_RECT, (c, 1))),
+        cv2.morphologyEx(walls, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_RECT, (1, c))),
+    )
+    x0, x1, y0, y1 = (int(round(edges[k_])) for k_ in ("x0", "x1", "y0", "y1"))
+    inside = np.zeros((h, w), np.uint8)
+    cv2.rectangle(inside, (x0, y0), (x1, y1), 255, -1)
+    cv2.rectangle(walls, (x0, y0), (x1, y1), 255, P.BLOCK_BORDER_PX)      # the block rectangle as a 5 px border
+    free = cv2.bitwise_and(inside, cv2.bitwise_not(walls))
+    n, labels, stats, _ = cv2.connectedComponentsWithStats(free, connectivity=4)
+    out = []
+    for i in range(1, n):
+        if stats[i, cv2.CC_STAT_AREA] >= min_area_px:
+            out.append((i, stats[i]))
+    return labels, out, walls
+
+
+def _polygon_from_mask(m: np.ndarray, off_x: int, off_y: int):
+    contours, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    if not contours:
+        return None
+    cnt = max(contours, key=cv2.contourArea)
+    ap = cv2.approxPolyDP(cnt, P.PART_APPROX_PX, True).reshape(-1, 2).astype(float)
+    if len(ap) < 3:
+        return None
+    ap[:, 0] += off_x
+    ap[:, 1] += off_y
+    return ap
+
+
+def parts(labels, cell_stats, masks, V, ppf: float):
+    """Color parts of each cell. Returns (kept parts, dropped parts). Brick parts are judged for crayon later."""
+    min_px = P.PART_MIN_FT2 * ppf * ppf
+    pad = P.PART_CLOSE_PX
+    h, w = labels.shape
+    kept, dropped = [], []
+    for cell_no, (lab, st) in enumerate(cell_stats, start=1):
+        x, y, bw, bh, _ = st
+        X0, Y0 = max(0, x - pad), max(0, y - pad)
+        X1, Y1 = min(w, x + bw + pad), min(h, y + bh + pad)
+        cell_m = (labels[Y0:Y1, X0:X1] == lab)
+        for material, full in masks.items():
+            m = (full[Y0:Y1, X0:X1] & cell_m).astype(np.uint8) * 255
+            if m.sum() == 0:
+                continue
+            m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((P.PART_CLOSE_PX, P.PART_CLOSE_PX), np.uint8))
+            m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((P.PART_OPEN_PX, P.PART_OPEN_PX), np.uint8))
+            n, lab2, st2, _ = cv2.connectedComponentsWithStats(m, connectivity=8)
+            for j in range(1, n):
+                if st2[j, cv2.CC_STAT_AREA] < min_px:
+                    continue
+                comp = (lab2 == j).astype(np.uint8) * 255
+                # fill holes
+                cnts, _ = cv2.findContours(comp, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+                filled = np.zeros_like(comp)
+                cv2.drawContours(filled, cnts, -1, 255, -1)
+                filled = cv2.morphologyEx(filled, cv2.MORPH_CLOSE, np.ones((P.PART_CLOSE_PX, P.PART_CLOSE_PX), np.uint8))
+                area = int((filled > 0).sum())
+                has_color = int(((filled > 0) & (full[Y0:Y1, X0:X1])).sum())
+                if area == 0 or has_color / area < P.PART_MIN_COLOR_FRAC:
+                    continue
+                filled = cv2.dilate(filled, np.ones((P.PART_DILATE_PX, P.PART_DILATE_PX), np.uint8))
+                poly = _polygon_from_mask(filled, X0, Y0)
+                if poly is None:
+                    continue
+                (_, _), (rw, rh), _ = cv2.minAreaRect(poly.astype(np.float32))
+                part = {
+                    "material": material, "cell": cell_no, "polygon": poly,
+                    "area_px": float(cv2.contourArea(poly.astype(np.float32))),
+                    "median_v": float(np.median(V[Y0:Y1, X0:X1][(filled > 0) & (full[Y0:Y1, X0:X1])])) if has_color else 0.0,
+                }
+                if min(rw, rh) < P.STRIP_MAX_WIDTH_FT * ppf:
+                    part["reason"] = "strip"
+                    dropped.append(part)
+                else:
+                    kept.append(part)
+    return kept, dropped
+
+
+def drop_crayon(kept, dropped, masks, V, edges):
+    """Brick parts whose median brightness is more than 18 below the brick median are crayon marks."""
+    x0, x1, y0, y1 = (int(round(edges[k])) for k in ("x0", "x1", "y0", "y1"))
+    region = masks["brick"][y0:y1, x0:x1]
+    if not region.any():
+        return kept, dropped
+    brick_median = float(np.median(V[y0:y1, x0:x1][region]))
+    out = []
+    for p in kept:
+        if p["material"] == "brick" and p["median_v"] < brick_median - P.CRAYON_BRIGHTNESS_DROP:
+            p["reason"] = "crayon mark"
+            dropped.append(p)
+        else:
+            out.append(p)
+    return out, dropped
+
+
+def number_outlines(block: str, year: int, parts_):
+    """Ids <block>-<year>-NN, by rows of 40 px from the top (by centroid), then left to right."""
+    def key(p):
+        c = p["polygon"].mean(axis=0)
+        return (int(c[1] // P.ROW_PX), float(c[0]))
+    ordered = sorted(parts_, key=key)
+    for i, p in enumerate(ordered, start=1):
+        p["id"] = f"{block}-{year}-{i:02d}"
+    return ordered
+
+
+# ====================================================================== one case
+def trace_case(city: C.City, case: dict, overlay_dir=None) -> dict:
+    img = cv2.imread(str(city.crop_path(case)), cv2.IMREAD_COLOR)
+    if img is None:
+        raise FileNotFoundError(city.crop_path(case))
+    h, w = img.shape[:2]
+    gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+    ink = ink_mask(gray)
+    masks, V, cparams = color_masks(img)
+
+    ppf = case["px_per_ft"]
+    if "block_corners_px" in case:
+        cn = case["block_corners_px"]
+        block_w = (cn["ne"][0] + cn["se"][0]) / 2 - (cn["nw"][0] + cn["sw"][0]) / 2
+        v_lines = long_lines(ink, True, int(P.LINE_VERTICAL_MIN_FRAC_HEIGHT * h))
+        h_lines = long_lines(ink, False, int(P.LINE_HORIZONTAL_MIN_FRAC_BLOCK * block_w))
+        edges, snapped, facing, approx = edges_with_corners(city, case, (h, w), v_lines, h_lines)
+    else:
+        v_lines = long_lines(ink, True, int(P.LINE_VERTICAL_MIN_FRAC_HEIGHT * h))
+        h_lines = []
+        edges, snapped, facing, approx = edges_without_corners(city, case, ink, masks, v_lines, h_lines)
+
+    labels, cell_list, _walls = cells(ink, edges, P.CELL_MIN_FT2 * ppf * ppf)
+    kept, dropped = parts(labels, cell_list, masks, V, ppf)
+    kept, dropped = drop_crayon(kept, dropped, masks, V, edges)
+    kept = number_outlines(case["block"], case["year"], kept)
+
+    def pj(p, with_id=True):
+        d = {"material": p["material"], "cell": p["cell"], "area_px": round(p["area_px"], 1),
+             "polygon": [[round(float(x), 1), round(float(y), 1)] for x, y in p["polygon"]]}
+        if with_id:
+            d = {"id": p["id"], **d}
+        else:
+            d["reason"] = p["reason"]
+        return d
+
+    result = {
+        "case": city.case_key(case), "crop_size": [w, h], "px_per_ft": ppf,
+        "params": {"ink": {"gray_dark": P.INK_GRAY_DARK, "gray_medium": P.INK_GRAY_MEDIUM,
+                           "local_window": P.INK_LOCAL_MEAN_WINDOW, "local_delta": P.INK_LOCAL_MEAN_DELTA,
+                           "dilate": P.INK_DILATE}, "color": cparams},
+        "lines": {"vertical": [ln.as_json() for ln in v_lines], "horizontal": [ln.as_json() for ln in h_lines]},
+        "edges": {k: round(float(v), 1) for k, v in edges.items()},
+        "approx_edges": {k: round(float(v), 1) for k, v in approx.items()},
+        "snapped": snapped,
+        "facing": {k: (None if v is None else round(float(v), 1)) for k, v in facing.items()},
+        "cells": len(cell_list),
+        "outlines": [pj(p) for p in kept],
+        "dropped": [pj(p, with_id=False) for p in sorted(dropped, key=lambda q: (q["reason"], q["cell"]))],
+    }
+    if overlay_dir is not None:
+        draw_overlay(img, result, overlay_dir / f'{result["case"]}.jpg')
+    return result
+
+
+COLORS_BGR = {"brick": (60, 60, 230), "wood": (0, 170, 230), "stone": (230, 120, 30), "iron": (120, 120, 120)}
+
+
+def draw_overlay(img, result, path):
+    """A small review picture: outlines by material, dropped parts in magenta, edges in green."""
+    vis = img.copy()
+    for o in result["outlines"]:
+        pts = np.array(o["polygon"], np.int32)
+        cv2.polylines(vis, [pts], True, COLORS_BGR[o["material"]], 4)
+        c = pts.mean(axis=0).astype(int)
+        cv2.putText(vis, o["id"].split("-")[-1], tuple(c), cv2.FONT_HERSHEY_SIMPLEX, 1.4, (255, 0, 255), 3)
+    for d in result["dropped"]:
+        cv2.polylines(vis, [np.array(d["polygon"], np.int32)], True, (255, 0, 255), 3)
+    e = result["edges"]
+    cv2.rectangle(vis, (int(e["x0"]), int(e["y0"])), (int(e["x1"]), int(e["y1"])), (0, 200, 0), 5)
+    f = result["facing"]
+    for k, v in f.items():
+        if v is None:
+            continue
+        if k[0] == "x":
+            cv2.line(vis, (int(v), int(e["y0"])), (int(v), int(e["y1"])), (0, 200, 200), 3)
+        else:
+            cv2.line(vis, (int(e["x0"]), int(v)), (int(e["x1"]), int(v)), (0, 200, 200), 3)
+    scale = 1600 / max(vis.shape[:2])
+    vis = cv2.resize(vis, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    cv2.imwrite(str(path), vis, [cv2.IMWRITE_JPEG_QUALITY, 82])
+
+
+def main(argv=None) -> int:
+    ap = C.tool_parser("trace", "Trace the outlines of each crop (step 2).")
+    ap.add_argument("--overlay", action="store_true", help="also write review overlays to .tmp/overlays/")
+    args = ap.parse_args(argv)
+    city = C.City(args.city)
+    cases = C.selected_cases(city, args)
+    out_dir = C.work_dir(args.city, "trace")
+    overlay_dir = (C.root() / ".tmp" / "overlays" / args.city) if args.overlay else None
+
+    def one(case):
+        res = trace_case(city, case, overlay_dir)
+        C.write_json(out_dir / f'{res["case"]}.json', res)
+        e = res["edges"]
+        return (f'{len(res["outlines"])} outlines, {len(res["dropped"])} dropped, {res["cells"]} cells, '
+                f'snapped {sum(res["snapped"].values())}/4')
+
+    return C.run_cases("trace", city, cases, one)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
