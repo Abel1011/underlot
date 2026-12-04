@@ -165,9 +165,9 @@ def run(root: Path, module: str, *args: str, check=True, env=None):
 
 
 def chain(root: Path, city="fx", images=False):
-    """Run the tools in the order of execution."""
-    for m in ("trace", "readings", "widths", "georef", "assemble") + (("images",) if images else ()):
-        run(root, m, "--city", city)
+    """Run every step in the order of execution, in one process (the driver of `npm run pipeline` for block b1).
+    The images step always runs with it, so `images` is kept only for readability at the call site."""
+    run(root, "run", "--city", city, "--only", "b1")
 
 
 def load(root: Path, rel: str, city="fx"):

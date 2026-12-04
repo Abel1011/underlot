@@ -32,10 +32,11 @@ def make_sheet():
 
 
 class Fake(BaseHTTPRequestHandler):
+    lock = threading.Lock()
     sheet = make_sheet()
     log = []
-    fail_once = set()
-    throttle_once = set()
+    script = []            # answers for the first tiles asked, in order of arrival: "500" or "429"
+    assigned = {}          # tile -> its scripted answer, given once
 
     def log_message(self, *a):
         pass
@@ -50,14 +51,16 @@ class Fake(BaseHTTPRequestHandler):
         except Exception:
             return self.reply(404, b"")
         key = (x, y)
-        if key in Fake.throttle_once:
-            Fake.throttle_once.discard(key)
+        with Fake.lock:
+            if key not in Fake.assigned and Fake.script:
+                Fake.assigned[key] = Fake.script.pop(0)
+            answer = Fake.assigned.pop(key, None)
+        if answer == "429":
             self.send_response(429)
             self.send_header("Retry-After", "0")
             self.end_headers()
             return
-        if key in Fake.fail_once:
-            Fake.fail_once.discard(key)
+        if answer == "500":
             return self.reply(500, b"")
         ok, buf = cv2.imencode(".jpg", Fake.sheet[y:y + h, x:x + w])
         return self.reply(200, buf.tobytes(), "image/jpeg")
@@ -91,7 +94,7 @@ def build_city(root, base):
 
 
 def serve():
-    Fake.log, Fake.fail_once, Fake.throttle_once = [], set(), set()
+    Fake.log, Fake.script, Fake.assigned = [], [], {}
     server = ThreadingHTTPServer(("127.0.0.1", 0), Fake)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     return server, f"http://127.0.0.1:{server.server_address[1]}/iiif/fixture"
@@ -131,17 +134,14 @@ def test_a_failed_tile_is_retried_and_a_429_waits_for_retry_after(root):
     server, base = serve()
     try:
         build_city(root, base)
-        probe = run(root, "download", "--city", "fx", "--block", "b1", "--year", "1900", env={"UNDERLOT_DOWNLOAD_FAST": "1"})
-        some = sorted(tiles_requested())
-        Fake.log.clear()
-        Fake.fail_once.add(some[0])
-        Fake.throttle_once.add(some[1])
+        Fake.script = ["500", "429"]                  # the first tile asked fails once, the second is throttled once
         run(root, "download", "--city", "fx", "--block", "b1", "--year", "1900", env={"UNDERLOT_DOWNLOAD_FAST": "1"})
     finally:
         server.shutdown()
-    hits = [p for p, _ in Fake.log if not p.endswith("info.json")]
-    for tile in some[:2]:
-        assert sum(1 for p in hits if p.split("/")[-4].startswith(f"{tile[0]},{tile[1]},")) == 2     # one failure, one success
+    hits = [p.split("/")[-4] for p, _ in Fake.log if not p.endswith("info.json")]
+    per_tile = {t: hits.count(t) for t in set(hits)}
+    assert sorted(per_tile.values()).count(2) == 2 and max(per_tile.values()) == 2      # two tiles asked twice, the rest once
+    assert (root / "data" / "fx" / "new-blocks" / "b1_1900.jpg").is_file()              # and the crop was still made
 
 
 def test_a_tile_that_never_works_fails_after_six_attempts_and_names_the_url(root):
@@ -162,3 +162,6 @@ def test_a_tile_that_never_works_fails_after_six_attempts_and_names_the_url(root
     assert r.returncode != 0 and "failed after 6 attempts" in r.stderr
     first = next(p for p, _ in Fake.log if "default.jpg" in p)
     assert sum(1 for p, _ in Fake.log if p == first) == 6
+    # once a tile never works the tool stops asking: far fewer requests than the tiles of the crop
+    tiles = {p for p, _ in Fake.log if "default.jpg" in p}
+    assert len(tiles) < 10, len(tiles)

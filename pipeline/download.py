@@ -110,8 +110,19 @@ def download_tiles(base: str, tiles, sheet_w: int, sheet_h: int) -> dict:
         _sleep(PAUSE_S)
         return t, img
 
+    out = {}
     with ThreadPoolExecutor(max_workers=PARALLEL) as pool:
-        return dict(pool.map(one, tiles))
+        futures = [pool.submit(one, t) for t in tiles]
+        try:
+            for fut in futures:
+                t, img = fut.result()
+                out[t] = img
+        except Exception:
+            # a tile that never works ends the crop: do not keep asking the server for the other tiles
+            for fut in futures:
+                fut.cancel()
+            raise
+    return out
 
 
 def make_crop(plan_: dict, tiles: dict, sheet_w: int, sheet_h: int):
