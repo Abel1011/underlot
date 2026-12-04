@@ -1,0 +1,12 @@
+/* Print: the bar hides, hatching and stamps keep their colors. A4 and Letter. */
+@page { margin: 14mm; }
+@media print {
+  *, *::before, *::after { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body.report-page { background: #fff !important; }
+  .no-print { display: none !important; }
+  .r-page { padding: 0; }
+  .sheet { max-width: none; border: 0; box-shadow: none; padding: 0; }
+  .r-sec .section-h { break-after: avoid; }
+  .finding, .r-table tr { break-inside: avoid; }
+  a { text-decoration: none; }
+}
