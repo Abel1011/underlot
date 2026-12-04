@@ -1,0 +1,61 @@
+{
+  "case": "c09n_1908",
+  "sides": {
+    "x0": {
+      "street": "St Ferdinand St",
+      "typical_ft": 50.0,
+      "edge_px": 594.0,
+      "facing_px": 313.0,
+      "center_px": 453.5,
+      "measured_ft": 46.3,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Press St",
+      "typical_ft": 60.0,
+      "edge_px": 2204.0,
+      "facing_px": 2424.0,
+      "center_px": 2314.0,
+      "measured_ft": 36.3,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 576.0,
+      "facing_px": 284.0,
+      "center_px": 430.0,
+      "measured_ft": 48.2,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2026.6,
+      "facing_px": 2458.0,
+      "center_px": 2414.6,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

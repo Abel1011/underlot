@@ -1,0 +1,96 @@
+{
+  "case": "c08s_1896",
+  "sides": {
+    "x0": {
+      "street": "Port St",
+      "typical_ft": 50.0,
+      "edge_px": 552.0,
+      "facing_px": 294.5,
+      "center_px": 423.2,
+      "measured_ft": 43.1,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "St Ferdinand St",
+      "typical_ft": 50.0,
+      "edge_px": 2134.5,
+      "facing_px": 2409.2,
+      "center_px": 2271.8,
+      "measured_ft": 46.0,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "46'",
+          "point_px": [
+            2310,
+            780
+          ],
+          "reason": "inside the crossing square of two streets"
+        },
+        {
+          "text": "45'",
+          "point_px": [
+            2150,
+            3150
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 830.6,
+      "facing_px": 282.5,
+      "center_px": 448.2,
+      "measured_ft": null,
+      "labeled_ft": 23.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [
+        {
+          "text": "46'",
+          "point_px": [
+            2310,
+            780
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 3040.0,
+      "facing_px": 3308.0,
+      "center_px": 3174.0,
+      "measured_ft": 44.9,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "45'",
+          "point_px": [
+            2150,
+            3150
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

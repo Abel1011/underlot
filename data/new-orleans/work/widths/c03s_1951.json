@@ -1,0 +1,88 @@
+{
+  "case": "c03s_1951",
+  "sides": {
+    "x0": {
+      "street": "Mandeville St",
+      "typical_ft": 50.0,
+      "edge_px": 574.5,
+      "facing_px": 233.0,
+      "center_px": 403.8,
+      "measured_ft": 56.7,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            500,
+            2830
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Spain St",
+      "typical_ft": 50.0,
+      "edge_px": 2407.0,
+      "facing_px": 2702.9,
+      "center_px": 2554.9,
+      "measured_ft": 49.1,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 835.0,
+      "facing_px": 614.0,
+      "center_px": 449.7,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "128'",
+          "point_px": [
+            550,
+            450
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 2696.5,
+      "facing_px": 3006.0,
+      "center_px": 2851.2,
+      "measured_ft": 51.4,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            500,
+            2830
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

@@ -8,10 +8,20 @@
       "facing_px": 307.0,
       "center_px": 452.5,
       "measured_ft": 48.4,
-      "labeled_ft": 48.0,
-      "labeled_from": "label on the sheet",
-      "delta_pct": 0.9,
-      "status": "consistent",
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "48'",
+          "point_px": [
+            520,
+            420
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
       "center_rule": "midpoint of both edges"
     },
     "x1": {
@@ -21,10 +31,20 @@
       "facing_px": 2280.5,
       "center_px": 2150.5,
       "measured_ft": 43.3,
-      "labeled_ft": 43.0,
-      "labeled_from": "label on the sheet",
-      "delta_pct": 0.6,
-      "status": "consistent",
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "43'",
+          "point_px": [
+            2050,
+            440
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
       "center_rule": "midpoint of both edges"
     },
     "y0": {
@@ -34,10 +54,28 @@
       "facing_px": 242.5,
       "center_px": 388.8,
       "measured_ft": 48.7,
-      "labeled_ft": 43.0,
-      "labeled_from": "label on the sheet",
-      "delta_pct": 13.2,
-      "status": "in doubt",
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "43'",
+          "point_px": [
+            2050,
+            440
+          ],
+          "reason": "inside the crossing square of two streets"
+        },
+        {
+          "text": "48'",
+          "point_px": [
+            520,
+            420
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
       "center_rule": "midpoint of both edges"
     },
     "y1": {
@@ -47,8 +85,18 @@
       "facing_px": null,
       "center_px": 2335.6,
       "measured_ft": null,
-      "labeled_ft": 128.0,
-      "labeled_from": "label on the sheet",
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "128'",
+          "point_px": [
+            570,
+            2300
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
       "delta_pct": null,
       "status": "far side not visible",
       "center_rule": "block edge plus half the typical width"

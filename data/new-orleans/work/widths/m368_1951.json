@@ -1,0 +1,61 @@
+{
+  "case": "m368_1951",
+  "sides": {
+    "x0": {
+      "street": "Music St",
+      "typical_ft": 50.0,
+      "edge_px": 641.6,
+      "facing_px": null,
+      "center_px": 492.0,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "x1": {
+      "street": "Franklin Ave",
+      "typical_ft": 60.0,
+      "edge_px": 1634.6,
+      "facing_px": null,
+      "center_px": 1814.1,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 831.8,
+      "facing_px": null,
+      "center_px": 448.8,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 2791.8,
+      "facing_px": null,
+      "center_px": 2941.4,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

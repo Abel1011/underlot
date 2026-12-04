@@ -1,0 +1,61 @@
+{
+  "case": "c08s_1951",
+  "sides": {
+    "x0": {
+      "street": "Port St",
+      "typical_ft": 50.0,
+      "edge_px": 561.5,
+      "facing_px": 315.5,
+      "center_px": 438.5,
+      "measured_ft": 41.4,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "St Ferdinand St",
+      "typical_ft": 50.0,
+      "edge_px": 2155.0,
+      "facing_px": 2432.5,
+      "center_px": 2293.8,
+      "measured_ft": 46.7,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 840.5,
+      "facing_px": 621.0,
+      "center_px": 459.9,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 3200.0,
+      "facing_px": 3476.5,
+      "center_px": 3338.2,
+      "measured_ft": 46.5,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

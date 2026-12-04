@@ -8,10 +8,20 @@
       "facing_px": 385.6,
       "center_px": 524.5,
       "measured_ft": 45.0,
-      "labeled_ft": 45.0,
-      "labeled_from": "label on the sheet",
-      "delta_pct": 0.1,
-      "status": "consistent",
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "45'",
+          "point_px": [
+            642,
+            3407
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
       "center_rule": "midpoint of both edges"
     },
     "x1": {
@@ -23,6 +33,7 @@
       "measured_ft": 44.8,
       "labeled_ft": null,
       "labeled_from": null,
+      "labels_skipped": [],
       "delta_pct": null,
       "status": "no label",
       "center_rule": "midpoint of both edges"
@@ -36,6 +47,7 @@
       "measured_ft": null,
       "labeled_ft": null,
       "labeled_from": null,
+      "labels_skipped": [],
       "delta_pct": null,
       "status": "far side not visible",
       "center_rule": "block edge plus half the typical width"
@@ -47,10 +59,20 @@
       "facing_px": 3561.5,
       "center_px": 3425.2,
       "measured_ft": 44.2,
-      "labeled_ft": 45.0,
-      "labeled_from": "label on the sheet",
-      "delta_pct": -1.9,
-      "status": "consistent",
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "45'",
+          "point_px": [
+            642,
+            3407
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
       "center_rule": "midpoint of both edges"
     }
   }

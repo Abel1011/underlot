@@ -1,0 +1,61 @@
+{
+  "case": "c02n_1908",
+  "sides": {
+    "x0": {
+      "street": "Marigny St",
+      "typical_ft": 50.0,
+      "edge_px": 635.0,
+      "facing_px": 351.0,
+      "center_px": 493.0,
+      "measured_ft": 47.2,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": -3.7,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Mandeville St",
+      "typical_ft": 50.0,
+      "edge_px": 2496.0,
+      "facing_px": 2789.0,
+      "center_px": 2642.5,
+      "measured_ft": 48.7,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": -0.7,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 613.0,
+      "facing_px": 318.0,
+      "center_px": 465.5,
+      "measured_ft": 49.0,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2060.5,
+      "facing_px": 2301.5,
+      "center_px": 2445.8,
+      "measured_ft": null,
+      "labeled_ft": 128.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

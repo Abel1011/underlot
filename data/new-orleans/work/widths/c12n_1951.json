@@ -1,0 +1,70 @@
+{
+  "case": "c12n_1951",
+  "sides": {
+    "x0": {
+      "street": "Feliciana St",
+      "typical_ft": 50.0,
+      "edge_px": 586.3,
+      "facing_px": 349.5,
+      "center_px": 467.9,
+      "measured_ft": 39.7,
+      "labeled_ft": 40.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": -0.7,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Clouet St",
+      "typical_ft": 50.0,
+      "edge_px": 1980.2,
+      "facing_px": null,
+      "center_px": 2129.3,
+      "measured_ft": null,
+      "labeled_ft": 44.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 555.5,
+      "facing_px": 249.5,
+      "center_px": 402.5,
+      "measured_ft": 51.3,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 4.7,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2026.4,
+      "facing_px": null,
+      "center_px": 2408.0,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "128'",
+          "point_px": [
+            2007,
+            2362
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

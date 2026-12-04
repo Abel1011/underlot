@@ -1,0 +1,61 @@
+{
+  "case": "c02s_1951",
+  "sides": {
+    "x0": {
+      "street": "Marigny St",
+      "typical_ft": 50.0,
+      "edge_px": 597.5,
+      "facing_px": 310.0,
+      "center_px": 453.8,
+      "measured_ft": 48.2,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Mandeville St",
+      "typical_ft": 50.0,
+      "edge_px": 2463.5,
+      "facing_px": 2761.0,
+      "center_px": 2612.2,
+      "measured_ft": 49.9,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 798.0,
+      "facing_px": 576.0,
+      "center_px": 416.1,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 2654.0,
+      "facing_px": 2956.5,
+      "center_px": 2805.2,
+      "measured_ft": 50.7,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

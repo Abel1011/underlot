@@ -1,5 +1,5 @@
 {
- "note": "Risk review of the new readings of the test blocks c11s and c14n on the sheet crops: changes applied on top of the readings, after the corrections of assets/new-orleans/corrections.json.",
+ "note": "Corrections of data/new-orleans. Entries with \"published\": true correct the delivered readings and apply to the published data and to the comparison. The other entries are the risk review of the new readings of the test blocks c11s and c14n: they apply only to the comparison, after the corrections of assets/new-orleans/corrections.json.",
  "risk_review": {
   "test_blocks_new_readings": {
    "reader": "Claude Sonnet",
@@ -8,6 +8,27 @@
   }
  },
  "changes": [
+  {
+   "case": "c14n_1951",
+   "label_starts_with": "FILLG. STA. CONC. FL. 1ST",
+   "set": {
+    "point_px": [
+     800,
+     1880
+    ]
+   },
+   "published": true,
+   "reason": "The point of the filling station at 3201 St Claude (780, 1830) fell inside the blue concrete-block building labeled C.B. 21'. The word STA is written inside the yellow one-story building next to it (crop x 745 to 835, y 1841 to 1916). Moved the point onto that building, as the layer audit and the risk reviewer found on the sheet. Approved by the author."
+  },
+  {
+   "case": "c11s_1951",
+   "label_starts_with": "FILLG STA. CONC. FL. C.B.?",
+   "set": {
+    "risk": null
+   },
+   "published": true,
+   "reason": "Two readings name the same filling station at 3060 St Claude: '1  FILLG STA.' (building c11s-1951-15, where STA is written) and this one, whose point is on the blue concrete-block building next door (c11s-1951-21). The risk stays on c11s-1951-15 and is removed here; the block building keeps its use. New Orleans then has 26 risk uses. Approved by the author."
+  },
   {
    "case": "c14n_1951",
    "label_starts_with": "FILL'G STA.",

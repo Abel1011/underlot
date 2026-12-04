@@ -1,0 +1,70 @@
+{
+  "case": "c07s_1908",
+  "sides": {
+    "x0": {
+      "street": "Franklin Ave",
+      "typical_ft": 60.0,
+      "edge_px": 732.8,
+      "facing_px": null,
+      "center_px": 550.8,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            458,
+            3147
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "x1": {
+      "street": "Port St",
+      "typical_ft": 50.0,
+      "edge_px": 2267.5,
+      "facing_px": null,
+      "center_px": 2419.2,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 843.5,
+      "facing_px": null,
+      "center_px": 455.1,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 3041.2,
+      "facing_px": null,
+      "center_px": 3192.9,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

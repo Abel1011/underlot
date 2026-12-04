@@ -1,0 +1,61 @@
+{
+  "case": "c04n_1893",
+  "sides": {
+    "x0": {
+      "street": "Spain St",
+      "typical_ft": 50.0,
+      "edge_px": 568.0,
+      "facing_px": 258.0,
+      "center_px": 413.0,
+      "measured_ft": 51.9,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 5.8,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "St Roch Ave",
+      "typical_ft": 60.0,
+      "edge_px": 2626.0,
+      "facing_px": 2851.5,
+      "center_px": 2738.8,
+      "measured_ft": 37.7,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 587.0,
+      "facing_px": 310.0,
+      "center_px": 448.5,
+      "measured_ft": 46.3,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2079.5,
+      "facing_px": 2332.0,
+      "center_px": 2462.1,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

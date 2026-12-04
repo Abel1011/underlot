@@ -1,0 +1,277 @@
+{
+  "case": "m395_1896",
+  "reader": "Claude Sonnet",
+  "source": "assets",
+  "path": "assets/new-orleans/readings/m395_1896.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        700,
+        1000
+      ],
+      "label": "Stables (X-crossed, 1/2 story, Grs./Water)",
+      "use": "Stable",
+      "floors": 1.5,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "composition",
+      "sure": false
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        1100,
+        700
+      ],
+      "label": "1½ Stables",
+      "use": "Stable",
+      "floors": 1.5,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        900,
+        1150
+      ],
+      "label": "1½ Stables (long range)",
+      "use": "Stable",
+      "floors": 1.5,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        1250,
+        1250
+      ],
+      "label": "1½ (X-crossed)",
+      "use": "Unlabeled annex",
+      "floors": 1.5,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        1200,
+        1400
+      ],
+      "label": "Dray 1½",
+      "use": "Carriage house",
+      "floors": 1.5,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        500,
+        1450
+      ],
+      "label": "1 (X-crossed)",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        720,
+        1530
+      ],
+      "label": "Carpr 2A? (green X-crossed, 1½)",
+      "use": "Carpentry shop?",
+      "floors": 1.5,
+      "color": "blue",
+      "sure": false
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        1000,
+        1500
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        1460,
+        530
+      ],
+      "label": "2516 2518 D. D.",
+      "use": "Dwelling",
+      "floors": 2,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        420,
+        640
+      ],
+      "label": "D. D. 1137/1129",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        380,
+        810
+      ],
+      "label": "D. 1127",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        450,
+        1000
+      ],
+      "label": "1123",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        2020,
+        550
+      ],
+      "label": "Sal. & S.",
+      "use": "Saloon and store",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        2000,
+        950
+      ],
+      "label": "D. 1122",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        800,
+        2000
+      ],
+      "label": "2501 2503 D. D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        1300,
+        1900
+      ],
+      "label": "2513 2515 D. D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    }
+  ],
+  "street_width_labels": [
+    {
+      "text": "49'",
+      "point_px": [
+        600,
+        1990
+      ]
+    },
+    {
+      "text": "127'",
+      "point_px": [
+        2200,
+        1900
+      ]
+    },
+    {
+      "text": "27'",
+      "point_px": [
+        1800,
+        520
+      ]
+    },
+    {
+      "text": "23'",
+      "point_px": [
+        1550,
+        1900
+      ]
+    }
+  ],
+  "mapped": []
+}

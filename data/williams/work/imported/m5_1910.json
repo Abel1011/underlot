@@ -1,0 +1,226 @@
+{
+  "case": "m5_1910",
+  "reader": "Claude Haiku",
+  "source": "assets",
+  "path": "assets/williams/readings/m5_1910.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        1225,
+        1057
+      ],
+      "label": "Sal.",
+      "use": "Saloon",
+      "floors": 1,
+      "height_ft": 18,
+      "material": "brick",
+      "color": "pink",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        1235,
+        1212
+      ],
+      "label": "Rest.",
+      "use": "Restaurant",
+      "floors": 1,
+      "height_ft": 16,
+      "material": "concrete",
+      "color": "blue",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        1235,
+        1357
+      ],
+      "label": "Rest.",
+      "use": "Restaurant",
+      "height_ft": 16,
+      "material": "concrete",
+      "color": "blue",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        1395,
+        1307
+      ],
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "brick",
+      "color": "pink",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        1395,
+        1354
+      ],
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        1395,
+        1397
+      ],
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "height_ft": 18,
+      "material": "brick",
+      "color": "pink",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        1510,
+        1227
+      ],
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        1195,
+        1642
+      ],
+      "label": "Off. & Furn'g. W.Ho.",
+      "use": "Office and warehouse",
+      "floors": 1,
+      "height_ft": 16,
+      "material": "brick",
+      "color": "pink",
+      "roof": "composition",
+      "sure": false
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        1705,
+        2387
+      ],
+      "label": "Drugs",
+      "use": "Drugstore",
+      "floors": 1,
+      "height_ft": 16,
+      "material": "brick",
+      "color": "pink",
+      "sure": true
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        1775,
+        2542
+      ],
+      "label": "G.F.G.",
+      "use": "?",
+      "height_ft": 16,
+      "material": "brick",
+      "color": "pink",
+      "sure": false
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        1540,
+        2652
+      ],
+      "label": "Printg.",
+      "use": "Print shop",
+      "material": "brick",
+      "color": "pink",
+      "sure": true
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        1615,
+        2642
+      ],
+      "label": "Teleg. Off.",
+      "use": "Telegraph office",
+      "floors": 2,
+      "material": "brick",
+      "color": "pink",
+      "sure": true
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        1690,
+        2717
+      ],
+      "label": "Stge.",
+      "use": "Storehouse",
+      "material": "brick",
+      "color": "pink",
+      "sure": true
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        1815,
+        2702
+      ],
+      "label": "Bank",
+      "use": "Bank",
+      "height_ft": 16,
+      "material": "concrete",
+      "color": "blue",
+      "sure": true
+    }
+  ],
+  "street_width_labels": [
+    {
+      "text": "0' (cortado en el borde izquierdo)",
+      "point_px": [
+        930,
+        2757
+      ]
+    },
+    {
+      "text": "6 (cortado en el borde derecho)",
+      "point_px": [
+        2065,
+        2763
+      ]
+    }
+  ],
+  "mapped": []
+}

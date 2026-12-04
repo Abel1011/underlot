@@ -1,0 +1,61 @@
+{
+  "case": "m6_1901",
+  "sides": {
+    "x0": {
+      "street": "Railroad Ave",
+      "typical_ft": 51.0,
+      "edge_px": 1165.0,
+      "facing_px": 554.0,
+      "center_px": 859.5,
+      "measured_ft": 103.7,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Bill Williams Ave",
+      "typical_ft": 61.0,
+      "edge_px": 2328.0,
+      "facing_px": null,
+      "center_px": 2507.6,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y0": {
+      "street": "N 1st St",
+      "typical_ft": 61.0,
+      "edge_px": 706.0,
+      "facing_px": 350.5,
+      "center_px": 528.2,
+      "measured_ft": 60.4,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "N 2nd St",
+      "typical_ft": 51.0,
+      "edge_px": 2491.0,
+      "facing_px": 2795.1,
+      "center_px": 2643.1,
+      "measured_ft": 51.6,
+      "labeled_ft": 50.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 3.3,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

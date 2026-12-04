@@ -1,0 +1,79 @@
+{
+  "case": "c04s_1908",
+  "sides": {
+    "x0": {
+      "street": "Spain St",
+      "typical_ft": 50.0,
+      "edge_px": 667.1,
+      "facing_px": null,
+      "center_px": 516.2,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            588,
+            2847
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "x1": {
+      "street": "St Roch Ave",
+      "typical_ft": 60.0,
+      "edge_px": 2580.1,
+      "facing_px": null,
+      "center_px": 2761.1,
+      "measured_ft": null,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 838.8,
+      "facing_px": null,
+      "center_px": 452.6,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 2774.6,
+      "facing_px": null,
+      "center_px": 2925.4,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            588,
+            2847
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

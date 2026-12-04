@@ -1,0 +1,96 @@
+{
+  "case": "c12n_1896",
+  "sides": {
+    "x0": {
+      "street": "Feliciana St",
+      "typical_ft": 50.0,
+      "edge_px": 629.0,
+      "facing_px": 326.5,
+      "center_px": 477.8,
+      "measured_ft": 49.0,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "50'",
+          "point_px": [
+            500,
+            640
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Clouet St",
+      "typical_ft": 50.0,
+      "edge_px": 2067.0,
+      "facing_px": 2341.5,
+      "center_px": 2204.2,
+      "measured_ft": 44.5,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "44'",
+          "point_px": [
+            2230,
+            640
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 644.0,
+      "facing_px": 305.0,
+      "center_px": 474.5,
+      "measured_ft": 54.9,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "50'",
+          "point_px": [
+            500,
+            640
+          ],
+          "reason": "inside the crossing square of two streets"
+        },
+        {
+          "text": "44'",
+          "point_px": [
+            2230,
+            640
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2111.0,
+      "facing_px": 2488.5,
+      "center_px": 2505.9,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

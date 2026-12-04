@@ -1,0 +1,61 @@
+{
+  "case": "c08n_1908",
+  "sides": {
+    "x0": {
+      "street": "Port St",
+      "typical_ft": 50.0,
+      "edge_px": 586.5,
+      "facing_px": 340.5,
+      "center_px": 463.5,
+      "measured_ft": 40.6,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "St Ferdinand St",
+      "typical_ft": 50.0,
+      "edge_px": 2162.0,
+      "facing_px": 2440.0,
+      "center_px": 2301.0,
+      "measured_ft": 45.9,
+      "labeled_ft": 46.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": -0.3,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 602.0,
+      "facing_px": 309.5,
+      "center_px": 455.8,
+      "measured_ft": 48.2,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": -1.5,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2029.0,
+      "facing_px": 2364.0,
+      "center_px": 2417.0,
+      "measured_ft": null,
+      "labeled_ft": 128.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

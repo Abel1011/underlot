@@ -1,0 +1,61 @@
+{
+  "case": "c04s_1896",
+  "sides": {
+    "x0": {
+      "street": "Spain St",
+      "typical_ft": 50.0,
+      "edge_px": 672.0,
+      "facing_px": null,
+      "center_px": 519.4,
+      "measured_ft": null,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "x1": {
+      "street": "St Roch Ave",
+      "typical_ft": 60.0,
+      "edge_px": 2611.5,
+      "facing_px": null,
+      "center_px": 2794.7,
+      "measured_ft": null,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 848.6,
+      "facing_px": null,
+      "center_px": 457.9,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 2803.2,
+      "facing_px": null,
+      "center_px": 2955.8,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

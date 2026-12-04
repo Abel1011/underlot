@@ -1,0 +1,79 @@
+{
+  "case": "c01s_1951",
+  "sides": {
+    "x0": {
+      "street": "Elysian Fields Ave",
+      "typical_ft": 185.0,
+      "edge_px": 1010.3,
+      "facing_px": 782.5,
+      "center_px": 458.4,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            917,
+            2820
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "x1": {
+      "street": "Marigny St",
+      "typical_ft": 50.0,
+      "edge_px": 2770.0,
+      "facing_px": 3060.0,
+      "center_px": 2915.0,
+      "measured_ft": 48.6,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 802.0,
+      "facing_px": 593.0,
+      "center_px": 420.1,
+      "measured_ft": null,
+      "labeled_ft": 128.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 2664.0,
+      "facing_px": 2965.5,
+      "center_px": 2814.8,
+      "measured_ft": 50.5,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            917,
+            2820
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

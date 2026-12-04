@@ -1,0 +1,1028 @@
+{
+  "case": "m395_1908",
+  "reader": "Claude Sonnet",
+  "source": "assets",
+  "path": "assets/new-orleans/readings/m395_1908.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        662,
+        618
+      ],
+      "label": "D (1131)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        672,
+        700
+      ],
+      "label": "D (1129)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        677,
+        806
+      ],
+      "label": "D (1127)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        702,
+        988
+      ],
+      "label": "D (1119)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        707,
+        1063
+      ],
+      "label": "D (1117)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "sure": false
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        1007,
+        608
+      ],
+      "label": "D (2508)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        1087,
+        603
+      ],
+      "label": "D (2510)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        1197,
+        598
+      ],
+      "label": "D (2512)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        1277,
+        593
+      ],
+      "label": "D (2516)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        1372,
+        586
+      ],
+      "label": "D (2518)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        1447,
+        580
+      ],
+      "label": "D (2520)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        1567,
+        573
+      ],
+      "label": "D (2522)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        2065,
+        568
+      ],
+      "label": "S. (1130/1132)",
+      "use": "Store",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        1965,
+        933
+      ],
+      "label": "D (1122)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        1950,
+        1013
+      ],
+      "label": "D (1120)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        1895,
+        1120
+      ],
+      "label": "D (1116)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 16,
+      "source": "assets",
+      "point_px": [
+        1875,
+        1200
+      ],
+      "label": "D (1114)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 17,
+      "source": "assets",
+      "point_px": [
+        1845,
+        1305
+      ],
+      "label": "D (1112)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 18,
+      "source": "assets",
+      "point_px": [
+        1830,
+        1385
+      ],
+      "label": "D (1110)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 19,
+      "source": "assets",
+      "point_px": [
+        1800,
+        1490
+      ],
+      "label": "D (1108)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 20,
+      "source": "assets",
+      "point_px": [
+        1780,
+        1578
+      ],
+      "label": "D (1106)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 21,
+      "source": "assets",
+      "point_px": [
+        1735,
+        1743
+      ],
+      "label": "S. (1102)",
+      "use": "Store",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 22,
+      "source": "assets",
+      "point_px": [
+        1715,
+        1868
+      ],
+      "label": "D (1100)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 23,
+      "source": "assets",
+      "point_px": [
+        742,
+        1948
+      ],
+      "label": "D (2501)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 24,
+      "source": "assets",
+      "point_px": [
+        822,
+        1943
+      ],
+      "label": "D (2503)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 25,
+      "source": "assets",
+      "point_px": [
+        927,
+        1928
+      ],
+      "label": "D (2505)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 26,
+      "source": "assets",
+      "point_px": [
+        1007,
+        1923
+      ],
+      "label": "D (2507)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 27,
+      "source": "assets",
+      "point_px": [
+        1272,
+        1908
+      ],
+      "label": "D (2513)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 28,
+      "source": "assets",
+      "point_px": [
+        1352,
+        1908
+      ],
+      "label": "D (2515)",
+      "use": "Dwelling",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 29,
+      "source": "assets",
+      "point_px": [
+        692,
+        1650
+      ],
+      "label": "2 o",
+      "use": "Unlabeled annex",
+      "floors": 2,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 30,
+      "source": "assets",
+      "point_px": [
+        772,
+        1650
+      ],
+      "label": "2 o",
+      "use": "Unlabeled annex",
+      "floors": 2,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 31,
+      "source": "assets",
+      "point_px": [
+        892,
+        1630
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 32,
+      "source": "assets",
+      "point_px": [
+        972,
+        1630
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 33,
+      "source": "assets",
+      "point_px": [
+        1330,
+        1200
+      ],
+      "label": "2 (with X)",
+      "use": "Unlabeled annex",
+      "floors": 2,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 34,
+      "source": "assets",
+      "point_px": [
+        987,
+        1405
+      ],
+      "label": "1½ (with X)",
+      "use": "Unlabeled annex",
+      "floors": 1.5,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 35,
+      "source": "assets",
+      "point_px": [
+        782,
+        1440
+      ],
+      "label": "1",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 36,
+      "source": "assets",
+      "point_px": [
+        1215,
+        1100
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 37,
+      "source": "assets",
+      "point_px": [
+        702,
+        1510
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 38,
+      "source": "assets",
+      "point_px": [
+        792,
+        1510
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 39,
+      "source": "assets",
+      "point_px": [
+        887,
+        1500
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 40,
+      "source": "assets",
+      "point_px": [
+        982,
+        1500
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 41,
+      "source": "assets",
+      "point_px": [
+        1102,
+        1500
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 42,
+      "source": "assets",
+      "point_px": [
+        1180,
+        1460
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 43,
+      "source": "assets",
+      "point_px": [
+        1322,
+        1460
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 44,
+      "source": "assets",
+      "point_px": [
+        1417,
+        1400
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 45,
+      "source": "assets",
+      "point_px": [
+        1432,
+        1490
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 46,
+      "source": "assets",
+      "point_px": [
+        932,
+        588
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 47,
+      "source": "assets",
+      "point_px": [
+        932,
+        688
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 48,
+      "source": "assets",
+      "point_px": [
+        932,
+        883
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 49,
+      "source": "assets",
+      "point_px": [
+        962,
+        1000
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 50,
+      "source": "assets",
+      "point_px": [
+        1382,
+        903
+      ],
+      "label": "2 o",
+      "use": "Unlabeled annex",
+      "floors": 2,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 51,
+      "source": "assets",
+      "point_px": [
+        1462,
+        898
+      ],
+      "label": "2 o",
+      "use": "Unlabeled annex",
+      "floors": 2,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 52,
+      "source": "assets",
+      "point_px": [
+        1582,
+        768
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 53,
+      "source": "assets",
+      "point_px": [
+        1012,
+        1048
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 54,
+      "source": "assets",
+      "point_px": [
+        1102,
+        1048
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 55,
+      "source": "assets",
+      "point_px": [
+        1202,
+        1043
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 56,
+      "source": "assets",
+      "point_px": [
+        1282,
+        1038
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 57,
+      "source": "assets",
+      "point_px": [
+        1382,
+        1038
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 58,
+      "source": "assets",
+      "point_px": [
+        1462,
+        1028
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 59,
+      "source": "assets",
+      "point_px": [
+        1615,
+        1048
+      ],
+      "label": "1 o",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 60,
+      "source": "assets",
+      "point_px": [
+        1680,
+        878
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 61,
+      "source": "assets",
+      "point_px": [
+        1670,
+        948
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 62,
+      "source": "assets",
+      "point_px": [
+        1965,
+        688
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 63,
+      "source": "assets",
+      "point_px": [
+        1760,
+        768
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 64,
+      "source": "assets",
+      "point_px": [
+        1437,
+        1700
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 65,
+      "source": "assets",
+      "point_px": [
+        1437,
+        1918
+      ],
+      "label": "1 x",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    }
+  ],
+  "street_width_labels": [
+    {
+      "text": "49'",
+      "point_px": [
+        447,
+        633
+      ]
+    },
+    {
+      "text": "49'",
+      "point_px": [
+        602,
+        438
+      ]
+    },
+    {
+      "text": "128'",
+      "point_px": [
+        2585,
+        578
+      ]
+    },
+    {
+      "text": "128'",
+      "point_px": [
+        2160,
+        1958
+      ]
+    }
+  ],
+  "mapped": []
+}

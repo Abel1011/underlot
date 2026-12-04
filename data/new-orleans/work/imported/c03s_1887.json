@@ -1,0 +1,360 @@
+{
+  "case": "c03s_1887",
+  "reader": "Claude Sonnet",
+  "source": "assets",
+  "path": "assets/new-orleans/readings/c03s_1887.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        650,
+        1000
+      ],
+      "label": "562 / 562½",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        880,
+        1000
+      ],
+      "label": "564 / 564½",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        1050,
+        1100
+      ],
+      "label": "566",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        1240,
+        950
+      ],
+      "label": "568",
+      "use": "Dwelling",
+      "floors": 2,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        1450,
+        1000
+      ],
+      "label": "570 / 572",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        1800,
+        1000
+      ],
+      "label": "574",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        2000,
+        1000
+      ],
+      "label": "576 / 576½",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        2230,
+        1000
+      ],
+      "label": "578 / 578½",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        2380,
+        1000
+      ],
+      "label": "580 / 580½",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        700,
+        1550
+      ],
+      "label": "151",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        800,
+        1750
+      ],
+      "label": "McDONOGH SCHOOL No. 2 GIRLS. SET ON BRICK PIERS 7' ABV. GROUND.",
+      "use": "School",
+      "floors": 2,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        2000,
+        1750
+      ],
+      "label": "McDONOGH SCHOOL No. 3 BOYS. SET ON BRICK PIERS 7' ABOVE GROUND.",
+      "use": "School",
+      "floors": 2,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        2200,
+        1550
+      ],
+      "label": "140 / 142",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        2400,
+        1400
+      ],
+      "label": "142",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        2230,
+        2250
+      ],
+      "label": "132 / 134",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        2300,
+        2650
+      ],
+      "label": "S. 128",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 16,
+      "source": "assets",
+      "point_px": [
+        1700,
+        2500
+      ],
+      "label": "SHED RETAIL ICE",
+      "use": "Shed (retail ice)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 17,
+      "source": "assets",
+      "point_px": [
+        2000,
+        2500
+      ],
+      "label": "505",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 18,
+      "source": "assets",
+      "point_px": [
+        1330,
+        2500
+      ],
+      "label": "SHEDS.",
+      "use": "Sheds",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 19,
+      "source": "assets",
+      "point_px": [
+        1120,
+        2550
+      ],
+      "label": "545 / 545½",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 20,
+      "source": "assets",
+      "point_px": [
+        1290,
+        2550
+      ],
+      "label": "547 / 547½",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 21,
+      "source": "assets",
+      "point_px": [
+        900,
+        2500
+      ],
+      "label": "543",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 22,
+      "source": "assets",
+      "point_px": [
+        670,
+        2550
+      ],
+      "label": "541 S.",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 23,
+      "source": "assets",
+      "point_px": [
+        1960,
+        2500
+      ],
+      "label": "569",
+      "use": "Dwelling",
+      "floors": 2,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 24,
+      "source": "assets",
+      "point_px": [
+        1720,
+        2500
+      ],
+      "label": "567",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    }
+  ],
+  "street_width_labels": [],
+  "mapped": []
+}

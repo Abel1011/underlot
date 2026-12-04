@@ -1,0 +1,88 @@
+{
+  "case": "m394_1896",
+  "sides": {
+    "x0": {
+      "street": "St Roch Ave",
+      "typical_ft": 112.0,
+      "edge_px": 819.3,
+      "facing_px": 602.0,
+      "center_px": 481.5,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "33'",
+          "point_px": [
+            480,
+            2040
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "x1": {
+      "street": "Music St",
+      "typical_ft": 50.0,
+      "edge_px": 2257.0,
+      "facing_px": 2553.0,
+      "center_px": 2405.0,
+      "measured_ft": 49.1,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            2400,
+            2080
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 573.0,
+      "facing_px": 121.5,
+      "center_px": 347.2,
+      "measured_ft": 74.9,
+      "labeled_ft": 45.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 66.3,
+      "status": "in doubt",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 1901.8,
+      "facing_px": null,
+      "center_px": 2287.8,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            2400,
+            2080
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

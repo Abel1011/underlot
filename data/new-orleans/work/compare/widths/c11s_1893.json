@@ -10,6 +10,7 @@
       "measured_ft": 45.6,
       "labeled_ft": null,
       "labeled_from": null,
+      "labels_skipped": [],
       "delta_pct": null,
       "status": "no label",
       "center_rule": "midpoint of both edges"
@@ -23,6 +24,7 @@
       "measured_ft": 46.2,
       "labeled_ft": null,
       "labeled_from": null,
+      "labels_skipped": [],
       "delta_pct": null,
       "status": "no label",
       "center_rule": "midpoint of both edges"
@@ -36,6 +38,7 @@
       "measured_ft": null,
       "labeled_ft": 134.0,
       "labeled_from": "label on the sheet",
+      "labels_skipped": [],
       "delta_pct": null,
       "status": "far side not visible",
       "center_rule": "block edge plus half the typical width"
@@ -49,6 +52,7 @@
       "measured_ft": 45.0,
       "labeled_ft": 45.0,
       "labeled_from": "label on the sheet",
+      "labels_skipped": [],
       "delta_pct": 0.1,
       "status": "consistent",
       "center_rule": "midpoint of both edges"

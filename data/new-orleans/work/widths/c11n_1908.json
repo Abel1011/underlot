@@ -1,0 +1,61 @@
+{
+  "case": "c11n_1908",
+  "sides": {
+    "x0": {
+      "street": "Montegut St",
+      "typical_ft": 50.0,
+      "edge_px": 573.5,
+      "facing_px": 313.0,
+      "center_px": 443.2,
+      "measured_ft": 43.4,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Feliciana St",
+      "typical_ft": 50.0,
+      "edge_px": 2134.5,
+      "facing_px": 2368.0,
+      "center_px": 2251.2,
+      "measured_ft": 38.9,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 596.0,
+      "facing_px": 299.0,
+      "center_px": 447.5,
+      "measured_ft": 49.5,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 0.9,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2021.5,
+      "facing_px": 2345.0,
+      "center_px": 2405.9,
+      "measured_ft": null,
+      "labeled_ft": 128.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

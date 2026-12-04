@@ -1,0 +1,105 @@
+{
+  "case": "c07n_1951",
+  "sides": {
+    "x0": {
+      "street": "Franklin Ave",
+      "typical_ft": 60.0,
+      "edge_px": 645.3,
+      "facing_px": 429.0,
+      "center_px": 537.1,
+      "measured_ft": 36.4,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            570,
+            420
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Port St",
+      "typical_ft": 50.0,
+      "edge_px": 2110.5,
+      "facing_px": 2350.0,
+      "center_px": 2230.2,
+      "measured_ft": 40.3,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "42'",
+          "point_px": [
+            2230,
+            575
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 598.5,
+      "facing_px": null,
+      "center_px": 479.5,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            570,
+            420
+          ],
+          "reason": "inside the crossing square of two streets"
+        },
+        {
+          "text": "42'",
+          "point_px": [
+            2230,
+            575
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2025.0,
+      "facing_px": 2248.0,
+      "center_px": 2405.7,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "128'",
+          "point_px": [
+            560,
+            2340
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

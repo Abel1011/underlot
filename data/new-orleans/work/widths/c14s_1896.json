@@ -1,0 +1,61 @@
+{
+  "case": "c14s_1896",
+  "sides": {
+    "x0": {
+      "street": "Louisa St",
+      "typical_ft": 50.0,
+      "edge_px": 579.0,
+      "facing_px": 301.5,
+      "center_px": 440.2,
+      "measured_ft": 45.6,
+      "labeled_ft": 48.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": -5.1,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Piety St",
+      "typical_ft": 50.0,
+      "edge_px": 2007.0,
+      "facing_px": 2262.0,
+      "center_px": 2134.5,
+      "measured_ft": 41.9,
+      "labeled_ft": 42.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": -0.3,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 883.5,
+      "facing_px": 370.5,
+      "center_px": 493.7,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 3268.0,
+      "facing_px": 3543.0,
+      "center_px": 3405.5,
+      "measured_ft": 45.1,
+      "labeled_ft": 45.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 0.3,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

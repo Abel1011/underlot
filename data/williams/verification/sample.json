@@ -1,0 +1,396 @@
+{
+  "seed": 20261203,
+  "city": "williams",
+  "risks": [
+    {
+      "kind": "building",
+      "id": "m5-1948-03",
+      "block": "m5",
+      "year": 1948,
+      "label": "DRY CLEANING · SOLVENT TK.",
+      "use": "Dry cleaner with solvent tank",
+      "crop": "verification/crops/m5-1948-03.jpg",
+      "risk": {
+        "type": "dry_cleaner",
+        "name": "Dry cleaner with solvent tank",
+        "detail": "Dry cleaner with a solvent tank: chlorinated solvents such as PCE"
+      },
+      "read_by": "Claude Haiku",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "building",
+      "id": "m5-1948-06",
+      "block": "m5",
+      "year": 1948,
+      "label": "REP. & STGE GARAGE",
+      "use": "Electrical repair shop + Auto repair",
+      "crop": "verification/crops/m5-1948-06.jpg",
+      "risk": {
+        "type": "auto_repair",
+        "name": "Auto repair",
+        "detail": "Auto repair shop or garage: oils, solvents and metals"
+      },
+      "read_by": "Claude Haiku",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "building",
+      "id": "m5-1948-11",
+      "block": "m5",
+      "year": 1948,
+      "label": "AUTO REPAIR",
+      "use": "Auto repair + Unlabeled annex",
+      "crop": "verification/crops/m5-1948-11.jpg",
+      "risk": {
+        "type": "auto_repair",
+        "name": "Auto repair",
+        "detail": "Auto repair shop or garage: oils, solvents and metals"
+      },
+      "read_by": "Claude Haiku",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "point",
+      "id": "m5-1948-pt01",
+      "block": "m5",
+      "year": 1948,
+      "label": "GASO. TK. IN GR'D",
+      "use": "Buried gasoline tank (on the sidewalk, in front of 107 Railroad Ave) (no color outline: open area)",
+      "crop": "verification/crops/m5-1948-pt01.jpg",
+      "risk": {
+        "type": "gas_station",
+        "name": "Underground gasoline tank",
+        "detail": "Underground gasoline tank: possible leaks into the soil and groundwater"
+      },
+      "read_by": "Claude Opus",
+      "reviewed_by": null
+    },
+    {
+      "kind": "point",
+      "id": "m5-1948-pt02",
+      "block": "m5",
+      "year": 1948,
+      "label": "AUTO SALES & SERVICE",
+      "use": "Auto repair (no color outline: open area)",
+      "crop": "verification/crops/m5-1948-pt02.jpg",
+      "risk": {
+        "type": "auto_repair",
+        "name": "Auto repair",
+        "detail": "Auto repair shop or garage: oils, solvents and metals"
+      },
+      "read_by": "Claude Haiku",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "point",
+      "id": "m5-1948-pt03",
+      "block": "m5",
+      "year": 1948,
+      "label": "GAS & OIL",
+      "use": "Filling station (no color outline: open area)",
+      "crop": "verification/crops/m5-1948-pt03.jpg",
+      "risk": {
+        "type": "gas_station",
+        "name": "Gas station",
+        "detail": "Gas station: possible buried tanks and fuel spills"
+      },
+      "read_by": "Claude Haiku",
+      "reviewed_by": "Claude Opus"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1948-03",
+      "block": "m6",
+      "year": 1948,
+      "label": "GAS & OIL",
+      "use": "Service station (Gas & Oil)",
+      "crop": "verification/crops/m6-1948-03.jpg",
+      "risk": {
+        "type": "gas_station",
+        "name": "Gas station",
+        "detail": "Gas station: possible buried tanks and fuel spills"
+      },
+      "read_by": "Claude Opus",
+      "reviewed_by": null
+    },
+    {
+      "kind": "building",
+      "id": "m6-1948-19",
+      "block": "m6",
+      "year": 1948,
+      "label": "GAS & OIL",
+      "use": "Service station (Gas & Oil)",
+      "crop": "verification/crops/m6-1948-19.jpg",
+      "risk": {
+        "type": "gas_station",
+        "name": "Gas station",
+        "detail": "Gas station: possible buried tanks and fuel spills"
+      },
+      "read_by": "Claude Opus",
+      "reviewed_by": null
+    }
+  ],
+  "random": [
+    {
+      "kind": "building",
+      "id": "m5-1910-12",
+      "block": "m5",
+      "year": 1910,
+      "label": "Printg.",
+      "use": "Print shop",
+      "material": "brick",
+      "floors": 1,
+      "floors_source": "assumed (no number on the sheet)",
+      "risk": null,
+      "crop": "verification/crops/m5-1910-12.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m5-1948-08",
+      "block": "m5",
+      "year": 1948,
+      "label": "S",
+      "use": "Unlabeled annex + Store",
+      "material": "stone",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m5-1948-08.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m5-1948-10",
+      "block": "m5",
+      "year": 1948,
+      "label": "REST.",
+      "use": "Restaurant + Unlabeled annex",
+      "material": "stone",
+      "floors": 2,
+      "floors_source": "derived from the labeled height (18')",
+      "risk": null,
+      "crop": "verification/crops/m5-1948-10.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1892-06",
+      "block": "m6",
+      "year": 1892,
+      "label": "Sal.",
+      "use": "Saloon",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1892-06.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1892-10",
+      "block": "m6",
+      "year": 1892,
+      "label": "T.C.? Cobbler",
+      "use": "Shoe shop (Cobbler) + Unlabeled annex",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1892-10.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1892-14",
+      "block": "m6",
+      "year": 1892,
+      "label": "S.P. Hand Print",
+      "use": "Print shop (?)",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1892-14.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1901-05",
+      "block": "m6",
+      "year": 1901,
+      "label": "Sal. | Sal.",
+      "use": "Saloon + Unlabeled annex",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "assumed (no number on the sheet)",
+      "risk": null,
+      "crop": "verification/crops/m6-1901-05.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1901-07",
+      "block": "m6",
+      "year": 1901,
+      "label": "Liquor Stge | Ice Ho.",
+      "use": "Liquor warehouse + Ice house",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "assumed (no number on the sheet)",
+      "risk": null,
+      "crop": "verification/crops/m6-1901-07.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1901-14",
+      "block": "m6",
+      "year": 1901,
+      "label": "Sal. & Gambling",
+      "use": "Saloon",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "assumed (no number on the sheet)",
+      "risk": null,
+      "crop": "verification/crops/m6-1901-14.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1901-28",
+      "block": "m6",
+      "year": 1901,
+      "label": "Rest",
+      "use": "Restaurant",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "assumed (no number on the sheet)",
+      "risk": null,
+      "crop": "verification/crops/m6-1901-28.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1910-08",
+      "block": "m6",
+      "year": 1910,
+      "label": "Whol. Liquors",
+      "use": "Wholesale liquors",
+      "material": "brick",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1910-08.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1910-11",
+      "block": "m6",
+      "year": 1910,
+      "label": "Ir. Cl.",
+      "use": "Annex",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1910-11.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1910-28",
+      "block": "m6",
+      "year": 1910,
+      "label": "1 (contorno punteado)",
+      "use": "Open shed",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1910-28.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1948-01",
+      "block": "m6",
+      "year": 1948,
+      "label": "1",
+      "use": "Unlabeled annex",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1948-01.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1948-08",
+      "block": "m6",
+      "year": 1948,
+      "label": "MDSE. STGE. | A | CONC.",
+      "use": "Merchandise storage + Private garage (A = auto) + Annex",
+      "material": "stone",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1948-08.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1948-10",
+      "block": "m6",
+      "year": 1948,
+      "label": "S · BR. 2D · ROOMG. 2D",
+      "use": "Store with rooms for rent above",
+      "material": "brick",
+      "floors": 2,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1948-10.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1948-13",
+      "block": "m6",
+      "year": 1948,
+      "label": "S",
+      "use": "Store",
+      "material": "brick",
+      "floors": 2,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1948-13.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1948-15",
+      "block": "m6",
+      "year": 1948,
+      "label": "S",
+      "use": "Store",
+      "material": "stone",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1948-15.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1948-16",
+      "block": "m6",
+      "year": 1948,
+      "label": "2 · BR. ON 2ND",
+      "use": "Unlabeled",
+      "material": "brick",
+      "floors": 2,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1948-16.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1948-18",
+      "block": "m6",
+      "year": 1948,
+      "label": "C.B.",
+      "use": "Unlabeled (concrete blocks, divided into units C and B)",
+      "material": "stone",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1948-18.jpg"
+    }
+  ]
+}

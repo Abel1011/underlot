@@ -1,0 +1,61 @@
+{
+  "case": "m395_1893",
+  "sides": {
+    "x0": {
+      "street": "Music St",
+      "typical_ft": 50.0,
+      "edge_px": 673.7,
+      "facing_px": 307.7,
+      "center_px": 490.7,
+      "measured_ft": 59.3,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 21.0,
+      "status": "in doubt",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Franklin Ave",
+      "typical_ft": 60.0,
+      "edge_px": 2417.6,
+      "facing_px": null,
+      "center_px": 2602.8,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 586.6,
+      "facing_px": null,
+      "center_px": 463.1,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 1889.7,
+      "facing_px": null,
+      "center_px": 2284.9,
+      "measured_ft": null,
+      "labeled_ft": 127.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

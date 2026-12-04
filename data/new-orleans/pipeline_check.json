@@ -1,12 +1,14 @@
 {
   "date": "2026-12-03",
   "city": "new-orleans",
-  "rule": "A new reading and a reading of assets/ are compared when they fall on the same traced outline. Within an outline the readings are paired one to one, best label similarity first (on the label key below). A pair matches in `label` when the label keys are equal. The label key is the label in uppercase with house numbers and address ranges removed (3 to 5 digits, with a range such as -02, a fraction such as 1/3 or a half sign), parentheses left empty removed, punctuation and spaces removed, and repeated abbreviations collapsed (\"D D\" and \"D\" give the same key). `label_exact` also counts the pairs whose labels are equal as text, after uppercasing and keeping only letters and digits. A pair matches in `use` when the texts are equal in that same way, and in `risk` when the risk types are equal (null counts as a value). Readings that find no partner are counted as only_new or only_assets, and readings outside every outline are counted apart. Risks are matched by the building (outline) or point they land on.",
+  "rule": "A new reading and a reading of assets/ are compared when they fall on the same traced outline. Within an outline the readings are paired one to one, best label similarity first (on the label key below). `label_pairs` counts the pairs where both readings have a label (not empty); `label_match` counts, among those pairs, the ones whose label keys are equal; `label_match_all` is the same count over every compared pair (the figure before labels were required). The label key is the label in uppercase with house numbers and address ranges removed (3 to 5 digits, with a range such as -02, a fraction such as 1/3 or a half sign), parentheses left empty removed, punctuation and spaces removed, and repeated abbreviations collapsed (\"D D\" and \"D\" give the same key). `label_exact` also counts the pairs whose labels are equal as text, after uppercasing and keeping only letters and digits. A pair matches in `use` when the texts are equal in that same way, and in `risk` when the risk types are equal (null counts as a value). Readings that find no partner are counted as only_new or only_assets, and readings outside every outline are counted apart. Risks are matched by the building (outline) or point they land on.",
   "reviewer": "Claude Opus",
   "cases": {
     "c11s_1893": {
       "compared": 85,
+      "label_pairs": 41,
       "label_match": 2,
+      "label_match_all": 2,
       "label_exact": 2,
       "use_match": 2,
       "risk_match": 85,
@@ -21,7 +23,9 @@
     },
     "c11s_1896": {
       "compared": 69,
+      "label_pairs": 69,
       "label_match": 66,
+      "label_match_all": 66,
       "label_exact": 1,
       "use_match": 67,
       "risk_match": 69,
@@ -36,7 +40,9 @@
     },
     "c11s_1908": {
       "compared": 75,
+      "label_pairs": 75,
       "label_match": 68,
+      "label_match_all": 68,
       "label_exact": 3,
       "use_match": 71,
       "risk_match": 75,
@@ -51,10 +57,12 @@
     },
     "c11s_1951": {
       "compared": 57,
+      "label_pairs": 57,
       "label_match": 46,
+      "label_match_all": 46,
       "label_exact": 7,
       "use_match": 41,
-      "risk_match": 56,
+      "risk_match": 57,
       "only_new": 37,
       "only_assets": 1,
       "readings_new": 111,
@@ -66,7 +74,9 @@
     },
     "c14n_1896": {
       "compared": 42,
+      "label_pairs": 42,
       "label_match": 29,
+      "label_match_all": 29,
       "label_exact": 16,
       "use_match": 25,
       "risk_match": 42,
@@ -81,7 +91,9 @@
     },
     "c14n_1908": {
       "compared": 24,
+      "label_pairs": 21,
       "label_match": 20,
+      "label_match_all": 20,
       "label_exact": 0,
       "use_match": 20,
       "risk_match": 24,
@@ -95,13 +107,15 @@
       "location_error_m_new": 1.36
     },
     "c14n_1951": {
-      "compared": 22,
-      "label_match": 20,
+      "compared": 23,
+      "label_pairs": 23,
+      "label_match": 21,
+      "label_match_all": 21,
       "label_exact": 1,
-      "use_match": 22,
-      "risk_match": 22,
-      "only_new": 10,
-      "only_assets": 1,
+      "use_match": 23,
+      "risk_match": 23,
+      "only_new": 9,
+      "only_assets": 0,
       "readings_new": 43,
       "readings_assets": 24,
       "outside_new": 11,
@@ -111,13 +125,15 @@
     }
   },
   "totals": {
-    "compared": 374,
-    "label_match": 251,
+    "compared": 375,
+    "label_pairs": 328,
+    "label_match": 252,
+    "label_match_all": 252,
     "label_exact": 30,
-    "use_match": 248,
-    "risk_match": 373,
-    "only_new": 179,
-    "only_assets": 12,
+    "use_match": 249,
+    "risk_match": 375,
+    "only_new": 178,
+    "only_assets": 11,
     "outside_new": 158,
     "outside_assets": 12,
     "readings_new": 711,
@@ -144,14 +160,6 @@
       {
         "block": "c11s",
         "year": 1951,
-        "label": "FILLG STA. CONC. FL. C.B.?",
-        "type": "gas_station",
-        "name": "Gas station",
-        "where": "c11s-1951-21"
-      },
-      {
-        "block": "c11s",
-        "year": 1951,
         "label": "S  DRY CLEAN'G. CONC. SOLVENT TK FL. 1ST.",
         "type": "dry_cleaner",
         "name": "Dry cleaner with solvent tank",
@@ -163,7 +171,7 @@
         "label": "FILLG. STA. CONC. FL. 1ST",
         "type": "gas_station",
         "name": "Gas station",
-        "where": "c14n-1951-49"
+        "where": "c14n-1951-51"
       }
     ],
     "new": [
@@ -200,33 +208,7 @@
         "where": "c14n-1951-51"
       }
     ],
-    "only_in_new": [
-      {
-        "block": "c14n",
-        "year": 1951,
-        "label": "FILL'G STA. CONC. FL. 1ST",
-        "type": "gas_station",
-        "name": "Gas station",
-        "where": "c14n-1951-51"
-      }
-    ],
-    "only_in_assets": [
-      {
-        "block": "c11s",
-        "year": 1951,
-        "label": "FILLG STA. CONC. FL. C.B.?",
-        "type": "gas_station",
-        "name": "Gas station",
-        "where": "c11s-1951-21"
-      },
-      {
-        "block": "c14n",
-        "year": 1951,
-        "label": "FILLG. STA. CONC. FL. 1ST",
-        "type": "gas_station",
-        "name": "Gas station",
-        "where": "c14n-1951-49"
-      }
-    ]
+    "only_in_new": [],
+    "only_in_assets": []
   }
 }

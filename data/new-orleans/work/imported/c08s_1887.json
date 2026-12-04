@@ -1,0 +1,642 @@
+{
+  "case": "c08s_1887",
+  "reader": "Claude Sonnet",
+  "source": "assets",
+  "path": "assets/new-orleans/readings/c08s_1887.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        678,
+        973
+      ],
+      "label": "658",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        673,
+        1075
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        843,
+        903
+      ],
+      "label": "660 D.",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        833,
+        1173
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        1038,
+        1033
+      ],
+      "label": "662",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        1278,
+        898
+      ],
+      "label": "BL. SM.",
+      "use": "Blacksmith shop",
+      "floors": 1,
+      "color": "gray",
+      "roof": "shingle",
+      "risk": "foundry",
+      "sure": false
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        1353,
+        1083
+      ],
+      "label": "666",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        1563,
+        1183
+      ],
+      "label": "668",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        1753,
+        950
+      ],
+      "label": "670",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        1753,
+        1090
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        2123,
+        923
+      ],
+      "label": "S.",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        2073,
+        1173
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        698,
+        1540
+      ],
+      "label": "739",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        848,
+        1540
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        1178,
+        1530
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        698,
+        1710
+      ],
+      "label": "737",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 16,
+      "source": "assets",
+      "point_px": [
+        898,
+        1710
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 17,
+      "source": "assets",
+      "point_px": [
+        1298,
+        1750
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 18,
+      "source": "assets",
+      "point_px": [
+        698,
+        1900
+      ],
+      "label": "735",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 19,
+      "source": "assets",
+      "point_px": [
+        1118,
+        1880
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 20,
+      "source": "assets",
+      "point_px": [
+        698,
+        2040
+      ],
+      "label": "733",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 21,
+      "source": "assets",
+      "point_px": [
+        748,
+        2230
+      ],
+      "label": "731 1/2, 731",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 22,
+      "source": "assets",
+      "point_px": [
+        758,
+        2435
+      ],
+      "label": "729 1/2, 729",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 23,
+      "source": "assets",
+      "point_px": [
+        1953,
+        1530
+      ],
+      "label": "134",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 24,
+      "source": "assets",
+      "point_px": [
+        2033,
+        1710
+      ],
+      "label": "132",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 25,
+      "source": "assets",
+      "point_px": [
+        2053,
+        1860
+      ],
+      "label": "130",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 26,
+      "source": "assets",
+      "point_px": [
+        1923,
+        2040
+      ],
+      "label": "128",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 27,
+      "source": "assets",
+      "point_px": [
+        1953,
+        2200
+      ],
+      "label": "126",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 28,
+      "source": "assets",
+      "point_px": [
+        1953,
+        2400
+      ],
+      "label": "124 1/2, 124",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 29,
+      "source": "assets",
+      "point_px": [
+        1943,
+        2540
+      ],
+      "label": "122",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 30,
+      "source": "assets",
+      "point_px": [
+        613,
+        3105
+      ],
+      "label": "S.",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 31,
+      "source": "assets",
+      "point_px": [
+        718,
+        3115
+      ],
+      "label": "",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 32,
+      "source": "assets",
+      "point_px": [
+        843,
+        3035
+      ],
+      "label": "651",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 33,
+      "source": "assets",
+      "point_px": [
+        1018,
+        3035
+      ],
+      "label": "653",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 34,
+      "source": "assets",
+      "point_px": [
+        1188,
+        3035
+      ],
+      "label": "655",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 35,
+      "source": "assets",
+      "point_px": [
+        1403,
+        3035
+      ],
+      "label": "657",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 36,
+      "source": "assets",
+      "point_px": [
+        1533,
+        3035
+      ],
+      "label": "659",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 37,
+      "source": "assets",
+      "point_px": [
+        1733,
+        3035
+      ],
+      "label": "661",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 38,
+      "source": "assets",
+      "point_px": [
+        1903,
+        2855
+      ],
+      "label": "663",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 39,
+      "source": "assets",
+      "point_px": [
+        2083,
+        3135
+      ],
+      "label": "663 1/2 (1 1/2)",
+      "use": "Unlabeled building (probably a dwelling)",
+      "floors": 1.5,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 40,
+      "source": "assets",
+      "point_px": [
+        568,
+        2635
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 41,
+      "source": "assets",
+      "point_px": [
+        848,
+        2635
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 42,
+      "source": "assets",
+      "point_px": [
+        1018,
+        2635
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 43,
+      "source": "assets",
+      "point_px": [
+        1188,
+        2635
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    }
+  ],
+  "street_width_labels": [
+    {
+      "text": "42'",
+      "point_px": [
+        463,
+        888
+      ]
+    },
+    {
+      "text": "46'",
+      "point_px": [
+        2303,
+        908
+      ]
+    }
+  ],
+  "mapped": []
+}

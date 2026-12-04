@@ -1,0 +1,50 @@
+[
+  {
+    "id": "new-orleans",
+    "name": "New Orleans, Louisiana",
+    "short_name": "New Orleans",
+    "description": "St. Claude Ave corridor (Marigny, St. Roch and Bywater): 27 blocks between Elysian Fields Ave and Desire St.",
+    "center": [
+      -90.051,
+      29.969
+    ],
+    "tank_registry": {
+      "name": "LDEQ underground storage tank records (EDMS, Louisiana)",
+      "url": "https://edms.deq.louisiana.gov",
+      "note": "Search by address or site name; records that are not online can be requested as a public records request."
+    },
+    "located_sheets": 1711,
+    "blocks_processed": 27,
+    "years": [
+      1887,
+      1893,
+      1896,
+      1908,
+      1951
+    ]
+  },
+  {
+    "id": "williams",
+    "name": "Williams, Arizona",
+    "short_name": "Williams",
+    "description": "Downtown Williams on Route 66: blocks 5 and 6 between Railroad Ave and Bill Williams Ave.",
+    "center": [
+      -112.18795,
+      35.25093
+    ],
+    "tank_registry": {
+      "name": "ADEQ leaking underground storage tank list (Arizona)",
+      "url": "https://azdeq.gov/node/5815",
+      "note": "Search by address and download as Excel; there is also a map of confirmed leak sites."
+    },
+    "located_sheets": 31,
+    "blocks_processed": 2,
+    "years": [
+      1892,
+      1898,
+      1901,
+      1910,
+      1948
+    ]
+  }
+]

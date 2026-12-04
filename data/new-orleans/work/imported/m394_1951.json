@@ -1,0 +1,409 @@
+{
+  "case": "m394_1951",
+  "reader": "Claude Opus",
+  "source": "assets",
+  "path": "assets/new-orleans/readings/m394_1951.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        693,
+        1926
+      ],
+      "label": "PAINTS · S",
+      "use": "Paint store (store)",
+      "floors": 2,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "2401-2403 St Claude Ave (corner of St Roch)"
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        923,
+        1906
+      ],
+      "label": "D D",
+      "use": "Double dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "2405-2407 St Claude Ave"
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        1123,
+        1906
+      ],
+      "label": "S · OFF. & D",
+      "use": "Store, office and dwelling",
+      "floors": 2,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "2409-2411 St Claude Ave"
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        1323,
+        1906
+      ],
+      "label": "D D",
+      "use": "Double dwelling",
+      "floors": 2,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "2415-2417 St Claude Ave"
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        1523,
+        1916
+      ],
+      "label": "D D",
+      "use": "Double dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "2419-2421 St Claude Ave"
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        1733,
+        1936
+      ],
+      "label": "REST",
+      "use": "Restaurant",
+      "floors": 2,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "2423-2425 St Claude Ave"
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        1923,
+        1776
+      ],
+      "label": "A UNDER · D",
+      "use": "Dwelling with garage below",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "2429 St Claude Ave"
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        2163,
+        1926
+      ],
+      "label": "PAINTS · S",
+      "use": "Paint store (store)",
+      "floors": 2,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "2433-2435 St Claude Ave (corner of Music)"
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        693,
+        1486
+      ],
+      "label": "S S · C.B.",
+      "use": "Stores",
+      "floors": 2,
+      "material_label": "C.B.",
+      "material": "concrete",
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1107-1109 St Roch Ave"
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        683,
+        1676
+      ],
+      "label": "A",
+      "use": "Private garage",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1105 St Roch Ave"
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        693,
+        1296
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1117 St Roch Ave"
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        1083,
+        1296
+      ],
+      "label": "STGE",
+      "use": "Storage",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1117½ St Roch Ave (rear)"
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        693,
+        1156
+      ],
+      "label": "D D",
+      "use": "Double dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1119-1121 St Roch Ave"
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        693,
+        1031
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1123 St Roch Ave"
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        693,
+        826
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1127 St Roch Ave"
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        793,
+        666
+      ],
+      "label": "D D",
+      "use": "Double dwelling",
+      "floors": 2,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1129-1131 St Roch Ave"
+    },
+    {
+      "index": 16,
+      "source": "assets",
+      "point_px": [
+        1203,
+        736
+      ],
+      "label": "A & D",
+      "use": "Garage and dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "Marais St"
+    },
+    {
+      "index": 17,
+      "source": "assets",
+      "point_px": [
+        1283,
+        1006
+      ],
+      "label": "A · 3 CARS",
+      "use": "Private garage (3 cars)",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "block interior"
+    },
+    {
+      "index": 18,
+      "source": "assets",
+      "point_px": [
+        1433,
+        726
+      ],
+      "label": "D D",
+      "use": "Double dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "2416-2418 Marais St"
+    },
+    {
+      "index": 19,
+      "source": "assets",
+      "point_px": [
+        2063,
+        626
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "2426 Marais St"
+    },
+    {
+      "index": 20,
+      "source": "assets",
+      "point_px": [
+        2193,
+        626
+      ],
+      "label": "S",
+      "use": "Store",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "corner of Marais and Music"
+    },
+    {
+      "index": 21,
+      "source": "assets",
+      "point_px": [
+        2173,
+        926
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1124 Music St"
+    },
+    {
+      "index": 22,
+      "source": "assets",
+      "point_px": [
+        2173,
+        1086
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1118-1120 Music St"
+    },
+    {
+      "index": 23,
+      "source": "assets",
+      "point_px": [
+        2173,
+        1246
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1116 Music St"
+    },
+    {
+      "index": 24,
+      "source": "assets",
+      "point_px": [
+        2173,
+        1326
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1114 Music St"
+    },
+    {
+      "index": 25,
+      "source": "assets",
+      "point_px": [
+        2173,
+        1521
+      ],
+      "label": "A",
+      "use": "Private garage",
+      "floors": 1,
+      "sure": true,
+      "year": 1951,
+      "block": "m394",
+      "address": "1110-1112 Music St"
+    }
+  ],
+  "street_width_labels": [],
+  "mapped": [
+    {
+      "index": 11,
+      "field": "address",
+      "from": "1117½ St Roch Ave (fondo)",
+      "to": "1117½ St Roch Ave (rear)"
+    }
+  ]
+}

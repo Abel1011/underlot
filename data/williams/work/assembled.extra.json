@@ -1,0 +1,1238 @@
+{
+  "_point_px": {
+    "m5-1948-pt01": [
+      1035,
+      937
+    ],
+    "m5-1948-pt02": [
+      1523,
+      1752
+    ],
+    "m5-1948-pt03": [
+      1823,
+      1812
+    ]
+  },
+  "_mapped": [
+    {
+      "case": "m6_1910",
+      "index": 10,
+      "field": "address",
+      "from": "lote 6 (fondo)",
+      "to": "lote 6 (rear)"
+    },
+    {
+      "case": "m6_1910",
+      "index": 11,
+      "field": "address",
+      "from": "lote 5 (fondo)",
+      "to": "lote 5 (rear)"
+    },
+    {
+      "case": "m6_1910",
+      "index": 15,
+      "field": "address",
+      "from": "lote 4 (fondo)",
+      "to": "lote 4 (rear)"
+    },
+    {
+      "case": "m6_1910",
+      "index": 22,
+      "field": "address",
+      "from": "lote 51 (fondo)",
+      "to": "lote 51 (rear)"
+    },
+    {
+      "case": "m6_1910",
+      "index": 23,
+      "field": "address",
+      "from": "lote 39 (fondo)",
+      "to": "lote 39 (rear)"
+    },
+    {
+      "case": "m6_1948",
+      "index": 1,
+      "field": "address",
+      "from": "101 N 1st St (fondo)",
+      "to": "101 N 1st St (rear)"
+    },
+    {
+      "case": "m6_1948",
+      "index": 9,
+      "field": "address",
+      "from": "125 Railroad Ave (fondo)",
+      "to": "125 Railroad Ave (rear)"
+    }
+  ],
+  "_owners": {
+    "m6_1892": [
+      {
+        "index": 0,
+        "outline": "m6-1892-01",
+        "label": "Sal. D.S.P.",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "m6-1892-02",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "m6-1892-03",
+        "label": "D",
+        "use": "Dwelling",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": null,
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "m6-1892-04",
+        "label": "Sal. D.S.P.",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "m6-1892-05",
+        "label": "Rest'r'nt",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "m6-1892-05",
+        "label": "Vac.",
+        "use": "Empty",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "m6-1892-05",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "m6-1892-06",
+        "label": "Sal.",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": null,
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": null,
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "m6-1892-07",
+        "label": "Rest'r't",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "m6-1892-08",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "m6-1892-10",
+        "label": "T.C.? Cobbler",
+        "use": "Shoe shop (Cobbler)",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "m6-1892-10",
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "m6-1892-12",
+        "label": "Meat",
+        "use": "Butcher shop",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "m6-1892-09",
+        "label": "Ice Ho.",
+        "use": "Ice warehouse",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "m6-1892-09",
+        "label": "Liquor Storage",
+        "use": "Liquor warehouse",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": null,
+        "label": "",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "m6-1892-13",
+        "label": "S.P. Mill'y",
+        "use": "?",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "m6-1892-14",
+        "label": "S.P. Hand Print",
+        "use": "Print shop (?)",
+        "risk": null
+      }
+    ],
+    "m6_1898": [
+      {
+        "index": 0,
+        "outline": "m6-1898-02",
+        "label": "Sal. & Liquors",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "m6-1898-03",
+        "label": "Rest",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "m6-1898-03",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "m6-1898-01",
+        "label": "Ice Ho.",
+        "use": "Ice warehouse",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "m6-1898-01",
+        "label": "Liquor Stge",
+        "use": "Liquor store",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "m6-1898-04",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "m6-1898-05",
+        "label": "Chine Laundry",
+        "use": "Laundry",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "m6-1898-07",
+        "label": "Sal. Lodgings 2°",
+        "use": "Rooms with saloon",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "m6-1898-06",
+        "label": "Stge",
+        "use": "Storehouse",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": null,
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "m6-1898-10",
+        "label": "Sal, Rest. & Gamblg",
+        "use": "Saloon, restaurant and casino",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "m6-1898-11",
+        "label": "Sal, Rest. & Gamblg",
+        "use": "Saloon, restaurant and casino",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "m6-1898-08",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "m6-1898-09",
+        "label": "SP",
+        "use": "Unidentified (SP)",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": null,
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "m6-1898-12",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": null,
+        "label": "SP",
+        "use": "Unidentified (SP)",
+        "risk": null
+      }
+    ],
+    "m6_1901": [
+      {
+        "index": 0,
+        "outline": "m6-1901-01",
+        "label": "S.",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "m6-1901-03",
+        "label": "Rest",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "m6-1901-02",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "m6-1901-03",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "m6-1901-04",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": null,
+        "label": "Carptr",
+        "use": "Carpentry shop",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": null,
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "m6-1901-05",
+        "label": "Sal.",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "m6-1901-05",
+        "label": "Sal.",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "m6-1901-05",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "m6-1901-06",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "m6-1901-05",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": null,
+        "label": "Chine Laundry",
+        "use": "Laundry",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": null,
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "m6-1901-08",
+        "label": "Vac. / B & S / G.F.B.",
+        "use": "?",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "m6-1901-07",
+        "label": "Liquor Stge",
+        "use": "Liquor warehouse",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "m6-1901-07",
+        "label": "Ice Ho.",
+        "use": "Ice house",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "m6-1901-09",
+        "label": "Sal. & Liquors",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": null,
+        "label": null,
+        "use": "?",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "m6-1901-11",
+        "label": "Sal. & Gambling",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "m6-1901-11",
+        "label": "Rest",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": "m6-1901-10",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": "m6-1901-12",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": "m6-1901-13",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": "m6-1901-14",
+        "label": "Sal. & Gambling",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 25,
+        "outline": "m6-1901-15",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 26,
+        "outline": "m6-1901-16",
+        "label": "Bed Rms.",
+        "use": "Rooms",
+        "risk": null
+      },
+      {
+        "index": 27,
+        "outline": "m6-1901-18",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 28,
+        "outline": "m6-1901-19",
+        "label": "Stge",
+        "use": "Warehouse",
+        "risk": null
+      },
+      {
+        "index": 29,
+        "outline": "m6-1901-20",
+        "label": "Tailor",
+        "use": "Tailor shop",
+        "risk": null
+      },
+      {
+        "index": 30,
+        "outline": "m6-1901-17",
+        "label": "Sal. Lodgings 2o.",
+        "use": "Saloon with lodging",
+        "risk": null
+      },
+      {
+        "index": 31,
+        "outline": "m6-1901-21",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 32,
+        "outline": "m6-1901-23",
+        "label": "Rest.",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 33,
+        "outline": "m6-1901-27",
+        "label": "Sal. Rest. & Gamblg",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 34,
+        "outline": "m6-1901-28",
+        "label": "Rest",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 35,
+        "outline": "m6-1901-32",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 36,
+        "outline": "m6-1901-24",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 37,
+        "outline": null,
+        "label": "SP",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 38,
+        "outline": null,
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 39,
+        "outline": "m6-1901-26",
+        "label": null,
+        "use": "Unlabeled building",
+        "risk": null
+      },
+      {
+        "index": 40,
+        "outline": "m6-1901-33",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 41,
+        "outline": null,
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 42,
+        "outline": "m6-1901-22",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      }
+    ],
+    "m6_1910": [
+      {
+        "index": 0,
+        "outline": "m6-1910-01",
+        "label": "Cobbler",
+        "use": "Shoe shop",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": null,
+        "label": "Rest. on wheels",
+        "use": "Restaurant on wheels (railcar)",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "m6-1910-02",
+        "label": "Sal.",
+        "use": "Saloon (saloon)",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "m6-1910-03",
+        "label": "Rms.",
+        "use": "Rooms for rent",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "m6-1910-05",
+        "label": "Sal.",
+        "use": "Saloon (saloon)",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "m6-1910-04",
+        "label": "Rms.",
+        "use": "Rooms for rent",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "m6-1910-06",
+        "label": "Rest.",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "m6-1910-07",
+        "label": "Ir. Cl.",
+        "use": "Annex",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "m6-1910-08",
+        "label": "Whol. Liquors",
+        "use": "Wholesale liquors",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "m6-1910-09",
+        "label": "Gen'l S.",
+        "use": "General storehouse",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "m6-1910-11",
+        "label": "Ir. Cl.",
+        "use": "Annex",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "m6-1910-12",
+        "label": "Ir. Cl.",
+        "use": "Annex",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "m6-1910-13",
+        "label": "Sal. · Br. 2d",
+        "use": "Saloon (saloon)",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "m6-1910-14",
+        "label": "Bed Rms. · No Ch.",
+        "use": "Dormitories",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "m6-1910-16",
+        "label": "Sal. · Br. 2d",
+        "use": "Saloon (saloon)",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": null,
+        "label": "Ir. Cl.",
+        "use": "Annex",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": "m6-1910-17",
+        "label": "Tailor",
+        "use": "Tailor shop",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "m6-1910-19",
+        "label": "Rest.",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "m6-1910-23",
+        "label": "Sal.",
+        "use": "Saloon (saloon)",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "m6-1910-24",
+        "label": "Barber · Ir. Cl.",
+        "use": "Barber shop",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "m6-1910-21",
+        "label": "Ir. Cl.",
+        "use": "Annex",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": "m6-1910-22",
+        "label": "Drugs · Ir. Cl.",
+        "use": "Drugstore",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": "m6-1910-28",
+        "label": "1 (contorno punteado)",
+        "use": "Open shed",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": "m6-1910-18",
+        "label": "1 x",
+        "use": "Frame annex",
+        "risk": null
+      }
+    ],
+    "m6_1948": [
+      {
+        "index": 0,
+        "outline": "m6-1948-03",
+        "label": "GAS & OIL",
+        "use": "Service station (Gas & Oil)",
+        "risk": "gas_station"
+      },
+      {
+        "index": 1,
+        "outline": "m6-1948-01",
+        "label": "1",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "m6-1948-04",
+        "label": "REST.",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "m6-1948-05",
+        "label": "REST.",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "m6-1948-05",
+        "label": "1",
+        "use": "Unlabeled",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "m6-1948-05",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "m6-1948-06",
+        "label": "1",
+        "use": "Unlabeled (text covered by a patch)",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "m6-1948-05",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "m6-1948-08",
+        "label": "MDSE. STGE.",
+        "use": "Merchandise storage",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "m6-1948-08",
+        "label": "A",
+        "use": "Private garage (A = auto)",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "m6-1948-07",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "m6-1948-08",
+        "label": "CONC.",
+        "use": "Annex",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "m6-1948-09",
+        "label": "1 CONC.",
+        "use": "Annex",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "m6-1948-10",
+        "label": "S · BR. 2D · ROOMG. 2D",
+        "use": "Store with rooms for rent above",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "m6-1948-13",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "m6-1948-16",
+        "label": "2 · BR. ON 2ND",
+        "use": "Unlabeled",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": null,
+        "label": "2x",
+        "use": "Frame annex (stairs or porch)",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": "m6-1948-15",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": "m6-1948-17",
+        "label": "ONE S",
+        "use": "One-story store",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": "m6-1948-18",
+        "label": "C.B.",
+        "use": "Unlabeled (concrete blocks, divided into units C and B)",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": "m6-1948-19",
+        "label": "GAS & OIL",
+        "use": "Service station (Gas & Oil)",
+        "risk": "gas_station"
+      }
+    ],
+    "m5_1910": [
+      {
+        "index": 0,
+        "outline": "m5-1910-01",
+        "label": "Sal.",
+        "use": "Saloon",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "m5-1910-01",
+        "label": "Rest.",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 2,
+        "outline": "m5-1910-04",
+        "label": "Rest.",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "m5-1910-05",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "m5-1910-06",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 5,
+        "outline": "m5-1910-07",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "m5-1910-02",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "m5-1910-08",
+        "label": "Off. & Furn'g. W.Ho.",
+        "use": "Office and warehouse",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "m5-1910-09",
+        "label": "Drugs",
+        "use": "Drugstore",
+        "risk": null
+      },
+      {
+        "index": 9,
+        "outline": "m5-1910-11",
+        "label": "G.F.G.",
+        "use": "?",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": "m5-1910-12",
+        "label": "Printg.",
+        "use": "Print shop",
+        "risk": null
+      },
+      {
+        "index": 11,
+        "outline": "m5-1910-11",
+        "label": "Teleg. Off.",
+        "use": "Telegraph office",
+        "risk": null
+      },
+      {
+        "index": 12,
+        "outline": "m5-1910-11",
+        "label": "Stge.",
+        "use": "Storehouse",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "m5-1910-14",
+        "label": "Bank",
+        "use": "Bank",
+        "risk": null
+      }
+    ],
+    "m5_1948": [
+      {
+        "index": 0,
+        "outline": "m5-1948-06",
+        "label": "ELEC. REP.",
+        "use": "Electrical repair shop",
+        "risk": null
+      },
+      {
+        "index": 1,
+        "outline": "m5-1948-06",
+        "label": "REP. & STGE GARAGE (30 CARS, IRON POSTS, CONC. FL...)",
+        "use": "Auto repair",
+        "risk": "auto_repair"
+      },
+      {
+        "index": 2,
+        "outline": "m5-1948-08",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 3,
+        "outline": "m5-1948-01",
+        "label": "BANK",
+        "use": "Bank",
+        "risk": null
+      },
+      {
+        "index": 4,
+        "outline": "m5-1948-03",
+        "label": "DRY CLEANING · SOLVENT TK.",
+        "use": "Dry cleaner with solvent tank",
+        "risk": "dry_cleaner"
+      },
+      {
+        "index": 5,
+        "outline": "m5-1948-04",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 6,
+        "outline": "m5-1948-07",
+        "label": "VAC.",
+        "use": "No use (vacant)",
+        "risk": null
+      },
+      {
+        "index": 7,
+        "outline": "m5-1948-08",
+        "label": "S",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 8,
+        "outline": "m5-1948-11",
+        "label": "AUTO REPAIR",
+        "use": "Auto repair",
+        "risk": "auto_repair"
+      },
+      {
+        "index": 9,
+        "outline": "m5-1948-11",
+        "label": "LR. (partial, illegible)",
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 10,
+        "outline": null,
+        "label": "AUTO SALES & SERVICE",
+        "use": "Auto repair",
+        "risk": "auto_repair"
+      },
+      {
+        "index": 11,
+        "outline": null,
+        "label": "GAS & OIL",
+        "use": "Filling station",
+        "risk": "gas_station"
+      },
+      {
+        "index": 12,
+        "outline": "m5-1948-10",
+        "label": "REST.",
+        "use": "Restaurant",
+        "risk": null
+      },
+      {
+        "index": 13,
+        "outline": "m5-1948-10",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 14,
+        "outline": "m5-1948-09",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 15,
+        "outline": "m5-1948-09",
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 16,
+        "outline": null,
+        "label": "? (HEAD, very blurry)",
+        "use": "No legible use",
+        "risk": null
+      },
+      {
+        "index": 17,
+        "outline": null,
+        "label": "BANQUET HALL & LODGE RMS",
+        "use": "Banquet hall and lodge rooms",
+        "risk": null
+      },
+      {
+        "index": 18,
+        "outline": null,
+        "label": "FURNI. SOME PAINT",
+        "use": "Store",
+        "risk": null
+      },
+      {
+        "index": 19,
+        "outline": null,
+        "label": "COAL",
+        "use": "Warehouse",
+        "risk": null
+      },
+      {
+        "index": 20,
+        "outline": null,
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 21,
+        "outline": null,
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 22,
+        "outline": null,
+        "label": "STAIRS",
+        "use": "Unlabeled annex (stairs)",
+        "risk": null
+      },
+      {
+        "index": 23,
+        "outline": null,
+        "label": null,
+        "use": "Unlabeled annex",
+        "risk": null
+      },
+      {
+        "index": 24,
+        "outline": null,
+        "label": "REST.",
+        "use": "Restaurant",
+        "risk": null
+      }
+    ]
+  }
+}

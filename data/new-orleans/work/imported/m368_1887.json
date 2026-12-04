@@ -1,0 +1,372 @@
+{
+  "case": "m368_1887",
+  "reader": "Claude Sonnet",
+  "source": "assets",
+  "path": "assets/new-orleans/readings/m368_1887.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        713,
+        1063
+      ],
+      "label": "626",
+      "use": "Unlabeled annex",
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        713,
+        1213
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        903,
+        1083
+      ],
+      "label": "628",
+      "use": "Unlabeled annex",
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        903,
+        1230
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        1103,
+        1083
+      ],
+      "label": "630",
+      "use": "Unlabeled annex",
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        1113,
+        1223
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        1293,
+        1083
+      ],
+      "label": "632",
+      "use": "Unlabeled annex",
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        1293,
+        1230
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": false
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        1442,
+        1083
+      ],
+      "label": "634",
+      "use": "Unlabeled annex",
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        1812,
+        1060
+      ],
+      "label": "S. (corner, store)",
+      "use": "Store",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "composition",
+      "sure": false
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        1562,
+        975
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        773,
+        1482
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        1043,
+        1642
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 2,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        773,
+        1812
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        943,
+        1802
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        1023,
+        1822
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 16,
+      "source": "assets",
+      "point_px": [
+        773,
+        1982
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 17,
+      "source": "assets",
+      "point_px": [
+        773,
+        2132
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 18,
+      "source": "assets",
+      "point_px": [
+        780,
+        2330
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "shingle",
+      "sure": true
+    },
+    {
+      "index": 19,
+      "source": "assets",
+      "point_px": [
+        780,
+        2750
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 1.5,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 20,
+      "source": "assets",
+      "point_px": [
+        955,
+        2790
+      ],
+      "label": "",
+      "use": "Unlabeled annex",
+      "floors": 2,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 21,
+      "source": "assets",
+      "point_px": [
+        1105,
+        2750
+      ],
+      "label": "623",
+      "use": "Unlabeled annex",
+      "floors": 1,
+      "material": "frame",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 22,
+      "source": "assets",
+      "point_px": [
+        1600,
+        2430
+      ],
+      "label": "Cabinet Shop",
+      "use": "Carpentry/cabinetmaking shop",
+      "floors": 1,
+      "color": "blue",
+      "sure": false
+    }
+  ],
+  "street_width_labels": [
+    {
+      "text": "St. Claude (label)",
+      "point_px": [
+        800,
+        600
+      ]
+    },
+    {
+      "text": "MUSIC",
+      "point_px": [
+        450,
+        1500
+      ]
+    },
+    {
+      "text": "STREET",
+      "point_px": [
+        1000,
+        2880
+      ]
+    },
+    {
+      "text": "LAFAYETTE",
+      "point_px": [
+        1700,
+        2500
+      ]
+    }
+  ],
+  "mapped": []
+}

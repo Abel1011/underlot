@@ -1,0 +1,79 @@
+{
+  "case": "c15s_1896",
+  "sides": {
+    "x0": {
+      "street": "Piety St",
+      "typical_ft": 50.0,
+      "edge_px": 570.0,
+      "facing_px": 334.5,
+      "center_px": 452.2,
+      "measured_ft": 38.7,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "42'",
+          "point_px": [
+            480,
+            880
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Desire St",
+      "typical_ft": 50.0,
+      "edge_px": 2465.0,
+      "facing_px": 2769.0,
+      "center_px": 2617.0,
+      "measured_ft": 49.9,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 1.9,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 890.0,
+      "facing_px": 375.5,
+      "center_px": 500.2,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "42'",
+          "point_px": [
+            480,
+            880
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 3276.5,
+      "facing_px": 3548.0,
+      "center_px": 3412.2,
+      "measured_ft": 44.6,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

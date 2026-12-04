@@ -1,0 +1,609 @@
+{
+  "case": "c04s_1951",
+  "reader": "Claude Sonnet",
+  "source": "assets",
+  "path": "assets/new-orleans/readings/c04s_1951.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        700,
+        1000
+      ],
+      "label": "S PAINTS (2342-44)",
+      "use": "Paint store",
+      "floors": 1,
+      "height_ft": 14,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        550,
+        1300
+      ],
+      "label": "PILASTD WALLS",
+      "use": "Store (pilasters, no clear labeled use)",
+      "floors": 2,
+      "height_ft": 18,
+      "color": "pink",
+      "sure": false
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        920,
+        1000
+      ],
+      "label": "S. (2348)",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        1090,
+        1000
+      ],
+      "label": "S. (2350)",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        1100,
+        1380
+      ],
+      "label": "W.HO. (2350 1/2)",
+      "use": "Warehouse",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        1230,
+        1000
+      ],
+      "label": "D A. UNDER (2354)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        1330,
+        1000
+      ],
+      "label": "S (2358)",
+      "use": "Store",
+      "floors": 1,
+      "height_ft": 12,
+      "color": "pink",
+      "sure": true
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        1600,
+        1050
+      ],
+      "label": "S IR. COLS (2360)",
+      "use": "Store",
+      "floors": 1,
+      "height_ft": 17,
+      "material_label": "Ir. Cols.",
+      "material": "iron",
+      "color": "pink",
+      "sure": false
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        1900,
+        1000
+      ],
+      "label": "S (2364-2368) 28'",
+      "use": "Store",
+      "floors": 2,
+      "height_ft": 28,
+      "color": "pink",
+      "sure": false
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        2150,
+        1250
+      ],
+      "label": "WOOD POSTS (C.B.) / ONE FURNE... S",
+      "use": "Furniture store",
+      "floors": 2,
+      "height_ft": 28,
+      "material_label": "C.B.",
+      "material": "concrete",
+      "color": "blue",
+      "sure": false
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        2150,
+        1450
+      ],
+      "label": "ALL MEZZ 1ST FURNE REP. 2o",
+      "use": "Furniture repair (shop)",
+      "floors": 2,
+      "color": "blue",
+      "sure": false
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        2570,
+        1100
+      ],
+      "label": "S (2380-2382) 2 24'",
+      "use": "Store",
+      "floors": 2,
+      "height_ft": 24,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        2500,
+        1350
+      ],
+      "label": "BAKE HO. CONC. FL. BR. OVEN",
+      "use": "Bakery",
+      "floors": 1,
+      "height_ft": 10,
+      "material_label": "Br. (oven)",
+      "material": "brick",
+      "color": "yellow",
+      "sure": false
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        2100,
+        1620
+      ],
+      "label": "A",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        2450,
+        1590
+      ],
+      "label": "FURNE W. HO.",
+      "use": "Furniture warehouse",
+      "floors": 1,
+      "height_ft": 12,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        2000,
+        1900
+      ],
+      "label": "FURNITURE WARE HO. WOOD POSTS & STEEL TRUSSES, 6 W.G. SKYLTS, CONC. FL.",
+      "use": "Furniture warehouse",
+      "floors": 1,
+      "height_ft": 20,
+      "material_label": "Conc. (floor)",
+      "material": "concrete",
+      "color": "pink",
+      "sure": true
+    },
+    {
+      "index": 16,
+      "source": "assets",
+      "point_px": [
+        550,
+        1520
+      ],
+      "label": "D (1027)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 17,
+      "source": "assets",
+      "point_px": [
+        550,
+        1590
+      ],
+      "label": "D (1025)",
+      "use": "Dwelling",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 18,
+      "source": "assets",
+      "point_px": [
+        550,
+        1850
+      ],
+      "label": "D (1019)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 19,
+      "source": "assets",
+      "point_px": [
+        900,
+        1850
+      ],
+      "label": "(O.U.)",
+      "use": "Unlabeled annex",
+      "color": "yellow",
+      "sure": true
+    },
+    {
+      "index": 20,
+      "source": "assets",
+      "point_px": [
+        1530,
+        1930
+      ],
+      "label": "A",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "sure": false
+    },
+    {
+      "index": 21,
+      "source": "assets",
+      "point_px": [
+        900,
+        2080
+      ],
+      "label": "CHURCH OF GOD, VENO, HEAT: GAS (1017)",
+      "use": "Church",
+      "floors": 1,
+      "height_ft": 16,
+      "color": "pink",
+      "sure": true
+    },
+    {
+      "index": 22,
+      "source": "assets",
+      "point_px": [
+        900,
+        2330
+      ],
+      "label": "D (1015)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 23,
+      "source": "assets",
+      "point_px": [
+        700,
+        2520
+      ],
+      "label": "KNITTING MILL (2447) 2 30'",
+      "use": "Knitting factory (Knitting Mill)",
+      "floors": 2,
+      "height_ft": 30,
+      "color": "pink",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 24,
+      "source": "assets",
+      "point_px": [
+        800,
+        2420
+      ],
+      "label": "STOCK RM",
+      "use": "Materials storage",
+      "floors": 1,
+      "height_ft": 14,
+      "color": "yellow",
+      "sure": true
+    },
+    {
+      "index": 25,
+      "source": "assets",
+      "point_px": [
+        1100,
+        2450
+      ],
+      "label": "DYE RM CONC. HYD-50",
+      "use": "Dry cleaner (dye room)",
+      "floors": 1,
+      "height_ft": 12,
+      "material_label": "Conc.",
+      "material": "concrete",
+      "color": "pink",
+      "risk": "dry_cleaner",
+      "sure": true
+    },
+    {
+      "index": 26,
+      "source": "assets",
+      "point_px": [
+        1130,
+        2600
+      ],
+      "label": "BL'R RM 2 CONC. FL. (Fire proof const'n)",
+      "use": "Boiler room",
+      "floors": 2,
+      "height_ft": 12,
+      "material_label": "Conc.",
+      "material": "concrete",
+      "color": "pink",
+      "sure": true
+    },
+    {
+      "index": 27,
+      "source": "assets",
+      "point_px": [
+        1100,
+        2740
+      ],
+      "label": "IR. CL. 13'",
+      "use": "Unlabeled annex",
+      "height_ft": 13,
+      "material_label": "Ir.Cl.",
+      "material": "iron",
+      "color": "gray",
+      "sure": true
+    },
+    {
+      "index": 28,
+      "source": "assets",
+      "point_px": [
+        900,
+        2400
+      ],
+      "label": "A (GOLD SEAL HOSIERY CO. INC.)",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "sure": false
+    },
+    {
+      "index": 29,
+      "source": "assets",
+      "point_px": [
+        1280,
+        2600
+      ],
+      "label": "D (2457)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 30,
+      "source": "assets",
+      "point_px": [
+        1380,
+        2600
+      ],
+      "label": "D (2459)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 31,
+      "source": "assets",
+      "point_px": [
+        1480,
+        2600
+      ],
+      "label": "D (2465)",
+      "use": "Dwelling",
+      "floors": 2,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 32,
+      "source": "assets",
+      "point_px": [
+        1610,
+        2600
+      ],
+      "label": "D (2467)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 33,
+      "source": "assets",
+      "point_px": [
+        1720,
+        2700
+      ],
+      "label": "D 1 1/2 (2469)",
+      "use": "Dwelling",
+      "floors": 1.5,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 34,
+      "source": "assets",
+      "point_px": [
+        1830,
+        2700
+      ],
+      "label": "D (2471)",
+      "use": "Dwelling",
+      "floors": 1.5,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 35,
+      "source": "assets",
+      "point_px": [
+        1950,
+        2700
+      ],
+      "label": "D 1 1/2 (2473)",
+      "use": "Dwelling",
+      "floors": 1.5,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 36,
+      "source": "assets",
+      "point_px": [
+        2050,
+        2700
+      ],
+      "label": "D (2475)",
+      "use": "Dwelling",
+      "floors": 1.5,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 37,
+      "source": "assets",
+      "point_px": [
+        2140,
+        2700
+      ],
+      "label": "D (2477)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 38,
+      "source": "assets",
+      "point_px": [
+        2260,
+        2700
+      ],
+      "label": "D (2479)",
+      "use": "Dwelling",
+      "floors": 2,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 39,
+      "source": "assets",
+      "point_px": [
+        2350,
+        2700
+      ],
+      "label": "D (2481)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "sure": true
+    },
+    {
+      "index": 40,
+      "source": "assets",
+      "point_px": [
+        2430,
+        2700
+      ],
+      "label": "D (2483)",
+      "use": "Dwelling",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    }
+  ],
+  "street_width_labels": [
+    {
+      "text": "12\"",
+      "point_px": [
+        1380,
+        850
+      ]
+    },
+    {
+      "text": "49'",
+      "point_px": [
+        2800,
+        990
+      ]
+    }
+  ],
+  "mapped": []
+}

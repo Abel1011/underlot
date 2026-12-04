@@ -1,0 +1,79 @@
+{
+  "case": "c08n_1893",
+  "sides": {
+    "x0": {
+      "street": "Port St",
+      "typical_ft": 50.0,
+      "edge_px": 649.2,
+      "facing_px": 361.8,
+      "center_px": 505.5,
+      "measured_ft": 46.5,
+      "labeled_ft": 42.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 10.8,
+      "status": "in doubt",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "St Ferdinand St",
+      "typical_ft": 50.0,
+      "edge_px": 2260.0,
+      "facing_px": 2546.0,
+      "center_px": 2403.0,
+      "measured_ft": 46.3,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "42'",
+          "point_px": [
+            2395,
+            2065
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 608.5,
+      "facing_px": 298.5,
+      "center_px": 453.5,
+      "measured_ft": 50.2,
+      "labeled_ft": 49.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": 2.5,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2058.0,
+      "facing_px": 2354.5,
+      "center_px": 2453.2,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "42'",
+          "point_px": [
+            2395,
+            2065
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "case": "c04n_1951",
+  "reader": "Claude Sonnet",
+  "source": "assets",
+  "path": "assets/new-orleans/readings/c04n_1951.json",
+  "readings": [
+    {
+      "index": 0,
+      "source": "assets",
+      "point_px": [
+        700,
+        650
+      ],
+      "label": "2350 D 1 1/2",
+      "use": "Dwelling",
+      "floors": 1.5,
+      "color": "yellow",
+      "sure": true
+    },
+    {
+      "index": 1,
+      "source": "assets",
+      "point_px": [
+        690,
+        760
+      ],
+      "label": "D (1129)",
+      "use": "Dwelling",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 2,
+      "source": "assets",
+      "point_px": [
+        1000,
+        670
+      ],
+      "label": "2352 D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 3,
+      "source": "assets",
+      "point_px": [
+        1030,
+        670
+      ],
+      "label": "2356 A",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 4,
+      "source": "assets",
+      "point_px": [
+        1170,
+        690
+      ],
+      "label": "2356 1/2 A",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 5,
+      "source": "assets",
+      "point_px": [
+        940,
+        900
+      ],
+      "label": "D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 6,
+      "source": "assets",
+      "point_px": [
+        1260,
+        800
+      ],
+      "label": "2358 D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "sure": true
+    },
+    {
+      "index": 7,
+      "source": "assets",
+      "point_px": [
+        1370,
+        800
+      ],
+      "label": "2360 D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 8,
+      "source": "assets",
+      "point_px": [
+        1200,
+        710
+      ],
+      "label": "2362 W. HO.",
+      "use": "Warehouse",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 9,
+      "source": "assets",
+      "point_px": [
+        1680,
+        660
+      ],
+      "label": "2364 A",
+      "use": "Private garage",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 10,
+      "source": "assets",
+      "point_px": [
+        2100,
+        690
+      ],
+      "label": "S 2 (1128)",
+      "use": "Store",
+      "floors": 2,
+      "color": "yellow",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 11,
+      "source": "assets",
+      "point_px": [
+        2100,
+        830
+      ],
+      "label": "S (1122)",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 12,
+      "source": "assets",
+      "point_px": [
+        1750,
+        850
+      ],
+      "label": "D (O.U.) 1122 1/2",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 13,
+      "source": "assets",
+      "point_px": [
+        1900,
+        930
+      ],
+      "label": "BOILER R'M CONC. FL.",
+      "use": "Boiler room",
+      "floors": 1,
+      "material_label": "Conc.",
+      "material": "concrete",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 14,
+      "source": "assets",
+      "point_px": [
+        650,
+        1250
+      ],
+      "label": "D (1117, 1B)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "sure": false
+    },
+    {
+      "index": 15,
+      "source": "assets",
+      "point_px": [
+        650,
+        1360
+      ],
+      "label": "D (1115)",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "sure": false
+    },
+    {
+      "index": 16,
+      "source": "assets",
+      "point_px": [
+        800,
+        1550
+      ],
+      "label": "OFF. C.B. 2 (12')",
+      "use": "Office",
+      "floors": 2,
+      "height_ft": 12,
+      "material_label": "C.B.",
+      "material": "concrete",
+      "color": "blue",
+      "sure": true
+    },
+    {
+      "index": 17,
+      "source": "assets",
+      "point_px": [
+        640,
+        1760
+      ],
+      "label": "TILE MEZZ",
+      "use": "Office / mezzanine (tile)",
+      "height_ft": 12,
+      "color": "pink",
+      "sure": false
+    },
+    {
+      "index": 18,
+      "source": "assets",
+      "point_px": [
+        700,
+        1900
+      ],
+      "label": "OFF. 1 20'",
+      "use": "Office",
+      "floors": 1,
+      "height_ft": 20,
+      "color": "pink",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 19,
+      "source": "assets",
+      "point_px": [
+        800,
+        1950
+      ],
+      "label": "2347-49 D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 20,
+      "source": "assets",
+      "point_px": [
+        1030,
+        1950
+      ],
+      "label": "2353 D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 21,
+      "source": "assets",
+      "point_px": [
+        1230,
+        1950
+      ],
+      "label": "2357 S 1",
+      "use": "Store",
+      "floors": 1,
+      "color": "blue",
+      "sure": true
+    },
+    {
+      "index": 22,
+      "source": "assets",
+      "point_px": [
+        1400,
+        1950
+      ],
+      "label": "2359 S 13'",
+      "use": "Store",
+      "floors": 1,
+      "height_ft": 13,
+      "color": "blue",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 23,
+      "source": "assets",
+      "point_px": [
+        1690,
+        1900
+      ],
+      "label": "2367-69 S C.B. 1ST 2 21'",
+      "use": "Store",
+      "floors": 2,
+      "height_ft": 21,
+      "material_label": "C.B.",
+      "material": "concrete",
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": false
+    },
+    {
+      "index": 24,
+      "source": "assets",
+      "point_px": [
+        1830,
+        1950
+      ],
+      "label": "2371 D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "sure": true
+    },
+    {
+      "index": 25,
+      "source": "assets",
+      "point_px": [
+        1930,
+        1950
+      ],
+      "label": "2373 D",
+      "use": "Dwelling",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 26,
+      "source": "assets",
+      "point_px": [
+        2100,
+        1950
+      ],
+      "label": "2377 S 2",
+      "use": "Store",
+      "floors": 2,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 27,
+      "source": "assets",
+      "point_px": [
+        1950,
+        1290
+      ],
+      "label": "S 1 1/2 (1116)",
+      "use": "Store",
+      "floors": 1.5,
+      "color": "yellow",
+      "roof": "composition",
+      "sure": true
+    },
+    {
+      "index": 28,
+      "source": "assets",
+      "point_px": [
+        2130,
+        1290
+      ],
+      "label": "S 2 (1114)",
+      "use": "Store",
+      "floors": 2,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    },
+    {
+      "index": 29,
+      "source": "assets",
+      "point_px": [
+        2100,
+        1445
+      ],
+      "label": "S 1 (1112)",
+      "use": "Store",
+      "floors": 1,
+      "color": "yellow",
+      "roof": "slate or tin",
+      "sure": true
+    }
+  ],
+  "street_width_labels": [
+    {
+      "text": "38'",
+      "point_px": [
+        2300,
+        640
+      ]
+    },
+    {
+      "text": "40'",
+      "point_px": [
+        2850,
+        640
+      ]
+    },
+    {
+      "text": "128'",
+      "point_px": [
+        2230,
+        2440
+      ]
+    }
+  ],
+  "mapped": []
+}

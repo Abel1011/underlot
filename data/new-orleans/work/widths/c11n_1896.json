@@ -1,0 +1,79 @@
+{
+  "case": "c11n_1896",
+  "sides": {
+    "x0": {
+      "street": "Montegut St",
+      "typical_ft": 50.0,
+      "edge_px": 651.0,
+      "facing_px": 362.8,
+      "center_px": 506.9,
+      "measured_ft": 46.7,
+      "labeled_ft": 45.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            650,
+            540
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": 3.8,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Feliciana St",
+      "typical_ft": 50.0,
+      "edge_px": 2154.5,
+      "facing_px": 2457.0,
+      "center_px": 2305.8,
+      "measured_ft": 49.0,
+      "labeled_ft": 50.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": -1.9,
+      "status": "consistent",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 652.5,
+      "facing_px": 247.0,
+      "center_px": 449.8,
+      "measured_ft": 65.7,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            650,
+            540
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2123.0,
+      "facing_px": 2498.1,
+      "center_px": 2517.9,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

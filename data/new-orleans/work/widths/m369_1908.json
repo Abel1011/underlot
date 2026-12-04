@@ -1,0 +1,79 @@
+{
+  "case": "m369_1908",
+  "sides": {
+    "x0": {
+      "street": "St Roch Ave",
+      "typical_ft": 60.0,
+      "edge_px": 703.0,
+      "facing_px": 474.1,
+      "center_px": 588.5,
+      "measured_ft": 37.9,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "x1": {
+      "street": "Music St",
+      "typical_ft": 50.0,
+      "edge_px": 2458.5,
+      "facing_px": 2751.5,
+      "center_px": 2605.0,
+      "measured_ft": 48.6,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            2495,
+            2990
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 757.5,
+      "facing_px": 536.0,
+      "center_px": 371.3,
+      "measured_ft": null,
+      "labeled_ft": 128.0,
+      "labeled_from": "label on the sheet",
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "y1": {
+      "street": "N Rampart St",
+      "typical_ft": 50.0,
+      "edge_px": 2849.5,
+      "facing_px": 3152.7,
+      "center_px": 3001.1,
+      "measured_ft": 50.2,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [
+        {
+          "text": "49'",
+          "point_px": [
+            2495,
+            2990
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    }
+  }
+}

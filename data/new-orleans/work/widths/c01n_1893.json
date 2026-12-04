@@ -1,0 +1,61 @@
+{
+  "case": "c01n_1893",
+  "sides": {
+    "x0": {
+      "street": "Elysian Fields Ave",
+      "typical_ft": 185.0,
+      "edge_px": 1099.5,
+      "facing_px": 690.0,
+      "center_px": 534.0,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "x1": {
+      "street": "Marigny St",
+      "typical_ft": 50.0,
+      "edge_px": 2837.5,
+      "facing_px": 3142.5,
+      "center_px": 2990.0,
+      "measured_ft": 49.9,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 613.0,
+      "facing_px": 342.0,
+      "center_px": 477.5,
+      "measured_ft": 44.3,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 2101.5,
+      "facing_px": 2363.0,
+      "center_px": 2492.8,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "case": "m394_1951",
+  "sides": {
+    "x0": {
+      "street": "St Roch Ave",
+      "typical_ft": 112.0,
+      "edge_px": 820.0,
+      "facing_px": 382.8,
+      "center_px": 484.9,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    },
+    "x1": {
+      "street": "Music St",
+      "typical_ft": 50.0,
+      "edge_px": 2247.5,
+      "facing_px": 2544.0,
+      "center_px": 2395.8,
+      "measured_ft": 49.5,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y0": {
+      "street": "Marais St",
+      "typical_ft": 40.0,
+      "edge_px": 586.0,
+      "facing_px": 294.5,
+      "center_px": 440.2,
+      "measured_ft": 48.7,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "no label",
+      "center_rule": "midpoint of both edges"
+    },
+    "y1": {
+      "street": "St Claude Ave",
+      "typical_ft": 128.0,
+      "edge_px": 1877.2,
+      "facing_px": 2231.5,
+      "center_px": 2260.2,
+      "measured_ft": null,
+      "labeled_ft": null,
+      "labeled_from": null,
+      "labels_skipped": [],
+      "delta_pct": null,
+      "status": "far side not visible",
+      "center_rule": "block edge plus half the typical width"
+    }
+  }
+}
