@@ -42,8 +42,8 @@ Independent calls in the same turn run in parallel: run the readers in batches o
 |---|---|---|
 | Assets guard | on | Blocks writes and shell commands that change `assets/`. |
 | Reading schema | on | After a save in `data/<city>/readings/`, validates the file (known case, points inside the crop, allowed risks, types). Fix every problem it lists. |
-| Pipeline tests | off | Runs `npm run test:py` when `pipeline/` changed. |
-| Data check | off | Runs `npm run check:data` when `data/` or `pipeline/` changed. |
+| Pipeline tests | on | Runs `npm run test:py` (the fast set) when `pipeline/` changed. |
+| Data check | on | Runs `npm run check:data` when `data/` or `pipeline/` changed. |
 | Behavior tests | off | Runs `npm test` when `src/`, `tests/` or `e2e/` changed. |
 | Browser scenarios | off | Runs `npm run test:e2e` when `src/`, `e2e/` or `data/` changed. |
 | Sanborn key | off | Compares `src/sanborn/key.ts` with BRIEF.md section 6. |
@@ -52,7 +52,8 @@ The user turns the "off" hooks on. When the thing a hook runs first exists, tell
 
 ## Checkpoints
 
-- Run the relevant tests before every commit. Do not commit a red tree.
+- Run the relevant tests before every commit. Do not commit a red tree. `npm run test:py` runs the fast pytest set (`-m "not slow"`); `npm run test:py:all` runs the whole suite, including the end-to-end tests marked `slow`. Run the whole suite once at the end of each spec.
+- Specs 03 and 04 run back to back. Stop only for a decision that changes the published data or the design. Anything else goes in the spec's report and the work continues.
 - A check or test fails twice for the same reason: stop guessing, read the output, and either fix the cause or report it. Do not loosen a test or a threshold to get green.
 - Hard-to-reverse or outside actions need the user's yes first: deleting data, anything that goes on the network beyond the listed APIs, creating a Netlify site, a production deploy.
 

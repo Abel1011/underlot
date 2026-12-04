@@ -28,7 +28,8 @@ Georeference needs the street centers of step 5, and step 5 needs the tracing of
 - The reader's raw files live in `data/<city>/readings/` (checked by the reading-schema hook). The import tool never rewrites them. It writes the checked version, with `discarded` reasons, to `data/<city>/work/imported/<case>.json`.
 - The published data (`lots.json` and everything the app reads) is always built from `assets/<city>/readings/` and `assets/<city>/corrections.json`. New readings in `data/<city>/readings/` and the reviewer's `data/<city>/corrections.json` are used only by the comparison run (`work/compare/`) that feeds `pipeline_check.json`. The comparison uses the new reading where one exists, and `assets/` corrections followed by `data/` corrections.
 - A reading whose `block` or `year` differs from its case belongs to another case and is skipped. A point outside the crop is discarded with its reason. A `risk` outside the four allowed types becomes null. `material_label` is kept only when it starts with `br`, `conc`, `c.b`, `cb`, `fr` or `ir` (case-insensitive).
-- Corrections: `changes` match by case and `label_starts_with` on the label as read, in file order.
+- Corrections: `changes` match by case and `label_starts_with` on the label as read, in file order. Entries of `data/<city>/corrections.json` with `"published": true` apply to the published data too; the others apply only to the comparison.
+- `--jobs N` on `trace` and `images` (and through `pipeline.run`) processes cases in parallel; output files and printed order stay deterministic.
 - Full crops are never copied into `data/`. The pipeline reads them from `assets/` and records `sheets/<block>_<year>.jpg` as the `image` path, which the build satisfies.
 
 ## Reviewer and reader names

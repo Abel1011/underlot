@@ -28,7 +28,7 @@ Per city, tracing runs first for all cases (parallel with `--jobs`), then widths
 |---|---|---|
 | Which readings the shipped data uses | Always the readings and corrections of `assets/` (approved deviation 3). New readings and the reviewer's corrections feed only `work/compare/` and `pipeline_check.json`. | The 27-risk and 27-of-27 figures were written for the `assets/` readings. |
 | Full crops | Not copied into `data/`. The build copies them from `assets/<city>/sheets/` into `dist/data/<city>/sheets/` (approved deviation 4). `contract.py` checks that each `image` exists in `assets/`. | The repository stores each image once. |
-| Figures with a tolerance | Exact checks fail the run: block and combination counts, 27 and 8 risks, 0 m² overlap, 27 of 27 verified, 2 and 7. Buildings fail outside ±3% of 8,400 and 140 (the tolerance of 11.3). "About" and "close to" figures are reported with the difference and never fail. | The brief gives one tolerance. Inventing others would make the check say more than the brief does. |
+| Figures with a tolerance | Exact checks fail the run: block and combination counts, 26 and 8 risks (26 is approved deviation 11), 0 m² overlap, 26 of 26 verified, 2 and 7. Buildings fail outside ±3% of 8,400 and 140 (the tolerance of 11.3). "About" and "close to" figures are reported with the difference and never fail. | The brief gives one tolerance. Inventing others would make the check say more than the brief does. |
 | Empty verification | `data/<city>/verification.json` is written for every city. Without a source file it is `{"date": null, "confirmed": 0, "risks": []}`, and the app reads `date: null` as "no verification". | The app must not request a missing file (console and request checks fail on a 404). |
 | Empty `pipeline_check.json` | Written for Williams as `{"date": null, "cases": {}, "totals": {"compared": 0}}`. The app shows "Reader agreement" only when `totals.compared` is above 0. | Same reason as the empty verification file. It extends section 5 by one file, and the summary tells the user. |
 | Verification key | `(block, year, risk.label as stored in lots.json)`. | Section 5. |
@@ -79,7 +79,7 @@ New pytest cases, run through the tools:
 ## Risks
 
 - **Run time.** 111 large crops (up to 3,500 × 3,000 px) through 41×41 local means and 25 px morphology. Cache the trace and run with `--jobs`. A full run is a few minutes of CPU, not a concern for correctness.
-- **The figures can miss.** Buildings (8,400 ±3%), readings with an outline (89%), median error (1.1 m) and 27 of 27 verified depend on how close the pipeline follows the brief. If a figure misses, report the value, look at the worst blocks, and ask. Do not change a parameter.
+- **The figures can miss.** Buildings (8,400 ±3%), readings with an outline (89%), median error (1.1 m) and 26 of 26 verified depend on how close the pipeline follows the brief. If a figure misses, report the value, look at the worst blocks, and ask. Do not change a parameter.
 - **Trapezoid blocks are the likeliest to show errors** (overlap between neighbors, 4 sheets with exactly 3 control points). The layer audit looks at them first.
 - **Repository size.** The full crops (about 181 MB) live only in `assets/`. `data/` holds web versions, line drawings and crops. Report the size of `data/` and of the repository at the end.
 

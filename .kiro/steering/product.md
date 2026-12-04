@@ -17,7 +17,7 @@ The brief is long. Read the sections you need, not the whole file.
 |---|---|---|
 | 1 | Section 10: fonts from Google Fonts. | Fonts are self-hosted with `@fontsource` (Barlow Condensed, IBM Plex Sans, IBM Plex Mono). The app's external services are the three of rule 2.3 only. |
 | 2 | Section 8.2: examples open the buildings `c11s-1951-22`, `c14n-1951-46`, `m6-1948-01`, `m5-1948-04`. | Each example is defined by its address and the label its building must find. Building ids come from the tracing and can differ from the brief's. |
-| 3 | Section 4, step 3: a new reading replaces the one in `assets/`. | The published data always builds from the readings in `assets/` plus the corrections of `assets/`. The new readings of `c11s` and `c14n` feed only the comparison written to `pipeline_check.json` ("Reader agreement"). |
+| 3 | Section 4, step 3: a new reading replaces the one in `assets/`. | The published data always builds from the readings in `assets/` plus the corrections of `assets/`, and the entries of `data/<city>/corrections.json` marked `"published": true` (corrections the author approved). The new readings of `c11s` and `c14n` and the reviewer's other decisions feed only the comparison written to `pipeline_check.json` ("Reader agreement"). |
 | 4 | Section 5: full crop in the case's data. | The full crops are not copied into `data/`. The build copies them from `assets/<city>/sheets/` into `dist/data/<city>/sheets/`, so the repository stores each image once. |
 | 5 | Section 5: `oim_url`, form not given. | `oim_url = https://oldinsurancemaps.net/map/<volume>`, with `volume` from `oim-sheets.jsonl`. |
 | 6 | Section 5: `verification.json` and `pipeline_check.json` for New Orleans. | Williams also gets an empty `verification.json` (`{"date": null, "confirmed": 0, "risks": []}`) and an empty `pipeline_check.json` (`{"date": null, "cases": {}, "totals": {"compared": 0}}`). |
@@ -25,6 +25,10 @@ The brief is long. Read the sections you need, not the whole file.
 | 8 | Section 4, step 4: reviewer name is a build parameter. | The reviewer name is "Claude Opus". |
 | 9 | Section 4, step 3: the Spanish "(fondo)" in addresses. | Mapped to "(rear)" at import, and reported. |
 | 10 | Section 6: key and patterns. | Kept exactly. Three risk labels match no abbreviation and show no decode chain. |
+| 11 | Section 11.3: New Orleans has 27 risk uses, 27 of 27 confirmed. | 26 risk uses, 26 of 26 verified. Two corrections in `data/new-orleans/corrections.json`: the filling station at 3201 (`c14n_1951`) is moved onto the yellow building where "STA" is written, and the second reading of the station at 3060 (`c11s_1951`, on the concrete-block building) loses its risk, so the risk stays on `c11s-1951-15`. The data check and the tests use 26. Williams stays at 8. |
+| 12 | Section 4, step 5: the labeled width is the first `NN'` label in the street band. | A label inside the crossing square of two streets is skipped, so a street never takes the avenue's own label. |
+| 13 | Section 4, step 1: a block is a trapezoid when a corner deviates more than 5° from 90°. | `trapezoid` in `city.json` is the authority. The computed flags are only reported. |
+| 14 | Section 4, step 11 and 11.4: reader agreement. | The label figure counts pairs where both readings have a label (house numbers removed, repeated abbreviations collapsed). The figure over all pairs and the exact-text figure are kept as other numbers. |
 
 | Topic | BRIEF.md section |
 |---|---|
