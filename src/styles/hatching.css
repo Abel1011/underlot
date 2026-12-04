@@ -1,0 +1,8 @@
+/* The three hatchings, defined once (BRIEF.md section 9). */
+:root {
+  --hatch-dense: repeating-linear-gradient(-45deg, var(--stripe-dark) 0 1.6px, var(--acid) 1.6px 5px);
+  --hatch-loose: repeating-linear-gradient(-45deg, var(--loose-stripe) 0 1px, transparent 1px 8px);
+}
+.hatch-dense { background: var(--hatch-dense); }
+.hatch-loose { background: var(--hatch-loose); }
+.hatch-none { background: none; }

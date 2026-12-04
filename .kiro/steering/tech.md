@@ -33,6 +33,7 @@ Look up current library APIs with the context7 MCP server before using an API fr
 - Put throwaway scripts in `.tmp/`, run them, and keep output short. Scripts finish on their own.
 - Servers and watchers run with `run_in_background` and are stopped when done. Never leave `vite preview`, a browser or a Python process running at the end of a turn.
 - Network calls follow the politeness rules in `workflow.md`.
+- Norton intercepts TLS here and its root certificate is in the Windows store, so Node tools fail with `UNABLE_TO_VERIFY_LEAF_SIGNATURE`. Set the system certificates in the same command, keep strict SSL on: `$env:NODE_OPTIONS='--use-system-ca'; npm install --save-exact <packages>` (same for `npx playwright install chromium` and any `npx`).
 
 ## Browser-side limits (BRIEF.md section 2)
 

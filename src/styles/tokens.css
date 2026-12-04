@@ -1,0 +1,75 @@
+/* Design tokens (BRIEF.md section 9). One definition each, light and dark. */
+:root {
+  color-scheme: light;
+  --paper: #e8ebed;
+  --panel: #f3f5f6;
+  --card: #fcfdfd;
+  --ink: #13171a;
+  --soft: #58626a;
+  --faint: #8b949b;
+  --border: #c5cbd0;
+  --hairline: #dde2e5;
+  --acid: #c8e62f;
+  --risk-text: #4f6200;
+  --verify-yes: #3d6b62;
+  --accent: #13171a;
+  --on-accent: #f3f5f6;
+  --stripe-dark: #13171a;
+  --loose-stripe: #13171a;
+  --brick: #e3a094;
+  --wood: #ebcf73;
+  --stone: #9cbad9;
+  --iron: #a9a7a0;
+  --shadow: 0 1px 0 #fff inset, 0 1px 2px #13171a14, 0 8px 24px -12px #13171a33;
+  --grid-line: rgba(19, 23, 26, 0.04);
+  --contour: rgba(19, 23, 26, 0.09);
+  --font-display: 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif;
+  --font-text: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+  --topbar-h: 58px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #0f1214;
+    --panel: #151a1d;
+    --card: #1a2024;
+    --ink: #e4e9ec;
+    --soft: #9aa4ab;
+    --faint: #6c767d;
+    --border: #2b3338;
+    --hairline: #232a2f;
+    --risk-text: #c8e62f;
+    --verify-yes: #7fb8aa;
+    --accent: #e4e9ec;
+    --on-accent: #0f1214;
+    --stripe-dark: #0f1214;
+    --loose-stripe: #c8e62f;
+    --shadow: 0 1px 0 #ffffff0a inset, 0 1px 2px #00000066, 0 8px 24px -12px #000000aa;
+    --grid-line: rgba(255, 255, 255, 0.03);
+    --contour: rgba(255, 255, 255, 0.06);
+  }
+}
+
+/* The report stays light in every mode. */
+[data-theme='light'] {
+  color-scheme: light;
+  --paper: #e8ebed;
+  --panel: #f3f5f6;
+  --card: #fcfdfd;
+  --ink: #13171a;
+  --soft: #58626a;
+  --faint: #8b949b;
+  --border: #c5cbd0;
+  --hairline: #dde2e5;
+  --risk-text: #4f6200;
+  --verify-yes: #3d6b62;
+  --accent: #13171a;
+  --on-accent: #f3f5f6;
+  --stripe-dark: #13171a;
+  --loose-stripe: #13171a;
+  --shadow: 0 1px 0 #fff inset, 0 1px 2px #13171a14, 0 8px 24px -12px #13171a33;
+  --grid-line: rgba(19, 23, 26, 0.04);
+  --contour: rgba(19, 23, 26, 0.09);
+}
