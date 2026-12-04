@@ -78,7 +78,7 @@ path.cov-outline { stroke: var(--ink); }
 .opacity { display: flex; align-items: center; gap: 8px; }
 .opacity input { width: 90px; accent-color: var(--ink); }
 
-.reveal-counter { position: absolute; z-index: 600; left: 14px; top: 14px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; pointer-events: none; }
+.reveal-counter { position: absolute; z-index: 600; left: 56px; top: 10px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; pointer-events: none; }
 .reveal-counter b { font-size: 64px; line-height: 1; padding: 4px 12px; background: var(--acid); color: #13171a; border: 2px solid #13171a; }
 .reveal-counter small { font: 500 10px/1 var(--font-mono); letter-spacing: 0.14em; background: var(--card); padding: 3px 6px; border: 1px solid var(--border); }
 

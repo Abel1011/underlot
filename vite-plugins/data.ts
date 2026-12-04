@@ -42,7 +42,8 @@ function walk(dir: string, base = ''): string[] {
 }
 
 export default function dataPlugin(): Plugin {
-  const root = process.cwd();
+  // The project root as Vite resolves it, so the plugin works from any working directory.
+  let root = process.cwd();
   const handler = (req: any, res: any, next: any) => {
     const url = (req.url || '').split('?')[0];
     if (!url.startsWith('/data/')) return next();
@@ -58,6 +59,9 @@ export default function dataPlugin(): Plugin {
   };
   return {
     name: 'underlot-data',
+    configResolved(config) {
+      root = config.root;
+    },
     configureServer(server) {
       server.middlewares.use(handler);
     },
