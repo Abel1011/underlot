@@ -13,6 +13,7 @@ UNDERLOT_DOWNLOAD_FAST=1 (tests only, with a local server) removes the pauses an
 """
 from __future__ import annotations
 
+import http.client
 import math
 import os
 import time
@@ -63,7 +64,8 @@ def fetch(url: str) -> bytes:
                 wait = wait if fast() else max(wait, RETRY_AFTER_MIN_S)
                 time.sleep(wait)
                 continue
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+        except (urllib.error.URLError, http.client.HTTPException, TimeoutError, ConnectionError) as e:
+            # HTTPException covers a body cut short by the network (IncompleteRead): retried like any other failure
             last = e
         if n < ATTEMPTS:
             _sleep(2 + 3 * n)
