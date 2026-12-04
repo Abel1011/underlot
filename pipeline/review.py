@@ -17,19 +17,23 @@ REVIEWER = "Claude Opus"       # approved deviation 8; the build also takes --re
 def load_corrections(city: C.City, variant: str) -> dict:
     """Merged corrections. Each entry is tagged with its source file."""
     merged = {"changes": [], "risk_points": [], "risk_review": []}
-    files = [("assets", city.assets / "corrections.json")]
-    if variant == "compare":
-        files.append(("data", city.data / "corrections.json"))
+    files = [("assets", city.assets / "corrections.json"), ("data", city.data / "corrections.json")]
     for source, path in files:
         if not path.exists():
             continue
         doc = C.read_json(path)
+        # data/<city>/corrections.json: entries with "published": true correct the delivered readings and apply to
+        # both variants; the others (the reviewer's decisions on new readings) apply only to the comparison.
+        keep = lambda e: source == "assets" or variant == "compare" or e.get("published") is True   # noqa: E731
         for ch in doc.get("changes", []):
-            merged["changes"].append({**ch, "source": source})
+            if keep(ch):
+                merged["changes"].append({**ch, "source": source})
         for pt in doc.get("risk_points", []):
-            merged["risk_points"].append({**pt, "source": source})
+            if keep(pt):
+                merged["risk_points"].append({**pt, "source": source})
         for key, rv in (doc.get("risk_review") or {}).items():
-            merged["risk_review"].append({"key": key, **rv, "source": source})
+            if source == "assets" or variant == "compare":
+                merged["risk_review"].append({"key": key, **rv, "source": source})
     return merged
 
 

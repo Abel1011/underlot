@@ -13,6 +13,7 @@ from __future__ import annotations
 import statistics
 import sys
 from itertools import combinations
+from pathlib import Path
 
 from . import params as P
 from . import assemble as A
@@ -32,6 +33,10 @@ EXAMPLES = (
 )
 
 
+# BRIEF.md 11.3: about 8,400 buildings in New Orleans and about 140 in Williams, each within 3%
+BRIEF_BUILDINGS = {"new-orleans": 8400, "williams": 140}
+
+
 def label_test(kind, text, label):
     label = label or ""
     return {"contains": text in label, "startswith": label.startswith(text), "equals": label == text}[kind]
@@ -48,9 +53,21 @@ class Report:
     def info(self, check, measured, expected=""):
         self.rows.append((check, str(measured), str(expected), "REPORTED"))
 
+    def tolerance(self, check, measured, center, tol=0.03):
+        """A figure of the brief with a stated tolerance. Outside it the result is MISS: an open finding for the
+        author, listed in the report, that does not fail the run (parameters are never tuned to reach a figure)."""
+        lo, hi = center * (1 - tol), center * (1 + tol)
+        ok = lo <= measured <= hi
+        self.rows.append((check, f"{measured} ({(measured - center) / center:+.1%})", f"{center} ±{tol:.0%} ({lo:.0f} to {hi:.0f})",
+                          "PASS" if ok else "MISS"))
+
     @property
     def failed(self):
         return sum(1 for r in self.rows if r[3] == "FAIL")
+
+    @property
+    def missed(self):
+        return sum(1 for r in self.rows if r[3] == "MISS")
 
 
 def expected_risks(city: C.City, blocks: list[str]):
@@ -73,6 +90,9 @@ def expected_risks(city: C.City, blocks: list[str]):
 def check_city(city: C.City, blocks: list[str] | None, rep: Report, expect_risks: int | None = None):
     lots = C.read_json(city.data / "lots.json")
     blocks = blocks or list(lots["blocks"])
+    full = set(lots["blocks"]) == set(city.blocks)          # every block of city.json is built
+    if not full:
+        expect_risks = None
     # --- contract
     problems = validate_lots(lots, city.data, city.assets)
     rep.add(f"{city.id}: data contract (BRIEF.md section 5)", f"{len(problems)} problem(s)", "0", not problems)
@@ -82,7 +102,10 @@ def check_city(city: C.City, blocks: list[str] | None, rep: Report, expect_risks
     expected_sheets = len(city.select(only=blocks))
     rep.add(f"{city.id}: blocks and sheets built", f"{len(lots['blocks'])} blocks, {n_sheets} sheets",
             f"{len(blocks)} blocks, {expected_sheets} sheets", len(lots["blocks"]) == len(blocks) and n_sheets == expected_sheets)
-    rep.info(f"{city.id}: buildings", len(lots["buildings"]))
+    if full and city.id in BRIEF_BUILDINGS:
+        rep.tolerance(f"{city.id}: buildings (BRIEF.md 11.3)", len(lots["buildings"]), BRIEF_BUILDINGS[city.id])
+    else:
+        rep.info(f"{city.id}: buildings", len(lots["buildings"]))
     # --- overlap between blocks, per year
     worst, pair = 0.0, None
     for year in lots["years"]:
@@ -122,7 +145,10 @@ def check_city(city: C.City, blocks: list[str] | None, rep: Report, expect_risks
     got = sorted([(b["block"], b["year"], A.cut_label(b["risk"]["label"])) for b in lots["buildings"] if b["risk"]]
                  + [(p["block"], p["year"], A.cut_label(p["risk"]["label"])) for p in lots["risk_points"]])
     rep.add(f"{city.id}: risks (against the risks of assets/ with their corrections)", f"{n_risks} ({len(lots['risk_points'])} as points)",
-            f"{len(exp)}" + (f" (brief: {expect_risks})" if expect_risks else ""), got == exp)
+            f"{len(exp)}", got == exp)
+    if expect_risks is not None:
+        rep.add(f"{city.id}: risk uses, figure of BRIEF.md 11.3" + (" (approved deviation 11: the brief says 27)" if city.id == "new-orleans" else ""),
+                n_risks, expect_risks, n_risks == expect_risks)
     for x in sorted(set(got) - set(exp)) + sorted(set(exp) - set(got)):
         rep.notes.append(f"risk differs: {x} {'built but not expected' if x in got and x not in exp else 'expected but not built'}")
     # --- readings with an outline, location error
@@ -132,7 +158,29 @@ def check_city(city: C.City, blocks: list[str] | None, rep: Report, expect_risks
     rep.info(f"{city.id}: readings with an outline", f"{withp}/{used} = {withp / max(1, used):.1%}", "about 89% (New Orleans, all blocks)")
     rm = sorted(p["location_error_m"] for p in prec.values() if p["location_error_m"] is not None)
     if rm:
-        rep.info(f"{city.id}: median location error", f"{rm[len(rm) // 2]:.2f} m over {len(rm)} sheets", "close to 1.1 m (100 sheets, all blocks)")
+        rep.info(f"{city.id}: median location error (sorted measurable values, index n//2)", f"{rm[len(rm) // 2]:.2f} m over {len(rm)} sheets",
+                 "close to 1.1 m (100 sheets, all blocks)")
+    unmeasurable = sorted(k for k, p in prec.items() if p["location_error_m"] is None)
+    rep.info(f"{city.id}: sheets whose location error is not measurable (3 or fewer control points)", f"{len(unmeasurable)} {unmeasurable}")
+    worst = sorted(((p["location_error_m"], k) for k, p in prec.items() if p["location_error_m"] and p["location_error_m"] > 3), reverse=True)
+    rep.info(f"{city.id}: sheets with a location error above 3 m (the layer audit's threshold)",
+             f"{len(worst)}: " + ", ".join(f"{k} {v:.1f} m (scale ratio {prec[k]['scale_ratio']})" for v, k in worst))
+    off_scale = sorted(k for k, p in prec.items() if not 0.95 <= p["scale_ratio"] <= 1.05)
+    rep.info(f"{city.id}: sheets whose georeference scale differs from the scale bar by more than 5%", f"{len(off_scale)} {off_scale}")
+    neighbor = [(k, r) for k, p in prec.items() for r in p.get("neighbor_readings", {}).get("risks", [])]
+    for k, r in neighbor:
+        rep.notes.append(f"risk in the neighbor margin of {k}: «{r['label']}» ({r['risk']}); the block that owns it must carry it")
+    shared = [(k, r) for k, p in prec.items() for r in p.get("risks_sharing_an_outline", [])]
+    for k, r in shared:
+        rep.notes.append(f"risk sharing an outline in {k}: «{r['label']}» is kept as a risk point next to {r['id']}")
+    # --- sizes (what the app reads, and the full crops that the build takes from assets/)
+    import gzip
+    raw = (city.data / "lots.json").read_bytes()
+    imgs = [p for sub in ("sheets", "crops") for p in (city.data / sub).glob("*") if p.is_file()] if (city.data / "sheets").exists() else []
+    full = [city.assets / "sheets" / Path(s["image"]).name for s in lots["sheets"].values()]
+    rep.info(f"{city.id}: lots.json", f"{len(raw) / 1e6:.1f} MB raw, {len(gzip.compress(raw, 6)) / 1e6:.1f} MB gzip")
+    rep.info(f"{city.id}: images in data/ (web, lines, evidence crops)", f"{len(imgs)} files, {sum(p.stat().st_size for p in imgs) / 1e6:.0f} MB")
+    rep.info(f"{city.id}: full crops taken from assets/ by the build", f"{len(full)} files, {sum(p.stat().st_size for p in full if p.exists()) / 1e6:.0f} MB")
     # --- verification
     vpath = city.data / "verification.json"
     if vpath.exists():
@@ -140,12 +188,17 @@ def check_city(city: C.City, blocks: list[str] | None, rep: Report, expect_risks
         have = {(b["block"], b["year"], b["risk"]["label"]) for b in lots["buildings"] if b["risk"]}
         have |= {(p["block"], p["year"], p["risk"]["label"]) for p in lots["risk_points"]}
         mine = [v for v in ver["risks"] if v["block"] in blocks]
-        hit = [v for v in mine if (v["block"], v["year"], v["label"]) in have]
-        rep.info(f"{city.id}: verified risks matched in these blocks", f"{len(hit)} of {len(mine)} confirmed entries",
-                 "27 of 27 for all blocks (New Orleans)")
-        for v in mine:
-            if (v["block"], v["year"], v["label"]) not in have:
-                rep.notes.append(f"verified risk without a match: {v['block']} {v['year']} «{v['label']}»")
+        keys = {(v["block"], v["year"], v["label"]) for v in mine}
+        verified = [k for k in have if k in keys]
+        unmatched = [v for v in mine if (v["block"], v["year"], v["label"]) not in have]
+        for v in unmatched:
+            rep.notes.append(f"verified risk without a match: {v['block']} {v['year']} «{v['label']}»")
+        if ver.get("date") is not None and full:
+            rep.add(f"{city.id}: risks confirmed by a person", f"{len(verified)} of {len(have)}",
+                    f"{len(have)} of {len(have)}" + (" (26 of 26, approved deviation 11)" if city.id == "new-orleans" else ""),
+                    len(verified) == len(have) and not unmatched)
+        elif ver.get("date") is not None:
+            rep.info(f"{city.id}: risks confirmed by a person in these blocks", f"{len(verified)} of {len(have)}")
     return lots
 
 
@@ -183,7 +236,7 @@ def main(argv=None) -> int:
     cities = args.city or [d.name for d in sorted((C.root() / "data").iterdir()) if (d / "lots.json").exists()]
     blocks = args.only.split(",") if args.only else None
     rep = Report()
-    brief_risks = {"new-orleans": 27, "williams": 8}
+    brief_risks = {"new-orleans": 26, "williams": 8}       # BRIEF.md 11.3 says 27 for New Orleans; 26 is approved deviation 11
     for cid in cities:
         city = C.City(cid)
         lots = check_city(city, blocks, rep, brief_risks.get(cid) if not blocks else None)
@@ -194,8 +247,10 @@ def main(argv=None) -> int:
             C.write_json(city.data / "pipeline_check.json", res)
             t = res["totals"]
             rep.info(f"{cid}: reader agreement, readings compared on the same outline", t["compared"])
-            rep.info(f"{cid}: label matches (house numbers removed, repeats collapsed)", t["label_match"])
-            rep.info(f"{cid}: label matches (exact text)", t["label_exact"])
+            rep.info(f"{cid}: label matches, pairs where both readings have a label (house numbers removed, repeats collapsed)",
+                     f"{t['label_match']} of {t['label_pairs']}")
+            rep.info(f"{cid}: label matches over every compared pair", f"{t['label_match_all']} of {t['compared']}")
+            rep.info(f"{cid}: label matches (exact text)", f"{t['label_exact']} of {t['compared']}")
             rep.info(f"{cid}: use matches", t["use_match"])
             rep.info(f"{cid}: risk matches", t["risk_match"])
             rep.info(f"{cid}: risks only in the new readings / only in assets",
@@ -203,7 +258,7 @@ def main(argv=None) -> int:
     out = write_report(rep, "Data check")
     for a, b, c, d in rep.rows:
         print(f"[{d}] {a}: {b} (expected {c})")
-    print(f"check: {rep.failed} failed; report in {out.relative_to(C.root())}")
+    print(f"check: {rep.failed} failed, {rep.missed} outside a stated tolerance (MISS); report in {out.relative_to(C.root())}")
     return 1 if rep.failed else 0
 
 

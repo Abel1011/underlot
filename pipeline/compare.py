@@ -19,8 +19,10 @@ from . import widths as W
 from .common import city as C
 
 RULE = ("A new reading and a reading of assets/ are compared when they fall on the same traced outline. Within an "
-        "outline the readings are paired one to one, best label similarity first (on the label key below). A pair "
-        "matches in `label` when the label keys are equal. The label key is the label in uppercase with house numbers "
+        "outline the readings are paired one to one, best label similarity first (on the label key below). `label_pairs` "
+        "counts the pairs where both readings have a label (not empty); `label_match` counts, among those pairs, the "
+        "ones whose label keys are equal; `label_match_all` is the same count over every compared pair (the figure "
+        "before labels were required). The label key is the label in uppercase with house numbers "
         "and address ranges removed (3 to 5 digits, with a range such as -02, a fraction such as 1/3 or a half sign), "
         "parentheses left empty removed, punctuation and spaces removed, and repeated abbreviations collapsed "
         "(\"D D\" and \"D\" give the same key). `label_exact` also counts the pairs whose labels are equal as text, "
@@ -110,7 +112,8 @@ def measure(city: C.City, blocks: list[str], reviewer: str) -> dict:
     pub = C.read_json(city.data / "lots.json")
     owners_old = C.read_json(C.work_dir(city.id) / "assembled.extra.json")["_owners"]
 
-    cases, tot = {}, dict(compared=0, label_match=0, label_exact=0, use_match=0, risk_match=0, only_new=0, only_assets=0,
+    cases, tot = {}, dict(compared=0, label_pairs=0, label_match=0, label_match_all=0, label_exact=0, use_match=0,
+                          risk_match=0, only_new=0, only_assets=0,
                           outside_new=0, outside_assets=0, readings_new=0, readings_assets=0)
     for case in new_cases:
         key = city.case_key(case)
@@ -127,12 +130,17 @@ def measure(city: C.City, blocks: list[str], reviewer: str) -> dict:
                 by_o_old.setdefault(r["outline"], []).append(r)
             else:
                 out_old += 1
-        c = dict(compared=0, label_match=0, label_exact=0, use_match=0, risk_match=0, only_new=0, only_assets=0)
+        c = dict(compared=0, label_pairs=0, label_match=0, label_match_all=0, label_exact=0, use_match=0, risk_match=0,
+                 only_new=0, only_assets=0)
         for oid in set(by_o_new) | set(by_o_old):
             pairs, only_n, only_o = pair_on_outline(by_o_new.get(oid, []), by_o_old.get(oid, []))
             for a, b in pairs:
                 c["compared"] += 1
-                c["label_match"] += label_key(a["label"]) == label_key(b["label"])
+                same_key = label_key(a["label"]) == label_key(b["label"])
+                c["label_match_all"] += same_key
+                if (a["label"] or "").strip() and (b["label"] or "").strip():
+                    c["label_pairs"] += 1
+                    c["label_match"] += same_key
                 c["label_exact"] += norm(a["label"]) == norm(b["label"])
                 c["use_match"] += norm(a["use"]) == norm(b["use"])
                 c["risk_match"] += a["risk"] == b["risk"]
@@ -168,7 +176,8 @@ def main(argv=None) -> int:
     res = measure(city, args.only.split(","), args.reviewer)
     C.write_json(city.data / "pipeline_check.json", res)
     t = res["totals"]
-    print(f"compare {city.id}: {t['compared']} readings compared on the same outline; label {t['label_match']} (exact text {t['label_exact']}), "
+    print(f"compare {city.id}: {t['compared']} readings compared on the same outline; label {t['label_match']} of {t['label_pairs']} labeled pairs "
+          f"(all pairs {t['label_match_all']}, exact text {t['label_exact']}), "
           f"use {t['use_match']}, risk {t['risk_match']}; only new {t['only_new']}, only assets {t['only_assets']}")
     print(f"  risks: {len(res['risks']['new'])} new, {len(res['risks']['assets'])} in assets; "
           f"only in new {len(res['risks']['only_in_new'])}, only in assets {len(res['risks']['only_in_assets'])}")

@@ -71,37 +71,46 @@ def write_jpeg(path, img, quality):
     path.write_bytes(buf.tobytes())
 
 
+def _images_worker(city_id: str, key: str) -> str:
+    city = C.City(city_id)
+    case = city.case(key)
+    lots = C.read_json(city.data / "lots.json")
+    extra = C.read_json(C.work_dir(city_id) / "assembled.extra.json")
+    img = cv2.imread(str(city.crop_path(case)), cv2.IMREAD_COLOR)
+    sh = lots["sheets"][key]
+    write_jpeg(city.data / sh["image_web"], web_version(img), P.WEB_QUALITY)
+    lines = line_drawing(img)
+    (city.data / sh["image_lines"]).parent.mkdir(parents=True, exist_ok=True)
+    cv2.imwrite(str(city.data / sh["image_lines"]), lines, [cv2.IMWRITE_PNG_COMPRESSION, 9])
+    tr = C.read_json(C.work_dir(city_id, "trace") / f"{key}.json")
+    polys = {o["id"]: o["polygon"] for o in tr["outlines"]}
+    n = 0
+    for b in lots["buildings"]:
+        if b["block"] == case["block"] and b["year"] == case["year"] and b["risk"]:
+            write_jpeg(city.data / b["risk"]["crop"], evidence_crop(img, polygon=polys[b["id"]]), P.EVIDENCE_QUALITY)
+            n += 1
+    for p in lots["risk_points"]:
+        if p["block"] == case["block"] and p["year"] == case["year"]:
+            write_jpeg(city.data / p["risk"]["crop"], evidence_crop(img, point=extra["_point_px"][p["id"]]), P.EVIDENCE_QUALITY)
+            n += 1
+    return f"web, lines and {n} evidence crops"
+
+
 def main(argv=None) -> int:
     ap = C.tool_parser("images", "Write the web images, line drawings and evidence crops (step 8).")
+    ap.add_argument("--jobs", type=int, default=1, help="process this many cases in parallel")
     args = ap.parse_args(argv)
     city = C.City(args.city)
     lots = C.read_json(city.data / "lots.json")
-    extra = C.read_json(C.work_dir(args.city) / "assembled.extra.json")
     cases = [c for c in C.selected_cases(city, args) if city.case_key(c) in lots["sheets"]]
-    traces = {}
-
-    def one(case):
-        key = city.case_key(case)
-        img = cv2.imread(str(city.crop_path(case)), cv2.IMREAD_COLOR)
-        sh = lots["sheets"][key]
-        write_jpeg(city.data / sh["image_web"], web_version(img), P.WEB_QUALITY)
-        lines = line_drawing(img)
-        (city.data / sh["image_lines"]).parent.mkdir(parents=True, exist_ok=True)
-        cv2.imwrite(str(city.data / sh["image_lines"]), lines, [cv2.IMWRITE_PNG_COMPRESSION, 9])
-        tr = C.read_json(C.work_dir(args.city, "trace") / f"{key}.json")
-        polys = {o["id"]: o["polygon"] for o in tr["outlines"]}
-        n = 0
-        for b in lots["buildings"]:
-            if b["block"] == case["block"] and b["year"] == case["year"] and b["risk"]:
-                write_jpeg(city.data / b["risk"]["crop"], evidence_crop(img, polygon=polys[b["id"]]), P.EVIDENCE_QUALITY)
-                n += 1
-        for p in lots["risk_points"]:
-            if p["block"] == case["block"] and p["year"] == case["year"]:
-                write_jpeg(city.data / p["risk"]["crop"], evidence_crop(img, point=extra["_point_px"][p["id"]]), P.EVIDENCE_QUALITY)
-                n += 1
-        return f"web, lines and {n} evidence crops"
-
-    return C.run_cases("images", city, cases, one)
+    code = C.run_cases_parallel("images", city, cases, _images_worker, args.jobs)
+    # remove evidence crops that no risk of lots.json refers to any more
+    wanted = {b["risk"]["crop"] for b in lots["buildings"] if b["risk"]} | {p["risk"]["crop"] for p in lots["risk_points"]}
+    for f in sorted((city.data / "crops").glob("*.jpg")):
+        if f"crops/{f.name}" not in wanted:
+            f.unlink()
+            print(f"images {city.id}: removed the stale crop {f.name}")
+    return code
 
 
 if __name__ == "__main__":
