@@ -27,6 +27,24 @@ def test_a_width_outside_10_percent_of_the_label_is_in_doubt(root):
     assert all(s["status"] == "in doubt" and s["delta_pct"] < -15 for s in sides.values())
 
 
+def test_a_label_inside_the_crossing_square_of_two_streets_is_skipped(root):
+    make_city(root)
+    p = root / "assets" / "fx" / "readings" / "b1_1900.json"
+    doc = json.loads(p.read_text(encoding="utf-8"))
+    # an avenue-width label sits where the west street meets the north street; it comes first in the file
+    doc["street_width_labels"].insert(0, {"text": "128'", "point_px": [300, 300]})
+    p.write_text(json.dumps(doc), encoding="utf-8")
+    run(root, "trace", "--city", "fx")
+    run(root, "readings", "--city", "fx")
+    run(root, "widths", "--city", "fx")
+    sides = load(root, "work/widths/b1_1900.json")["sides"]
+    for k in ("x0", "y0"):                                  # both streets own that corner
+        assert sides[k]["labeled_ft"] == 40, (k, sides[k])
+        assert sides[k]["status"] == "consistent"
+        assert sides[k]["labels_skipped"] == [{"text": "128'", "point_px": [300, 300], "reason": "inside the crossing square of two streets"}]
+    assert sides["x1"]["labels_skipped"] == [] and sides["y1"]["labels_skipped"] == []
+
+
 def test_no_label_and_hidden_far_side_statuses(root):
     make_city(root)
     # remove the labels and the facing edge of the west side from the fixture

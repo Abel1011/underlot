@@ -91,7 +91,7 @@ def lonlat(x_m, y_m):
 
 
 def make_city(root: Path, buildings=None, readings=None, label_ft=40, extra_cases=(), corrections=None,
-              osm_buildings=None, city_id="fx") -> Path:
+              osm_buildings=None, city_id="fx", corners=True) -> Path:
     """Write assets/<city_id>/ for a one-block city with one case (b1_1900), and return that folder."""
     a = root / "assets" / city_id
     (a / "sheets").mkdir(parents=True, exist_ok=True)
@@ -110,6 +110,9 @@ def make_city(root: Path, buildings=None, readings=None, label_ft=40, extra_case
     for yr in extra_cases:                       # a case whose crop does not exist
         c = dict(cases[0], year=yr, image=f"sheets/b1_{yr}.jpg", readings=f"readings/b1_{yr}.json")
         cases.append(c)
+    if not corners:
+        for c in cases:
+            c.pop("block_corners_px")
     cfg = {
         "id": city_id, "name": "Fixture City", "short_name": "Fixture", "state": "LA", "description": "A fixture.",
         "local_origin": list(ORIGIN), "center": list(ORIGIN), "years": [1900] + list(extra_cases),
@@ -137,9 +140,23 @@ def make_city(root: Path, buildings=None, readings=None, label_ft=40, extra_case
     return a
 
 
-def run(root: Path, module: str, *args: str, check=True):
+def patch_city(root: Path, fn, city_id="fx"):
+    """Edit the fixture's city.json in place: fn(cfg) changes the dict."""
+    p = root / "assets" / city_id / "city.json"
+    cfg = json.loads(p.read_text(encoding="utf-8"))
+    fn(cfg)
+    p.write_text(json.dumps(cfg), encoding="utf-8")
+
+
+def oim_points(n=5):
+    """OIM control points of the fixture case: crop px carried to sheet px by crop_to_sheet (+100, +100)."""
+    crop_pts = [(300, 300), (1100, 300), (1100, 1000), (300, 1000), (700, 650)][:n]
+    return [{"px": [x + 100, y + 100], "lonlat": px_lonlat(x, y)} for x, y in crop_pts]
+
+
+def run(root: Path, module: str, *args: str, check=True, env=None):
     """Run `python -m pipeline.<module> ...` with the fixture root. Returns the CompletedProcess."""
-    env = dict(os.environ, UNDERLOT_ROOT=str(root), PYTHONIOENCODING="utf-8")
+    env = dict(os.environ, UNDERLOT_ROOT=str(root), PYTHONIOENCODING="utf-8", **(env or {}))
     r = subprocess.run([sys.executable, "-m", f"pipeline.{module}", *args], cwd=PROJECT, env=env,
                        capture_output=True, text=True, encoding="utf-8")
     if check:

@@ -4,6 +4,8 @@ import json
 import shutil
 from pathlib import Path
 
+import pytest
+
 from conftest import PROJECT, chain, load, make_city, run
 
 
@@ -26,6 +28,7 @@ def test_the_trapezoid_flag_of_city_json_is_the_authority_and_the_computed_ones_
     assert r.returncode == 0
 
 
+@pytest.mark.slow
 def test_c11s_goes_from_assets_to_data_and_validates(tmp_path):
     base = tmp_path
     src = PROJECT / "assets" / "new-orleans"
@@ -34,6 +37,8 @@ def test_c11s_goes_from_assets_to_data_and_validates(tmp_path):
     (dst / "sheets").mkdir()
     for name in ("city.json", "osm.json", "corrections.json"):
         shutil.copy(src / name, dst / name)
+    (base / "data" / "new-orleans").mkdir(parents=True)                       # the approved corrections of the author
+    shutil.copy(PROJECT / "data" / "new-orleans" / "corrections.json", base / "data" / "new-orleans" / "corrections.json")
     for year in (1893, 1896, 1908, 1951):
         shutil.copy(src / "readings" / f"c11s_{year}.json", dst / "readings")
         shutil.copy(src / "sheets" / f"c11s_{year}.jpg", dst / "sheets")
@@ -42,8 +47,10 @@ def test_c11s_goes_from_assets_to_data_and_validates(tmp_path):
     assert list(lots["blocks"]) == ["c11s"] and sorted(lots["sheets"]) == ["c11s_1893", "c11s_1896", "c11s_1908", "c11s_1951"]
     assert 400 <= len(lots["buildings"]) <= 800
     risks = [b for b in lots["buildings"] if b["risk"]]
+    # the second reading of the station at 3060 (on the concrete-block building) loses its risk: one station, one risk
     assert sorted((b["year"], b["risk"]["name"]) for b in risks) == [
-        (1908, "Machine shop"), (1951, "Dry cleaner with solvent tank"), (1951, "Gas station"), (1951, "Gas station")]
+        (1908, "Machine shop"), (1951, "Dry cleaner with solvent tank"), (1951, "Gas station")]
+    assert next(b for b in risks if b["risk"]["name"] == "Gas station")["label"].startswith("1  FILLG STA.")
     dry = next(b for b in risks if "DRY CLEAN" in b["label"])
     assert dry["year"] == 1951 and dry["risk"]["reviewed_by"] == "Claude Opus" and dry["risk"]["read_by"] == "Claude Sonnet"
     assert (base / "data" / "new-orleans" / dry["risk"]["crop"]).is_file()
