@@ -1,0 +1,159 @@
+"""Access to a city's inputs and outputs, and the command-line conventions shared by the tools.
+
+Inputs: assets/<city>/ (read-only). Outputs: data/<city>/. The root can be moved with the
+UNDERLOT_ROOT environment variable so tests can run the tools on a small fixture folder.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+from pathlib import Path
+
+from . import geo
+
+
+def root() -> Path:
+    env = os.environ.get("UNDERLOT_ROOT")
+    return Path(env) if env else Path(__file__).resolve().parents[2]
+
+
+def assets_dir(city: str) -> Path:
+    return root() / "assets" / city
+
+
+def data_dir(city: str) -> Path:
+    return root() / "data" / city
+
+
+def work_dir(city: str, *sub: str) -> Path:
+    p = data_dir(city) / "work"
+    for s in sub:
+        p = p / s
+    return p
+
+
+# The published build uses the readings and corrections of assets/. The comparison variant uses the new
+# readings (data/<city>/readings/) and the reviewer's corrections, and never touches lots.json.
+VARIANTS = ("published", "compare")
+
+
+def variant_dir(city: str, variant: str, *sub: str) -> Path:
+    base = work_dir(city) if variant == "published" else work_dir(city, "compare")
+    for s in sub:
+        base = base / s
+    return base
+
+
+# ---------------------------------------------------------------- json io
+def read_json(path: Path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def write_json(path: Path, obj, compact: bool = False) -> None:
+    """Deterministic JSON: sorted keys are not used (insertion order is stable); fixed separators."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if compact:
+        text = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+    else:
+        text = json.dumps(obj, ensure_ascii=False, indent=2)
+    path.write_text(text + "\n", encoding="utf-8", newline="\n")
+
+
+# ---------------------------------------------------------------- city file
+class City:
+    def __init__(self, city_id: str):
+        self.id = city_id
+        self.assets = assets_dir(city_id)
+        self.data = data_dir(city_id)
+        self.cfg = read_json(self.assets / "city.json")
+        self.osm = read_json(self.assets / "osm.json")
+        self.origin = tuple(self.cfg["local_origin"])
+        self.blocks: dict = self.cfg["blocks"]
+        self.cases: list = self.cfg["cases"]
+        self._by_key = {f'{c["block"]}_{c["year"]}': c for c in self.cases}
+
+    # --- cases
+    def case_key(self, case) -> str:
+        return f'{case["block"]}_{case["year"]}'
+
+    def case(self, key: str) -> dict:
+        return self._by_key[key]
+
+    def select(self, block: str | None = None, year: int | None = None, only: list[str] | None = None):
+        out = []
+        for c in self.cases:
+            if block and c["block"] != block:
+                continue
+            if year and c["year"] != year:
+                continue
+            if only and c["block"] not in only:
+                continue
+            out.append(c)
+        return out
+
+    def crop_path(self, case) -> Path:
+        return self.assets / case["image"]
+
+    # --- streets and crossings
+    def street_width_ft(self, block_id: str, street: str) -> float:
+        b = self.blocks[block_id]
+        ov = b.get("street_width_overrides_ft", {})
+        if street in ov:
+            return float(ov[street])
+        from .. import params as P
+        return float(self.cfg["street_widths_ft"].get(street, P.TYPICAL_WIDTH_DEFAULT_FT))
+
+    def crossing_m(self, v_street: str, h_street: str):
+        """Crossing of a vertical and a horizontal street in local meters, from osm.json."""
+        for v, h, cid in self.cfg["crossings"]:
+            if v == v_street and h == h_street:
+                lon, lat = self.osm["crossings"][cid]
+                return geo.lonlat_to_m(lon, lat, self.origin)
+        raise KeyError(f"no crossing for {v_street} x {h_street}")
+
+    def block_crossings_m(self, block_id: str):
+        s = self.blocks[block_id]["streets"]
+        return {
+            "nw": self.crossing_m(s["x0"], s["y0"]),
+            "ne": self.crossing_m(s["x1"], s["y0"]),
+            "se": self.crossing_m(s["x1"], s["y1"]),
+            "sw": self.crossing_m(s["x0"], s["y1"]),
+        }
+
+    def block_name(self, block_id: str) -> str:
+        return self.blocks[block_id]["name"]
+
+
+# ---------------------------------------------------------------- command line
+def tool_parser(name: str, description: str) -> argparse.ArgumentParser:
+    ap = argparse.ArgumentParser(prog=f"pipeline.{name}", description=description)
+    ap.add_argument("--city", required=True)
+    ap.add_argument("--block", help="only this block")
+    ap.add_argument("--year", type=int, help="only this year")
+    ap.add_argument("--only", help="comma-separated block ids")
+    return ap
+
+
+def selected_cases(city: City, args):
+    only = args.only.split(",") if getattr(args, "only", None) else None
+    cases = city.select(args.block, args.year, only)
+    if not cases:
+        raise SystemExit(f"no case matches block={args.block} year={args.year} only={getattr(args, 'only', None)}")
+    return cases
+
+
+def run_cases(tool: str, city: City, cases, fn) -> int:
+    """Run fn(case) for each case, print one line per case, keep going after a failure. Returns the exit code."""
+    failed = 0
+    for case in cases:
+        key = city.case_key(case)
+        try:
+            msg = fn(case)
+            print(f"{tool} {city.id} {key}: {msg}", flush=True)
+        except Exception as e:  # noqa: BLE001 - report the case and the cause, then go on
+            failed += 1
+            print(f"{tool} {city.id} {key}: FAILED {type(e).__name__}: {e}", file=sys.stderr, flush=True)
+    return 1 if failed else 0
