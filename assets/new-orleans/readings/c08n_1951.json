@@ -1,0 +1,485 @@
+{
+ "case": "c08n_1951",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    590,
+    650
+   ],
+   "label": "1½ D.",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    590,
+    730
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    770,
+    695
+   ],
+   "label": "(O.U.)",
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1010,
+    675
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    600,
+    845
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    605,
+    925
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1000,
+    880
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1260,
+    655
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1340,
+    650
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1140,
+    1095
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1789,
+    730
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1979,
+    640
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2059,
+    645
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1884,
+    1045
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "gray",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    590,
+    1135
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    810,
+    1290
+   ],
+   "label": "A & W. HO. CONC. FL.",
+   "use": "Garage and warehouse",
+   "floors": 1,
+   "height_ft": 11,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1270,
+    1270
+   ],
+   "label": "MIRROR MFG. C.B. CONC. FL.",
+   "use": "Mirror factory",
+   "height_ft": 12,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "color": "blue",
+   "sure": true
+  },
+  {
+   "point_px": [
+    585,
+    1505
+   ],
+   "label": "A C.B.",
+   "use": "Private garage",
+   "floors": 1,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "color": "blue",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    900,
+    1465
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    980,
+    1435
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    700,
+    1650
+   ],
+   "label": "A (ST?)",
+   "use": "Private garage",
+   "color": "yellow",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1265,
+    1750
+   ],
+   "label": "S. C.B.",
+   "use": "Store",
+   "height_ft": 12,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "color": "blue",
+   "sure": true
+  },
+  {
+   "point_px": [
+    595,
+    1815
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    565,
+    1950
+   ],
+   "label": "S.",
+   "use": "Store",
+   "floors": 2,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    640,
+    1950
+   ],
+   "label": "S.",
+   "use": "Store",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    810,
+    1930
+   ],
+   "label": "S.",
+   "use": "Store",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    985,
+    1865
+   ],
+   "label": "S.",
+   "use": "Store",
+   "floors": 2,
+   "height_ft": 22,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1514,
+    1905
+   ],
+   "label": "REST. 2",
+   "use": "Restaurant",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1514,
+    1980
+   ],
+   "label": "OP 2ND C.B. 1ST",
+   "use": "Restaurant ground floor",
+   "floors": 2,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "color": "blue",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1639,
+    1930
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1704,
+    1925
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2034,
+    1257
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2044,
+    1335
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2039,
+    1440
+   ],
+   "label": "A.",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "gray",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1999,
+    1535
+   ],
+   "label": "HALL 1ST / D.",
+   "use": "Hall and dwelling",
+   "height_ft": 22,
+   "material_label": "Br.",
+   "material": "brick",
+   "color": "yellow",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1999,
+    1610
+   ],
+   "label": "Br. 1ST D.",
+   "use": "Dwelling",
+   "material_label": "Br.",
+   "material": "brick",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1909,
+    1805
+   ],
+   "label": "CONC. F.",
+   "use": "Filling station booth",
+   "floors": 1,
+   "color": "gray",
+   "roof": "slate or tin",
+   "risk": "gas_station",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1699,
+    1300
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1789,
+    1165
+   ],
+   "label": "(O.U.)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "42'",
+   "point_px": [
+    385,
+    630
+   ]
+  },
+  {
+   "text": "46'",
+   "point_px": [
+    2219,
+    620
+   ]
+  },
+  {
+   "text": "128'",
+   "point_px": [
+    2079,
+    2400
+   ]
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "case": "c02n_1893",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    667,
+    676
+   ],
+   "label": "S. (165)",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    932,
+    641
+   ],
+   "label": "(unlabeled, annex of 165)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    787,
+    846
+   ],
+   "label": "(163)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    697,
+    1031
+   ],
+   "label": "(161)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    737,
+    1251
+   ],
+   "label": "(159)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    737,
+    1446
+   ],
+   "label": "(157)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1462,
+    731
+   ],
+   "label": "(534, 534½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1642,
+    691
+   ],
+   "label": "(536, 536½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1927,
+    691
+   ],
+   "label": "(538, 538½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2347,
+    701
+   ],
+   "label": "(178, 178½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2297,
+    891
+   ],
+   "label": "(176, 176½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2357,
+    1071
+   ],
+   "label": "(174, 174½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2237,
+    1266
+   ],
+   "label": "(172, 172½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2337,
+    1461
+   ],
+   "label": "(170)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1947,
+    1381
+   ],
+   "label": "2 (unlabeled)",
+   "use": "Unlabeled annex",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2037,
+    1381
+   ],
+   "label": "2 (unlabeled)",
+   "use": "Unlabeled annex",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1997,
+    1631
+   ],
+   "label": "1 / 2 ○ 2 (unlabeled)",
+   "use": "Unlabeled annex",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    687,
+    2041
+   ],
+   "label": "S. (539)",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    892,
+    2011
+   ],
+   "label": "(541, 541½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1097,
+    2011
+   ],
+   "label": "(543, 543½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1297,
+    2011
+   ],
+   "label": "(545, 545½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1437,
+    2011
+   ],
+   "label": "(547)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1617,
+    2011
+   ],
+   "label": "(549)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1777,
+    2011
+   ],
+   "label": "(553)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1997,
+    2011
+   ],
+   "label": "(555, 555½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2187,
+    2011
+   ],
+   "label": "(557, 557½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2387,
+    2011
+   ],
+   "label": "(559, 559½)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "45'",
+   "point_px": [
+    2442,
+    481
+   ]
+  },
+  {
+   "text": "391",
+   "point_px": [
+    1547,
+    1321
+   ]
+  },
+  {
+   "text": "127'",
+   "point_px": [
+    2397,
+    2541
+   ]
+  }
+ ]
+}

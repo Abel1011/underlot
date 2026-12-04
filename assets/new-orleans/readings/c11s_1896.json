@@ -1,0 +1,931 @@
+{
+ "case": "c11s_1896",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    702,
+    958
+   ],
+   "label": "D. (3000)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    792,
+    958
+   ],
+   "label": "D. (3002)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    910,
+    958
+   ],
+   "label": "D. (3004)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    997,
+    958
+   ],
+   "label": "D. (3006)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1112,
+    938
+   ],
+   "label": "D. (3008)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1197,
+    948
+   ],
+   "label": "D. (3010)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1412,
+    908
+   ],
+   "label": "S. 1 1/2 (3014)",
+   "use": "Store",
+   "floors": 1.5,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1600,
+    950
+   ],
+   "label": "D. (3020)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1675,
+    958
+   ],
+   "label": "D. (3022)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1800,
+    958
+   ],
+   "label": "D. (3024)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1880,
+    953
+   ],
+   "label": "D. (3026)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2005,
+    993
+   ],
+   "label": "D. (3030)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2085,
+    993
+   ],
+   "label": "D. (3032)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2200,
+    1043
+   ],
+   "label": "D. (3034)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2275,
+    1043
+   ],
+   "label": "D. (3036)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2395,
+    998
+   ],
+   "label": "D. (3038)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2475,
+    993
+   ],
+   "label": "D. (3040)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2590,
+    1003
+   ],
+   "label": "D. (3042)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2665,
+    993
+   ],
+   "label": "D. (3044)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2780,
+    1003
+   ],
+   "label": "D. (3046)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2860,
+    1003
+   ],
+   "label": "D. (3048)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2968,
+    998
+   ],
+   "label": "D. (3050)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3053,
+    993
+   ],
+   "label": "D. (3052)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3223,
+    1038
+   ],
+   "label": "D. (3056)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3828,
+    948
+   ],
+   "label": "D. (1050)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3833,
+    1033
+   ],
+   "label": "D. (1048)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3833,
+    1158
+   ],
+   "label": "D. (1046)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3838,
+    1250
+   ],
+   "label": "D. (1044)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3763,
+    1612
+   ],
+   "label": "D. on Br. Piers 8' high (1036)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3423,
+    1937
+   ],
+   "label": "D. (1032)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3663,
+    2012
+   ],
+   "label": "(rectangle with X, unlabeled)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    3843,
+    2267
+   ],
+   "label": "D. (1018)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3833,
+    2437
+   ],
+   "label": "D. (1016)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3808,
+    2627
+   ],
+   "label": "D. (1014)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3828,
+    2797
+   ],
+   "label": "D. (1010)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3828,
+    2877
+   ],
+   "label": "D. (1008)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3823,
+    2987
+   ],
+   "label": "D. (1006)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3828,
+    3062
+   ],
+   "label": "D. (1004)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    3853,
+    3187
+   ],
+   "label": "2 S. (1002 / 3067)",
+   "use": "Store",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3413,
+    3207
+   ],
+   "label": "(rectangle with X) 1 1/2",
+   "use": "Unlabeled annex",
+   "floors": 1.5,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    3253,
+    3187
+   ],
+   "label": "Shed",
+   "use": "Shed",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3113,
+    3212
+   ],
+   "label": "D. (3051)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3003,
+    3217
+   ],
+   "label": "D. (3049)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2800,
+    3117
+   ],
+   "label": "D. (3047)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2610,
+    3077
+   ],
+   "label": "ARNOULT RIFLE CLUB (3043)",
+   "use": "Shooting club",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2605,
+    2780
+   ],
+   "label": "2 (part of the Arnoult Rifle Club)",
+   "use": "Shooting club",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2435,
+    3227
+   ],
+   "label": "S. (3039)",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2255,
+    3217
+   ],
+   "label": "D. (3035)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2330,
+    3217
+   ],
+   "label": "D. (3037)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2050,
+    3207
+   ],
+   "label": "D. (3031)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2130,
+    3207
+   ],
+   "label": "D. (3033)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1920,
+    2897
+   ],
+   "label": "D. (3029)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1705,
+    3222
+   ],
+   "label": "D. (3023)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1773,
+    3222
+   ],
+   "label": "D. (3025)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1745,
+    2917
+   ],
+   "label": "(unlabeled)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1522,
+    3207
+   ],
+   "label": "D. (3019)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1592,
+    3207
+   ],
+   "label": "D. (3021)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1362,
+    3097
+   ],
+   "label": "D. (3015)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    717,
+    1408
+   ],
+   "label": "D. (1039)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    717,
+    1493
+   ],
+   "label": "D. (1037)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    717,
+    1677
+   ],
+   "label": "D. (1033)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    787,
+    1807
+   ],
+   "label": "D. (1029)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    710,
+    1992
+   ],
+   "label": "D. (1025)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    712,
+    2067
+   ],
+   "label": "D. (1023)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    897,
+    2207
+   ],
+   "label": "D. (1021)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    712,
+    2377
+   ],
+   "label": "D. (1019)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    712,
+    2457
+   ],
+   "label": "D. (1017)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    717,
+    2602
+   ],
+   "label": "D. (1013)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    682,
+    2837
+   ],
+   "label": "D. (1009)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    697,
+    2962
+   ],
+   "label": "D. (1007)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    697,
+    3037
+   ],
+   "label": "D. (1005)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    697,
+    3142
+   ],
+   "label": "D. 1 1/2 (1003)",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    692,
+    3222
+   ],
+   "label": "D. (1001)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1405,
+    1670
+   ],
+   "label": "(rectangle with X, unlabeled)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "45'",
+   "point_px": [
+    642,
+    3407
+   ]
+  },
+  {
+   "text": "20'",
+   "point_px": [
+    1297,
+    963
+   ]
+  },
+  {
+   "text": "13'",
+   "point_px": [
+    1507,
+    963
+   ]
+  },
+  {
+   "text": "13'",
+   "point_px": [
+    782,
+    1907
+   ]
+  },
+  {
+   "text": "42'",
+   "point_px": [
+    3668,
+    1852
+   ]
+  },
+  {
+   "text": "27'",
+   "point_px": [
+    3668,
+    2137
+   ]
+  },
+  {
+   "text": "15'",
+   "point_px": [
+    3653,
+    2522
+   ]
+  },
+  {
+   "text": "14'",
+   "point_px": [
+    2920,
+    3132
+   ]
+  }
+ ]
+}

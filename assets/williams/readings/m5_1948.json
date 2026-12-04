@@ -1,0 +1,291 @@
+{
+ "case": "m5_1948",
+ "reader": "Claude Haiku",
+ "readings": [
+  {
+   "point_px": [
+    1165,
+    962
+   ],
+   "label": "ELEC. REP.",
+   "use": "Electrical repair shop",
+   "height_ft": 18,
+   "color": "pink",
+   "risk": "auto_repair",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1295,
+    1132
+   ],
+   "label": "REP. & STGE GARAGE (30 CARS, IRON POSTS, CONC. FL...)",
+   "use": "Auto repair",
+   "height_ft": 18,
+   "color": "pink",
+   "risk": "auto_repair",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1215,
+    1382
+   ],
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "height_ft": 16,
+   "color": "blue",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1795,
+    962
+   ],
+   "label": "BANK",
+   "use": "Bank",
+   "height_ft": 16,
+   "color": "pink",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1575,
+    1212
+   ],
+   "label": "DRY CLEANING",
+   "use": "Dry cleaner",
+   "height_ft": 18,
+   "color": "pink",
+   "risk": "dry_cleaner",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1725,
+    1102
+   ],
+   "label": "S",
+   "use": "Store",
+   "material_label": "Conc.",
+   "material": "concrete",
+   "color": "blue",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1775,
+    1252
+   ],
+   "label": "VAC.",
+   "use": "No use (vacant)",
+   "height_ft": 18,
+   "color": "blue",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1685,
+    1402
+   ],
+   "label": "S",
+   "use": "Store",
+   "height_ft": 16,
+   "color": "blue",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1153,
+    1562
+   ],
+   "label": "AUTO REPAIR",
+   "use": "Auto repair",
+   "height_ft": 17,
+   "material_label": "Fr.",
+   "material": "frame",
+   "color": "pink",
+   "risk": "auto_repair",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1273,
+    1552
+   ],
+   "label": "LR. (partial, illegible)",
+   "use": "Unlabeled annex",
+   "color": "pink",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1523,
+    1752
+   ],
+   "label": "AUTO SALES & SERVICE",
+   "use": "Auto repair",
+   "height_ft": 18,
+   "material_label": "Br. & Stone",
+   "material": "brick",
+   "color": "blue",
+   "risk": "auto_repair",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1823,
+    1812
+   ],
+   "label": "GAS & OIL",
+   "use": "Filling station",
+   "risk": "gas_station",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1713,
+    1542
+   ],
+   "label": "REST.",
+   "use": "Restaurant",
+   "height_ft": 18,
+   "color": "blue",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1908,
+    1542
+   ],
+   "use": "Unlabeled annex",
+   "height_ft": 18,
+   "color": "yellow",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1561,
+    1542
+   ],
+   "use": "Unlabeled annex",
+   "color": "pink",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1533,
+    1542
+   ],
+   "use": "Unlabeled annex",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1403,
+    1542
+   ],
+   "label": "? (HEAD, very blurry)",
+   "use": "No legible use",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1773,
+    2522
+   ],
+   "label": "BANQUET HALL & LODGE RMS",
+   "use": "Banquet hall and lodge rooms",
+   "height_ft": 30,
+   "material_label": "Stone & Br.",
+   "material": "brick",
+   "color": "pink",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1723,
+    2302
+   ],
+   "label": "FURNI. SOME PAINT",
+   "use": "Store",
+   "floors": 2,
+   "color": "pink",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1273,
+    2347
+   ],
+   "label": "COAL",
+   "use": "Warehouse",
+   "floors": 1,
+   "color": "pink",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1458,
+    2332
+   ],
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "height_ft": 12,
+   "color": "pink",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1473,
+    2472
+   ],
+   "use": "Unlabeled annex",
+   "height_ft": 12,
+   "color": "blue",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1498,
+    2602
+   ],
+   "label": "STAIRS",
+   "use": "Unlabeled annex (stairs)",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1528,
+    2612
+   ],
+   "use": "Unlabeled annex",
+   "floors": 2,
+   "color": "pink",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1823,
+    2592
+   ],
+   "label": "REST.",
+   "use": "Restaurant",
+   "color": "pink",
+   "sure": false
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "50'",
+   "point_px": [
+    948,
+    2662
+   ]
+  }
+ ]
+}

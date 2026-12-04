@@ -1,0 +1,217 @@
+{
+ "case": "m6_1898",
+ "reader": "Claude Haiku",
+ "readings": [
+  {
+   "point_px": [
+    1210,
+    1527
+   ],
+   "label": "Sal. & Liquors",
+   "use": "Saloon",
+   "floors": 1,
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1175,
+    1817
+   ],
+   "label": "Rest",
+   "use": "Restaurant",
+   "floors": 1,
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1325,
+    1835
+   ],
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1850,
+    1437
+   ],
+   "label": "Ice Ho.",
+   "use": "Ice warehouse",
+   "floors": 1,
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1850,
+    1557
+   ],
+   "label": "Liquor Stge",
+   "use": "Liquor store",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1855,
+    1810
+   ],
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1820,
+    1877
+   ],
+   "label": "Chine Laundry",
+   "use": "Laundry",
+   "floors": 1,
+   "material": "concrete",
+   "color": "blue",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1250,
+    1975
+   ],
+   "label": "Sal. Lodgings 2°",
+   "use": "Rooms with saloon",
+   "floors": 2,
+   "material": "brick",
+   "color": "pink",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1600,
+    1955
+   ],
+   "label": "Stge",
+   "use": "Storehouse",
+   "floors": 1,
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1665,
+    1945
+   ],
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1290,
+    2132
+   ],
+   "label": "Sal, Rest. & Gamblg",
+   "use": "Saloon, restaurant and casino",
+   "floors": 1,
+   "material": "concrete",
+   "color": "blue",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1290,
+    2287
+   ],
+   "label": "Sal, Rest. & Gamblg",
+   "use": "Saloon, restaurant and casino",
+   "floors": 1,
+   "height_ft": 18,
+   "material": "concrete",
+   "color": "blue",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1546,
+    2110
+   ],
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "material": "iron",
+   "color": "gray",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1728,
+    2103
+   ],
+   "label": "SP",
+   "use": "Unidentified (SP)",
+   "floors": 1,
+   "material": "frame",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1802,
+    2059
+   ],
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1755,
+    2317
+   ],
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1655,
+    2332
+   ],
+   "label": "SP",
+   "use": "Unidentified (SP)",
+   "material": "iron",
+   "color": "gray",
+   "roof": "slate or tin",
+   "sure": false
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "case": "m6_1948",
+ "reader": "Claude Opus",
+ "readings": [
+  {
+   "point_px": [
+    1090,
+    1040
+   ],
+   "label": "GAS & OIL",
+   "use": "Service station (Gas & Oil)",
+   "floors": 1,
+   "material_label": "Conc. Fl. · Reinf. Conc. · Pilast'd wall",
+   "material": "concrete",
+   "risk": "gas_station",
+   "sure": true,
+   "year": 1948,
+   "address": "101 N 1st St (corner with Bill Williams Ave)"
+  },
+  {
+   "point_px": [
+    950,
+    930
+   ],
+   "label": "1",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "sure": true,
+   "year": 1948,
+   "address": "101 N 1st St (fondo)"
+  },
+  {
+   "point_px": [
+    680,
+    1230
+   ],
+   "label": "REST.",
+   "use": "Restaurant",
+   "floors": 1,
+   "height_ft": 16,
+   "sure": true,
+   "year": 1948,
+   "address": "109 Railroad Ave"
+  },
+  {
+   "point_px": [
+    1230,
+    1400
+   ],
+   "label": "REST.",
+   "use": "Restaurant",
+   "floors": 2,
+   "sure": true,
+   "year": 1948,
+   "address": "114 Bill Williams Ave"
+  },
+  {
+   "point_px": [
+    700,
+    1530
+   ],
+   "label": "1",
+   "use": "Unlabeled",
+   "floors": 1,
+   "height_ft": 15,
+   "sure": true,
+   "year": 1948,
+   "address": "113-117 Railroad Ave"
+  },
+  {
+   "point_px": [
+    1330,
+    1545
+   ],
+   "label": "S",
+   "use": "Store",
+   "height_ft": 24,
+   "sure": true,
+   "year": 1948,
+   "address": "118 Bill Williams Ave"
+  },
+  {
+   "point_px": [
+    730,
+    1665
+   ],
+   "label": "1",
+   "use": "Unlabeled (text covered by a patch)",
+   "floors": 1,
+   "height_ft": 14,
+   "sure": true,
+   "year": 1948,
+   "address": "121 Railroad Ave"
+  },
+  {
+   "point_px": [
+    1330,
+    1675
+   ],
+   "label": "S",
+   "use": "Store",
+   "sure": true,
+   "year": 1948,
+   "address": "122 Bill Williams Ave"
+  },
+  {
+   "point_px": [
+    760,
+    1835
+   ],
+   "label": "MDSE. STGE.",
+   "use": "Merchandise storage",
+   "floors": 1,
+   "height_ft": 16,
+   "sure": true,
+   "year": 1948,
+   "address": "125 Railroad Ave"
+  },
+  {
+   "point_px": [
+    645,
+    1790
+   ],
+   "label": "A",
+   "use": "Private garage (A = auto)",
+   "floors": 1,
+   "sure": true,
+   "year": 1948,
+   "address": "125 Railroad Ave (fondo)"
+  },
+  {
+   "point_px": [
+    1335,
+    1805
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 1,
+   "height_ft": 16,
+   "sure": true,
+   "year": 1948,
+   "address": "126 Bill Williams Ave"
+  },
+  {
+   "point_px": [
+    995,
+    1785
+   ],
+   "label": "CONC.",
+   "use": "Annex",
+   "floors": 1,
+   "material_label": "Conc.",
+   "material": "concrete",
+   "sure": true,
+   "year": 1948,
+   "address": "block center"
+  },
+  {
+   "point_px": [
+    1010,
+    1878
+   ],
+   "label": "1 CONC.",
+   "use": "Annex",
+   "floors": 1,
+   "material_label": "Conc.",
+   "material": "concrete",
+   "sure": true,
+   "year": 1948,
+   "address": "block center"
+  },
+  {
+   "point_px": [
+    810,
+    1945
+   ],
+   "label": "S · BR. 2D · ROOMG. 2D",
+   "use": "Store with rooms for rent above",
+   "floors": 2,
+   "height_ft": 30,
+   "material_label": "Br. 2d",
+   "material": "brick",
+   "sure": true,
+   "year": 1948,
+   "address": "129 Railroad Ave"
+  },
+  {
+   "point_px": [
+    1310,
+    1965
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 2,
+   "height_ft": 24,
+   "sure": true,
+   "year": 1948,
+   "address": "130-134 Bill Williams Ave"
+  },
+  {
+   "point_px": [
+    750,
+    2110
+   ],
+   "label": "2 · BR. ON 2ND",
+   "use": "Unlabeled",
+   "floors": 2,
+   "height_ft": 30,
+   "material_label": "Br. on 2nd",
+   "material": "brick",
+   "sure": true,
+   "year": 1948,
+   "address": "133 Railroad Ave"
+  },
+  {
+   "point_px": [
+    997,
+    2088
+   ],
+   "label": "2x",
+   "use": "Frame annex (stairs or porch)",
+   "floors": 2,
+   "sure": true,
+   "year": 1948,
+   "address": "block center"
+  },
+  {
+   "point_px": [
+    1340,
+    2090
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 1,
+   "height_ft": 14,
+   "sure": true,
+   "year": 1948,
+   "address": "138 Bill Williams Ave"
+  },
+  {
+   "point_px": [
+    720,
+    2340
+   ],
+   "label": "ONE S",
+   "use": "One-story store",
+   "floors": 1,
+   "height_ft": 18,
+   "sure": true,
+   "year": 1948,
+   "address": "137-141 Railroad Ave"
+  },
+  {
+   "point_px": [
+    1145,
+    2290
+   ],
+   "label": "C.B.",
+   "use": "Unlabeled (concrete blocks, divided into units C and B)",
+   "floors": 1,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "sure": true,
+   "year": 1948,
+   "address": "104-108 N 2nd St"
+  },
+  {
+   "point_px": [
+    1325,
+    2475
+   ],
+   "label": "GAS & OIL",
+   "use": "Service station (Gas & Oil)",
+   "floors": 1,
+   "risk": "gas_station",
+   "sure": true,
+   "year": 1948,
+   "address": "102 N 2nd St (corner with Bill Williams Ave)"
+  }
+ ]
+}

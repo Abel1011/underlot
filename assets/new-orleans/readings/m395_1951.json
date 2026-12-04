@@ -1,0 +1,286 @@
+{
+ "case": "m395_1951",
+ "reader": "Claude Opus",
+ "readings": [
+  {
+   "point_px": [
+    1567,
+    1714
+   ],
+   "label": "FILL'G STA. · CONC. FL.",
+   "use": "Service station",
+   "floors": 1,
+   "material_label": "Conc. Fl.",
+   "risk": "gas_station",
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "2521 St Claude Ave (corner of Almonaster, now Franklin Ave)"
+  },
+  {
+   "point_px": [
+    1735,
+    1672
+   ],
+   "label": "G.TS",
+   "use": "Gasoline tanks (3)",
+   "floors": 1,
+   "risk": "gas_station",
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "next to the station at 2521 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1740,
+    696
+   ],
+   "label": "AUTO REP. · CONC.",
+   "use": "Auto repair",
+   "floors": 1,
+   "material_label": "Conc.",
+   "material": "concrete",
+   "risk": "auto_repair",
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "corner of Marais and Almonaster (now Franklin Ave)"
+  },
+  {
+   "point_px": [
+    1934,
+    601
+   ],
+   "label": "FILG. STA · CONC. FL.",
+   "use": "Service station",
+   "floors": 1,
+   "risk": "gas_station",
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "corner of Marais and Almonaster (now Franklin Ave)"
+  },
+  {
+   "point_px": [
+    758,
+    1903
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "2501-2503 St Claude Ave (corner of Music)"
+  },
+  {
+   "point_px": [
+    958,
+    1893
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "2505-2507 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1100,
+    1845
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "2511 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1289,
+    1877
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "2513-2515 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1903,
+    905
+   ],
+   "label": "D 1½",
+   "use": "Dwelling",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "1122 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    1850,
+    1126
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "1116-1120 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    1819,
+    1294
+   ],
+   "label": "D · S",
+   "use": "Dwelling and store",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "1110-1114 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    653,
+    622
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "1129-1131 Music St"
+  },
+  {
+   "point_px": [
+    664,
+    774
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "1127 Music St"
+  },
+  {
+   "point_px": [
+    664,
+    874
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "Music St"
+  },
+  {
+   "point_px": [
+    675,
+    989
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "1117-1119 Music St"
+  },
+  {
+   "point_px": [
+    758,
+    1168
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "1113-1115 Music St"
+  },
+  {
+   "point_px": [
+    790,
+    1388
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "1111 Music St"
+  },
+  {
+   "point_px": [
+    695,
+    1483
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "Music St (fondo de 2501)"
+  },
+  {
+   "point_px": [
+    1010,
+    580
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "Marais St"
+  },
+  {
+   "point_px": [
+    1210,
+    570
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "Marais St"
+  },
+  {
+   "point_px": [
+    1378,
+    564
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m395",
+   "address": "Marais St"
+  }
+ ]
+}

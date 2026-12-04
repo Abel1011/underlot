@@ -1,0 +1,324 @@
+{
+ "case": "m6_1910",
+ "reader": "Claude Opus",
+ "readings": [
+  {
+   "point_px": [
+    1260,
+    1000
+   ],
+   "label": "Cobbler",
+   "use": "Shoe shop",
+   "floors": 1,
+   "height_ft": 14,
+   "sure": true,
+   "year": 1910,
+   "address": "lot 31 (corner of 1st and Bill Williams)"
+  },
+  {
+   "point_px": [
+    628,
+    1110
+   ],
+   "label": "Rest. on wheels",
+   "use": "Restaurant on wheels (railcar)",
+   "floors": 1,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 12"
+  },
+  {
+   "point_px": [
+    710,
+    1305
+   ],
+   "label": "Sal.",
+   "use": "Saloon (saloon)",
+   "floors": 1,
+   "height_ft": 14,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 11"
+  },
+  {
+   "point_px": [
+    1330,
+    1305
+   ],
+   "label": "Rms.",
+   "use": "Rooms for rent",
+   "floors": 1,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 33"
+  },
+  {
+   "point_px": [
+    710,
+    1450
+   ],
+   "label": "Sal.",
+   "use": "Saloon (saloon)",
+   "floors": 1,
+   "height_ft": 14,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 10"
+  },
+  {
+   "point_px": [
+    1310,
+    1405
+   ],
+   "label": "Rms.",
+   "use": "Rooms for rent",
+   "floors": 1,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 34"
+  },
+  {
+   "point_px": [
+    740,
+    1595
+   ],
+   "label": "Rest.",
+   "use": "Restaurant",
+   "floors": 1,
+   "height_ft": 14,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 8"
+  },
+  {
+   "point_px": [
+    1290,
+    1610
+   ],
+   "label": "Ir. Cl.",
+   "use": "Annex",
+   "floors": 1,
+   "material_label": "Ir. Cl.",
+   "material": "iron",
+   "sure": true,
+   "year": 1910,
+   "address": "lote 35"
+  },
+  {
+   "point_px": [
+    780,
+    1730
+   ],
+   "label": "Whol. Liquors",
+   "use": "Wholesale liquors",
+   "floors": 1,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 7"
+  },
+  {
+   "point_px": [
+    780,
+    1900
+   ],
+   "label": "Gen'l S.",
+   "use": "General storehouse",
+   "floors": 1,
+   "height_ft": 16,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 6"
+  },
+  {
+   "point_px": [
+    1025,
+    1945
+   ],
+   "label": "Ir. Cl.",
+   "use": "Annex",
+   "floors": 1,
+   "material_label": "Ir. Cl.",
+   "material": "iron",
+   "sure": true,
+   "year": 1910,
+   "address": "lote 6 (fondo)"
+  },
+  {
+   "point_px": [
+    1010,
+    2000
+   ],
+   "label": "Ir. Cl.",
+   "use": "Annex",
+   "floors": 1,
+   "material_label": "Ir. Cl.",
+   "material": "iron",
+   "sure": true,
+   "year": 1910,
+   "address": "lote 5 (fondo)"
+  },
+  {
+   "point_px": [
+    780,
+    2050
+   ],
+   "label": "Sal. · Br. 2d",
+   "use": "Saloon (saloon)",
+   "floors": 2,
+   "height_ft": 30,
+   "material_label": "Br.",
+   "material": "brick",
+   "sure": true,
+   "year": 1910,
+   "address": "lote 5"
+  },
+  {
+   "point_px": [
+    1290,
+    2015
+   ],
+   "label": "Bed Rms. · No Ch.",
+   "use": "Dormitories",
+   "floors": 1,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 38"
+  },
+  {
+   "point_px": [
+    760,
+    2170
+   ],
+   "label": "Sal. · Br. 2d",
+   "use": "Saloon (saloon)",
+   "floors": 2,
+   "height_ft": 30,
+   "material_label": "Br.",
+   "material": "brick",
+   "sure": true,
+   "year": 1910,
+   "address": "lote 4"
+  },
+  {
+   "point_px": [
+    975,
+    2240
+   ],
+   "label": "Ir. Cl.",
+   "use": "Annex",
+   "floors": 1,
+   "material_label": "Ir. Cl.",
+   "material": "iron",
+   "sure": true,
+   "year": 1910,
+   "address": "lote 4 (fondo)"
+  },
+  {
+   "point_px": [
+    1280,
+    2175
+   ],
+   "label": "Tailor",
+   "use": "Tailor shop",
+   "floors": 1,
+   "height_ft": 12,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 39"
+  },
+  {
+   "point_px": [
+    750,
+    2350
+   ],
+   "label": "Rest.",
+   "use": "Restaurant",
+   "floors": 1,
+   "height_ft": 18,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 3"
+  },
+  {
+   "point_px": [
+    760,
+    2500
+   ],
+   "label": "Sal.",
+   "use": "Saloon (saloon)",
+   "floors": 1,
+   "height_ft": 18,
+   "sure": true,
+   "year": 1910,
+   "address": "lot 2 (corner of 2nd and Railroad)"
+  },
+  {
+   "point_px": [
+    1050,
+    2545
+   ],
+   "label": "Barber · Ir. Cl.",
+   "use": "Barber shop",
+   "floors": 1,
+   "height_ft": 12,
+   "material_label": "Ir. Cl.",
+   "material": "iron",
+   "sure": true,
+   "year": 1910,
+   "address": "lote 53"
+  },
+  {
+   "point_px": [
+    1180,
+    2480
+   ],
+   "label": "Ir. Cl.",
+   "use": "Annex",
+   "floors": 1,
+   "material_label": "Ir. Cl.",
+   "material": "iron",
+   "sure": true,
+   "year": 1910,
+   "address": "lote 52"
+  },
+  {
+   "point_px": [
+    1330,
+    2530
+   ],
+   "label": "Drugs · Ir. Cl.",
+   "use": "Drugstore",
+   "floors": 1,
+   "height_ft": 16,
+   "material_label": "Ir. Cl.",
+   "material": "iron",
+   "sure": true,
+   "year": 1910,
+   "address": "lot 51 (corner of 2nd and Bill Williams)"
+  },
+  {
+   "point_px": [
+    1360,
+    2640
+   ],
+   "label": "1 (contorno punteado)",
+   "use": "Open shed",
+   "floors": 1,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 51 (fondo)"
+  },
+  {
+   "point_px": [
+    1390,
+    2272
+   ],
+   "label": "1 x",
+   "use": "Frame annex",
+   "floors": 1,
+   "sure": true,
+   "year": 1910,
+   "address": "lote 39 (fondo)"
+  }
+ ]
+}

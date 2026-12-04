@@ -1,0 +1,525 @@
+{
+ "case": "c01n_1951",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    1082,
+    752
+   ],
+   "label": "S 2 (1129, 1129½, 1131; 2204 Marais)",
+   "use": "Store",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1387,
+    747
+   ],
+   "label": "2 / 2 / 2 (anexos a la tienda)",
+   "use": "Unlabeled annex",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1487,
+    697
+   ],
+   "label": "A (2210)",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1572,
+    697
+   ],
+   "label": "A (2212)",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1712,
+    702
+   ],
+   "label": "D (2214)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1790,
+    702
+   ],
+   "label": "D (2216)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1957,
+    695
+   ],
+   "label": "D (2220)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2027,
+    695
+   ],
+   "label": "D (2222)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2135,
+    687
+   ],
+   "label": "D (2224)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2272,
+    689
+   ],
+   "label": "D (2226)",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2364,
+    689
+   ],
+   "label": "D (2228)",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2472,
+    680
+   ],
+   "label": "D (2230)",
+   "use": "Dwelling",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2657,
+    682
+   ],
+   "label": "HALL (1128, 1130)",
+   "use": "Hall (Hall)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1957,
+    987
+   ],
+   "label": "D (2220½)",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2027,
+    987
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1107,
+    932
+   ],
+   "label": "D (1127)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1087,
+    1032
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1572,
+    920
+   ],
+   "label": "(O.U.)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1107,
+    1125
+   ],
+   "label": "D (1121)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1107,
+    1195
+   ],
+   "label": "D (1119)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1107,
+    1315
+   ],
+   "label": "D (1117)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1107,
+    1390
+   ],
+   "label": "D (1115)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1127,
+    1525
+   ],
+   "label": "D (1113)",
+   "use": "Dwelling",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1127,
+    1610
+   ],
+   "label": "D (1111-13-1113½)",
+   "use": "Dwelling",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1422,
+    1765
+   ],
+   "label": "CONC FL / FILLG STA (1107, 1109, 1101)",
+   "use": "Filling station",
+   "floors": 1,
+   "color": "gray",
+   "roof": "slate or tin",
+   "risk": "gas_station",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2652,
+    1155
+   ],
+   "label": "D (1118)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2652,
+    1285
+   ],
+   "label": "D (1114)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2662,
+    1493
+   ],
+   "label": "D (1112)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2652,
+    1565
+   ],
+   "label": "D (1110)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2572,
+    1765
+   ],
+   "label": "4 W.G. SKYLTS / AUTO PAINTG & REP. / CONC. FL. / PILAST'D. WALLS / MSB. RF. STEEL TRUSSES",
+   "use": "Auto repair (painting and repair)",
+   "floors": 1,
+   "height_ft": 12,
+   "color": "pink",
+   "risk": "auto_repair",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2652,
+    1980
+   ],
+   "label": "S 2 23'",
+   "use": "Store",
+   "floors": 2,
+   "height_ft": 23,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1717,
+    1995
+   ],
+   "label": "S 1 12' (2213, 2215)",
+   "use": "Store",
+   "floors": 1,
+   "height_ft": 12,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1797,
+    1995
+   ],
+   "label": "CB 8 10'",
+   "use": "Unlabeled annex",
+   "height_ft": 10,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "color": "blue",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1962,
+    1995
+   ],
+   "label": "D (2221)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2162,
+    1990
+   ],
+   "label": "D 1½ (2225)",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2242,
+    1985
+   ],
+   "label": "S (2227)",
+   "use": "Store",
+   "floors": 1.5,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1967,
+    1440
+   ],
+   "label": "3-CARS A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1812,
+    1405
+   ],
+   "label": "CONC. FL.",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1932,
+    1730
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2057,
+    1800
+   ],
+   "label": "(unlabeled, 1)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": false
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "49'",
+   "point_px": [
+    1070,
+    520
+   ]
+  },
+  {
+   "text": "49'",
+   "point_px": [
+    2690,
+    600
+   ]
+  },
+  {
+   "text": "390",
+   "point_px": [
+    2200,
+    1300
+   ]
+  },
+  {
+   "text": "185'",
+   "point_px": [
+    700,
+    700
+   ]
+  },
+  {
+   "text": "128'",
+   "point_px": [
+    1100,
+    2400
+   ]
+  }
+ ]
+}

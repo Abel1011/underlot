@@ -1,0 +1,412 @@
+{
+ "case": "m369_1951",
+ "reader": "Claude Opus",
+ "readings": [
+  {
+   "point_px": [
+    627,
+    1033
+   ],
+   "label": "S · 2 D",
+   "use": "Store with dwelling above",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2400-2402 St Claude Ave (corner of St Roch)"
+  },
+  {
+   "point_px": [
+    830,
+    1039
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2404-2406 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1021,
+    1039
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2408-2410 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1177,
+    1039
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2414 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1397,
+    1109
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2418 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1559,
+    1068
+   ],
+   "label": "S S · C.B. 1ST",
+   "use": "Stores (concrete blocks on ground floor)",
+   "floors": 2,
+   "height_ft": 22,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2420-2422 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1744,
+    1039
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2424-2426 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1930,
+    1068
+   ],
+   "label": "S · D D",
+   "use": "Store and double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2428-2430 St Claude Ave"
+  },
+  {
+   "point_px": [
+    2097,
+    1045
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2436 St Claude Ave"
+  },
+  {
+   "point_px": [
+    2305,
+    1033
+   ],
+   "label": "FURNE",
+   "use": "Furniture store",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2438-2440 St Claude Ave (corner of Music)"
+  },
+  {
+   "point_px": [
+    783,
+    1915
+   ],
+   "label": "GREATER THOMPSON M.E. CHURCH (COLORED) · HEAT: STOVES",
+   "use": "Church",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1021 St Roch Ave"
+  },
+  {
+   "point_px": [
+    1176,
+    1786
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1023 St Roch Ave (fondo)"
+  },
+  {
+   "point_px": [
+    2253,
+    1803
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1020 Music St"
+  },
+  {
+   "point_px": [
+    2241,
+    1962
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1018 Music St"
+  },
+  {
+   "point_px": [
+    2323,
+    1620
+   ],
+   "label": "D D",
+   "use": "Dwellings",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1026-1028 Music St"
+  },
+  {
+   "point_px": [
+    1003,
+    2491
+   ],
+   "label": "A UNDER · D D",
+   "use": "Double dwelling with garage below",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2511-2513 N Rampart St"
+  },
+  {
+   "point_px": [
+    1200,
+    2732
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2515-2517 N Rampart St"
+  },
+  {
+   "point_px": [
+    1350,
+    2732
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2519 N Rampart St"
+  },
+  {
+   "point_px": [
+    1535,
+    2715
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2525 N Rampart St"
+  },
+  {
+   "point_px": [
+    1714,
+    2715
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2527-2529 N Rampart St"
+  },
+  {
+   "point_px": [
+    1905,
+    2715
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2531-2533 N Rampart St"
+  },
+  {
+   "point_px": [
+    2102,
+    2750
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "2535-2537 N Rampart St"
+  },
+  {
+   "point_px": [
+    2283,
+    2773
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "corner of N Rampart and Music"
+  },
+  {
+   "point_px": [
+    2323,
+    2632
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1006 Music St"
+  },
+  {
+   "point_px": [
+    616,
+    2368
+   ],
+   "label": "S (TILE)",
+   "use": "Store (clay tiles)",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1009 St Roch Ave"
+  },
+  {
+   "point_px": [
+    842,
+    2362
+   ],
+   "label": "WOODWK'G",
+   "use": "Carpentry shop",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1009 St Roch Ave (fondo)"
+  },
+  {
+   "point_px": [
+    587,
+    2491
+   ],
+   "label": "STOVE REP. · S",
+   "use": "Stove repair",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1005 St Roch Ave"
+  },
+  {
+   "point_px": [
+    610,
+    2703
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1001-1003 St Roch Ave (corner of N Rampart)"
+  },
+  {
+   "point_px": [
+    616,
+    2140
+   ],
+   "label": "D D",
+   "use": "Dwellings",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1015-1017 St Roch Ave"
+  },
+  {
+   "point_px": [
+    598,
+    2273
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1011 St Roch Ave"
+  },
+  {
+   "point_px": [
+    616,
+    2479
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m369",
+   "address": "1007 St Roch Ave"
+  }
+ ]
+}

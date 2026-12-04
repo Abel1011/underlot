@@ -1,0 +1,311 @@
+{
+ "case": "c15n_1896",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    2400,
+    1370
+   ],
+   "label": "D. (1114)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2400,
+    1450
+   ],
+   "label": "D. (1112)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2200,
+    1370
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1950,
+    1540
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2150,
+    1490
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2150,
+    1560
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2350,
+    1560
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2130,
+    1660
+   ],
+   "label": "KILN",
+   "use": "Kiln (Kiln)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2290,
+    1750
+   ],
+   "label": "HOOP HO.",
+   "use": "Hoop house (Hoop House)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2200,
+    1950
+   ],
+   "label": "COOPER SHOP",
+   "use": "Cooperage (Cooper Shop)",
+   "floors": 1,
+   "color": "green",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2350,
+    1940
+   ],
+   "label": "COOPER SHOP (1 1/2)",
+   "use": "Cooperage (Cooper Shop)",
+   "floors": 1.5,
+   "color": "green",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2370,
+    1895
+   ],
+   "label": "KILN",
+   "use": "Kiln (Kiln)",
+   "color": "pink",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1750,
+    1555
+   ],
+   "label": "BR. FILLED 2 D.",
+   "use": "Dwelling",
+   "floors": 2,
+   "material_label": "Br.",
+   "material": "brick",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1200,
+    1550
+   ],
+   "label": "BR. FILLED 2 D.",
+   "use": "Dwelling",
+   "floors": 2,
+   "material_label": "Br.",
+   "material": "brick",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1200,
+    1920
+   ],
+   "label": "D. (3315)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1180,
+    1850
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1550,
+    1900
+   ],
+   "label": "D. (3321)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1560,
+    1720
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1810,
+    1900
+   ],
+   "label": "D. (3327)",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1890,
+    1900
+   ],
+   "label": "D. (3329)",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1830,
+    1740
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "36'",
+   "point_px": [
+    1030,
+    1940
+   ]
+  },
+  {
+   "text": "29'",
+   "point_px": [
+    1640,
+    1900
+   ]
+  },
+  {
+   "text": "30'",
+   "point_px": [
+    2000,
+    2010
+   ]
+  },
+  {
+   "text": "49'",
+   "point_px": [
+    2630,
+    2000
+   ]
+  },
+  {
+   "text": "15'",
+   "point_px": [
+    2280,
+    1250
+   ]
+  },
+  {
+   "text": "42'",
+   "point_px": [
+    500,
+    1940
+   ]
+  },
+  {
+   "text": "60'",
+   "point_px": [
+    820,
+    850
+   ]
+  }
+ ]
+}

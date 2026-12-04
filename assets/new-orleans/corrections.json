@@ -1,0 +1,73 @@
+{
+ "note": "Risk review on the sheet crops: changes applied on top of the readings.",
+ "risk_review": {
+  "corridor_review_1": {
+   "reader": "Claude Sonnet",
+   "proposed": 18,
+   "correct": 16
+  },
+  "corridor_review_2": {
+   "reader": "Claude Sonnet",
+   "proposed": 7,
+   "correct": 7
+  }
+ },
+ "changes": [
+  {
+   "case": "c13n_1951",
+   "label_starts_with": "CONC. FL. S.",
+   "set": {
+    "risk": null,
+    "use": "Store"
+   }
+  },
+  {
+   "case": "c14n_1951",
+   "label_starts_with": "2 C.B.",
+   "set": {
+    "risk": null,
+    "use": "Concrete block building (next to the filling station)"
+   }
+  },
+  {
+   "case": "c01s_1908",
+   "label_starts_with": "Fuel Tank",
+   "set": {
+    "label": "FUEL TANK · GASOLINE ENG.",
+    "use": "Fuel tank of a gasoline engine"
+   }
+  },
+  {
+   "case": "c09n_1908",
+   "label_starts_with": "GASOL. ENG.",
+   "set": {
+    "label": "GASOL. ENG. · UNDERGROUND TANK",
+    "use": "Gasoline engine with buried tank",
+    "point_px": [
+     1575,
+     889
+    ]
+   },
+   "reason": "The risk is the buried tank (the circle labeled UNDERGROUND TANK next to the building), not the engine label; human verification."
+  },
+  {
+   "case": "c04s_1951",
+   "label_starts_with": "DYE RM",
+   "set": {
+    "use": "Dye room (hosiery factory)"
+   }
+  },
+  {
+   "case": "c13n_1951",
+   "label_starts_with": "COLS. I.R. GT.",
+   "set": {
+    "point_px": [
+     2598,
+     1700
+    ]
+   },
+   "reason": "The point marked the NS diamond of the shed; the GT circle (gasoline tank) is lower; reviewed on the sheet."
+  }
+ ],
+ "risk_points": []
+}

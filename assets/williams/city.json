@@ -1,0 +1,270 @@
+{
+ "id": "williams",
+ "name": "Williams, Arizona",
+ "short_name": "Williams",
+ "state": "AZ",
+ "description": "Downtown Williams on Route 66: blocks 5 and 6 between Railroad Ave and Bill Williams Ave.",
+ "local_origin": [
+  -112.18795,
+  35.25093
+ ],
+ "center": [
+  -112.18795,
+  35.25093
+ ],
+ "years": [
+  1892,
+  1898,
+  1901,
+  1910,
+  1948
+ ],
+ "tank_registry": {
+  "name": "ADEQ leaking underground storage tank list (Arizona)",
+  "url": "https://azdeq.gov/node/5815",
+  "note": "Search by address and download as Excel; there is also a map of confirmed leak sites."
+ },
+ "sources": {
+  "sheets": "Sanborn Map Company, Williams, Arizona (1892, 1898, 1901, 1910 and 1948). Library of Congress, Geography and Map Division, Sanborn Maps collection.",
+  "georeference": "Street crossings from OpenStreetMap."
+ },
+ "street_widths_ft": {
+  "Railroad Ave": 51,
+  "Bill Williams Ave": 61,
+  "N 1st St": 61,
+  "N 2nd St": 51,
+  "N 3rd St": 51
+ },
+ "crossings": [
+  [
+   "Railroad Ave",
+   "N 1st St",
+   "East Railroad Avenue x North 1st Street x West Railroad Avenue"
+  ],
+  [
+   "Railroad Ave",
+   "N 2nd St",
+   "Grand Canyon Boulevard x West Railroad Avenue"
+  ],
+  [
+   "Railroad Ave",
+   "N 3rd St",
+   "North 3rd Street x West Railroad Avenue"
+  ],
+  [
+   "Bill Williams Ave",
+   "N 1st St",
+   "East Bill Williams Avenue x North 1st Street x South 1st Street x West Bill Williams Avenue"
+  ],
+  [
+   "Bill Williams Ave",
+   "N 2nd St",
+   "2nd Street x Grand Canyon Boulevard x West Bill Williams Avenue"
+  ],
+  [
+   "Bill Williams Ave",
+   "N 3rd St",
+   "North 3rd Street x South 3rd Street x West Bill Williams Avenue"
+  ]
+ ],
+ "blocks": {
+  "m6": {
+   "name": "Block 6 (labeled block 2 in 1892-1898)",
+   "streets": {
+    "x0": "Railroad Ave",
+    "x1": "Bill Williams Ave",
+    "y0": "N 1st St",
+    "y1": "N 2nd St"
+   }
+  },
+  "m5": {
+   "name": "Block 5",
+   "streets": {
+    "x0": "Railroad Ave",
+    "x1": "Bill Williams Ave",
+    "y0": "N 2nd St",
+    "y1": "N 3rd St"
+   }
+  }
+ },
+ "cases": [
+  {
+   "block": "m6",
+   "year": 1892,
+   "sheet_number": "1",
+   "volume": "sanborn00183_001",
+   "title": "Williams, Ariz. | 1892 | sheet 1",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd433m:g4334m:g4334wm:g001831892:00183_1892-0001",
+   "loc_url": "https://www.loc.gov/item/sanborn00183_001/",
+   "image": "sheets/m6_1892.jpg",
+   "readings": "readings/m6_1892.json",
+   "crop_to_sheet": [
+    [
+     1,
+     0,
+     2048
+    ],
+    [
+     0,
+     1,
+     1536
+    ]
+   ],
+   "px_per_ft": 5.68
+  },
+  {
+   "block": "m6",
+   "year": 1898,
+   "sheet_number": "1",
+   "volume": "sanborn00183_002",
+   "title": "Williams, Ariz. | 1898 | sheet 1",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd433m:g4334m:g4334wm:g001831898:00183_1898-0001",
+   "loc_url": "https://www.loc.gov/item/sanborn00183_002/",
+   "image": "sheets/m6_1898.jpg",
+   "readings": "readings/m6_1898.json",
+   "crop_to_sheet": [
+    [
+     1,
+     0,
+     2048
+    ],
+    [
+     0,
+     1,
+     2560
+    ]
+   ],
+   "px_per_ft": 6.0
+  },
+  {
+   "block": "m6",
+   "year": 1901,
+   "sheet_number": "1",
+   "volume": "sanborn00183_003",
+   "title": "Williams, Ariz. | 1901 | sheet 1",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd433m:g4334m:g4334wm:g001831901:00183_1901-0001",
+   "loc_url": "https://www.loc.gov/item/sanborn00183_003/",
+   "image": "sheets/m6_1901.jpg",
+   "readings": "readings/m6_1901.json",
+   "crop_to_sheet": [
+    [
+     1,
+     0,
+     2048
+    ],
+    [
+     0,
+     1,
+     2560
+    ]
+   ],
+   "px_per_ft": 5.89
+  },
+  {
+   "block": "m6",
+   "year": 1910,
+   "sheet_number": "2",
+   "volume": "sanborn00183_004",
+   "title": "Williams, Ariz. | 1910 | sheet 2",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd433m:g4334m:g4334wm:g001831910:00183_1910-0002",
+   "loc_url": "https://www.loc.gov/item/sanborn00183_004/",
+   "image": "sheets/m6_1910.jpg",
+   "readings": "readings/m6_1910.json",
+   "crop_to_sheet": [
+    [
+     1,
+     0,
+     2560
+    ],
+    [
+     0,
+     1,
+     2048
+    ]
+   ],
+   "px_per_ft": 5.84
+  },
+  {
+   "block": "m6",
+   "year": 1948,
+   "sheet_number": "2",
+   "volume": "sanborn00183_005",
+   "title": "Williams, Ariz. | 1948 (base of Oct. 1910 with pasted corrections up to 1948) | sheet 2",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd433m:g4334m:g4334wm:g001831948:00183_1948-0002",
+   "loc_url": "https://www.loc.gov/item/sanborn00183_005/",
+   "image": "sheets/m6_1948.jpg",
+   "readings": "readings/m6_1948.json",
+   "crop_to_sheet": [
+    [
+     1,
+     0,
+     2560
+    ],
+    [
+     0,
+     1,
+     2048
+    ]
+   ],
+   "px_per_ft": 5.84
+  },
+  {
+   "block": "m5",
+   "year": 1910,
+   "sheet_number": "2",
+   "volume": "sanborn00183_004",
+   "title": "Williams, Ariz. | 1910 | sheet 2",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd433m:g4334m:g4334wm:g001831910:00183_1910-0002",
+   "loc_url": "https://www.loc.gov/item/sanborn00183_004/",
+   "image": "sheets/m5_1910.jpg",
+   "readings": "readings/m5_1910.json",
+   "crop_to_sheet": [
+    [
+     1,
+     0,
+     2048
+    ],
+    [
+     0,
+     1,
+     4096
+    ]
+   ],
+   "px_per_ft": 5.84
+  },
+  {
+   "block": "m5",
+   "year": 1948,
+   "sheet_number": "2",
+   "volume": "sanborn00183_005",
+   "title": "Williams, Ariz. | 1948 (base of Oct. 1910 with pasted corrections up to 1948) | sheet 2",
+   "iiif": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd433m:g4334m:g4334wm:g001831948:00183_1948-0002",
+   "loc_url": "https://www.loc.gov/item/sanborn00183_005/",
+   "image": "sheets/m5_1948.jpg",
+   "readings": "readings/m5_1948.json",
+   "crop_to_sheet": [
+    [
+     1,
+     0,
+     2048
+    ],
+    [
+     0,
+     1,
+     4096
+    ]
+   ],
+   "px_per_ft": 5.84
+  }
+ ],
+ "verified_street_widths_ft": {
+  "m6_1910": {
+   "N 1st St": 60,
+   "N 2nd St": 50
+  },
+  "m6_1948": {
+   "N 1st St": 60,
+   "N 2nd St": 50
+  }
+ }
+}

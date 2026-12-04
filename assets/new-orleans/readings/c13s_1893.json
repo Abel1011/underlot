@@ -1,0 +1,528 @@
+{
+ "case": "c13s_1893",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    742,
+    960
+   ],
+   "label": "135",
+   "use": "Unlabeled building (number 135)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    742,
+    1200
+   ],
+   "label": "133",
+   "use": "Unlabeled building (number 133)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    742,
+    1410
+   ],
+   "label": "137",
+   "use": "Unlabeled building (number 137)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1332,
+    1040
+   ],
+   "label": "744",
+   "use": "Unlabeled building (number 744)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1222,
+    980
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1082,
+    1200
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2089,
+    970
+   ],
+   "label": "G.I.",
+   "use": "Unlabeled building (marked G.I.)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2149,
+    1130
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2659,
+    1160
+   ],
+   "label": "764",
+   "use": "Unlabeled building (number 764)",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    3045,
+    1020
+   ],
+   "label": "766",
+   "use": "Unlabeled building (number 766)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2940,
+    1330
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3490,
+    1260
+   ],
+   "label": "2 ... 1½ (778)",
+   "use": "Unlabeled building (number 778)",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    3590,
+    1530
+   ],
+   "label": "716½ 716",
+   "use": "Unlabeled building (numbers 716½ and 716)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    742,
+    1663
+   ],
+   "label": "129",
+   "use": "Unlabeled building (number 129)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    742,
+    1793
+   ],
+   "label": "127",
+   "use": "Unlabeled building (number 127)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    712,
+    2023
+   ],
+   "label": "125",
+   "use": "Unlabeled building (number 125)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    712,
+    2193
+   ],
+   "label": "123",
+   "use": "Unlabeled building (number 123)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1017,
+    2233
+   ],
+   "label": "",
+   "use": "Small unlabeled building (pink, x at the corners)",
+   "floors": 1,
+   "color": "pink",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    672,
+    2433
+   ],
+   "label": "121",
+   "use": "Unlabeled building (number 121)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    742,
+    2598
+   ],
+   "label": "119",
+   "use": "Unlabeled building (number 119)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    742,
+    2768
+   ],
+   "label": "117",
+   "use": "Unlabeled building (number 117)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    672,
+    3228
+   ],
+   "label": "2 S.  H.",
+   "use": "Store (corner of Clouet and N. Rampart)",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    982,
+    3268
+   ],
+   "label": "D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1252,
+    3248
+   ],
+   "label": "769",
+   "use": "Unlabeled building (number 769)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1432,
+    3228
+   ],
+   "label": "K.I.",
+   "use": "Unlabeled building (marked K.I.)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1537,
+    3228
+   ],
+   "label": "SHOP",
+   "use": "Shop (Shop)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1639,
+    3028
+   ],
+   "label": "775",
+   "use": "Unlabeled building (number 775)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1964,
+    2888
+   ],
+   "label": "779  1½ & B. / 18 & B.",
+   "use": "Unlabeled building (number 779)",
+   "floors": 1,
+   "height_ft": 18,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2264,
+    3128
+   ],
+   "label": "783",
+   "use": "Unlabeled building (number 783)",
+   "floors": 1,
+   "height_ft": 14,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2644,
+    3178
+   ],
+   "label": "787",
+   "use": "Unlabeled building (number 787)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2834,
+    3178
+   ],
+   "label": "789",
+   "use": "Unlabeled building (number 789)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3145,
+    3178
+   ],
+   "label": "795 795½",
+   "use": "Unlabeled building (numbers 795 and 795½)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3190,
+    2958
+   ],
+   "label": "2",
+   "use": "Small unlabeled building",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    3640,
+    2628
+   ],
+   "label": "106½ 106",
+   "use": "Unlabeled building (numbers 106½ and 106)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3640,
+    2828
+   ],
+   "label": "104½ 104",
+   "use": "Unlabeled building (numbers 104½ and 104)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3690,
+    3028
+   ],
+   "label": "102½ 102",
+   "use": "Unlabeled building (numbers 102½ and 102)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3690,
+    3228
+   ],
+   "label": "S.  100",
+   "use": "Store (corner of Louisa and N. Rampart)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    3590,
+    1803
+   ],
+   "label": "114",
+   "use": "Unlabeled building (number 114)",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    3590,
+    2003
+   ],
+   "label": "112½ 112",
+   "use": "Unlabeled building (numbers 112½ and 112)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3690,
+    2213
+   ],
+   "label": "110",
+   "use": "Unlabeled building (number 110)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3640,
+    2403
+   ],
+   "label": "108½ 108",
+   "use": "Unlabeled building (numbers 108½ and 108)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2970,
+    1773
+   ],
+   "label": "",
+   "use": "Unlabeled building (crossed with X)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "45'",
+   "point_px": [
+    3810,
+    3453
+   ]
+  },
+  {
+   "text": "20'",
+   "point_px": [
+    2980,
+    3298
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "Risk review on the sheet crops: changes applied on top of the readings.",
+ "risk_review": {
+  "m5_1948": {
+   "reader": "Claude Haiku",
+   "proposed": 6,
+   "correct": 5
+  },
+  "m6_1948": {
+   "reader": "Claude Haiku",
+   "proposed": 2,
+   "correct": 2
+  }
+ },
+ "changes": [
+  {
+   "case": "m5_1948",
+   "label_starts_with": "ELEC. REP.",
+   "set": {
+    "risk": null,
+    "use": "Electrical repair shop"
+   }
+  },
+  {
+   "case": "m5_1948",
+   "label_starts_with": "DRY CLEANING",
+   "set": {
+    "label": "DRY CLEANING · SOLVENT TK.",
+    "use": "Dry cleaner with solvent tank"
+   }
+  }
+ ],
+ "risk_points": [
+  {
+   "case": "m5_1948",
+   "point_px": [
+    1035,
+    937
+   ],
+   "label": "GASO. TK. IN GR'D",
+   "risk": "gas_station",
+   "use": "Buried gasoline tank (on the sidewalk, in front of 107 Railroad Ave)",
+   "reader": "Claude Opus"
+  }
+ ]
+}

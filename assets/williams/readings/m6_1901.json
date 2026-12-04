@@ -1,0 +1,524 @@
+{
+ "case": "m6_1901",
+ "reader": "Claude Haiku",
+ "readings": [
+  {
+   "point_px": [
+    1215,
+    950
+   ],
+   "label": "S.",
+   "use": "Store",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1240,
+    1075
+   ],
+   "label": "Rest",
+   "use": "Restaurant",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1425,
+    1055
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1385,
+    1125
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1469,
+    1125
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1885,
+    1095
+   ],
+   "label": "Carptr",
+   "use": "Carpentry shop",
+   "color": "green",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1775,
+    1115
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1225,
+    1185
+   ],
+   "label": "Sal.",
+   "use": "Saloon",
+   "material": "frame",
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1225,
+    1255
+   ],
+   "label": "Sal.",
+   "use": "Saloon",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1493,
+    1180
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1560,
+    1195
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1479,
+    1270
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1845,
+    1235
+   ],
+   "label": "Chine Laundry",
+   "use": "Laundry",
+   "color": "green",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1615,
+    1283
+   ],
+   "use": "Unlabeled annex",
+   "color": "no color",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1265,
+    1392
+   ],
+   "label": "Vac. / B & S / G.F.B.",
+   "use": "?",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1785,
+    1372
+   ],
+   "label": "Liquor Stge",
+   "use": "Liquor warehouse",
+   "material": "frame",
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1905,
+    1372
+   ],
+   "label": "Ice Ho.",
+   "use": "Ice house",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1285,
+    1507
+   ],
+   "label": "Sal. & Liquors",
+   "use": "Saloon",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1685,
+    1532
+   ],
+   "use": "?",
+   "floors": 2,
+   "color": "no color",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1285,
+    1672
+   ],
+   "label": "Sal. & Gambling",
+   "use": "Saloon",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1475,
+    1672
+   ],
+   "label": "Rest",
+   "use": "Restaurant",
+   "material": "frame",
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1585,
+    1624
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1600,
+    1672
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1600,
+    1717
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1285,
+    1817
+   ],
+   "label": "Sal. & Gambling",
+   "use": "Saloon",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1550,
+    1837
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1815,
+    1837
+   ],
+   "label": "Bed Rms.",
+   "use": "Rooms",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1530,
+    1932
+   ],
+   "use": "Unlabeled annex",
+   "color": "no color",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1665,
+    1932
+   ],
+   "label": "Stge",
+   "use": "Warehouse",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1855,
+    1952
+   ],
+   "label": "Tailor",
+   "use": "Tailor shop",
+   "material": "concrete",
+   "color": "blue",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1315,
+    1962
+   ],
+   "label": "Sal. Lodgings 2o.",
+   "use": "Saloon with lodging",
+   "floors": 2,
+   "material": "brick",
+   "color": "pink",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1540,
+    2010
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1365,
+    2117
+   ],
+   "label": "Rest.",
+   "use": "Restaurant",
+   "floors": 3,
+   "material": "concrete",
+   "color": "blue",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1365,
+    2257
+   ],
+   "label": "Sal. Rest. & Gamblg",
+   "use": "Saloon",
+   "floors": 2,
+   "height_ft": 18,
+   "material": "concrete",
+   "color": "blue",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1615,
+    2277
+   ],
+   "label": "Rest",
+   "use": "Restaurant",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "composition",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1615,
+    2389
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1715,
+    2212
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1780,
+    2202
+   ],
+   "label": "SP",
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1795,
+    2272
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1885,
+    2217
+   ],
+   "use": "Unlabeled building",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1885,
+    2397
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1870,
+    2035
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1930,
+    2047
+   ],
+   "use": "Unlabeled annex",
+   "material": "frame",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "25'",
+   "point_px": [
+    1685,
+    1135
+   ]
+  },
+  {
+   "text": "26'",
+   "point_px": [
+    1670,
+    1270
+   ]
+  },
+  {
+   "text": "80'?",
+   "point_px": [
+    1345,
+    2032
+   ]
+  },
+  {
+   "text": "50'",
+   "point_px": [
+    1170,
+    2622
+   ]
+  }
+ ]
+}

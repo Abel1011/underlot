@@ -1,0 +1,808 @@
+{
+ "case": "c11s_1951",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    640,
+    960
+   ],
+   "label": "3000-02 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    860,
+    960
+   ],
+   "label": "3004-06 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1060,
+    960
+   ],
+   "label": "3008-10 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1260,
+    1060
+   ],
+   "label": "3014-16 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1510,
+    970
+   ],
+   "label": "3020-22 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1748,
+    1010
+   ],
+   "label": "3024-26 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1953,
+    1060
+   ],
+   "label": "3030-32 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2158,
+    1110
+   ],
+   "label": "3034-36 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2358,
+    1110
+   ],
+   "label": "3038-40 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2553,
+    1160
+   ],
+   "label": "S  DRY CLEAN'G. CONC. SOLVENT TK FL. 1ST. (3042-44)",
+   "use": "Dry cleaner with store",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "risk": "dry_cleaner",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2738,
+    1110
+   ],
+   "label": "3046-48 S D",
+   "use": "Store and dwelling",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2920,
+    1110
+   ],
+   "label": "3050-52 S",
+   "use": "Store",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2870,
+    880
+   ],
+   "label": "S (1 9')  I.P. CONC. FLOOR ... C.B. WALLS CONC. FL & RF BUILT 1949",
+   "use": "Store (concrete block front annex)",
+   "floors": 1,
+   "height_ft": 9,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "color": "blue",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2970,
+    880
+   ],
+   "label": "S (1 9')  3050-52 (second blue frontage)",
+   "use": "Store (concrete block front annex)",
+   "floors": 1,
+   "height_ft": 9,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "color": "blue",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2960,
+    1390
+   ],
+   "label": "C.B.",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "color": "blue",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3130,
+    1110
+   ],
+   "label": "3054-56 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3470,
+    1110
+   ],
+   "label": "FILLG STA. CONC. FL. C.B.? (3060)",
+   "use": "Filling station (block building)",
+   "floors": 1,
+   "height_ft": 13,
+   "material_label": "C.B.",
+   "material": "concrete",
+   "color": "blue",
+   "roof": "composition",
+   "risk": "gas_station",
+   "sure": false
+  },
+  {
+   "point_px": [
+    3550,
+    940
+   ],
+   "label": "1  FILLG STA.",
+   "use": "Filling station (rear / office)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "risk": "gas_station",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3280,
+    1265
+   ],
+   "label": "A.",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3600,
+    1390
+   ],
+   "label": "1040-42 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3600,
+    1580
+   ],
+   "label": "1036-38 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3600,
+    1782
+   ],
+   "label": "1030-32 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3600,
+    1992
+   ],
+   "label": "1026-28 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3600,
+    2192
+   ],
+   "label": "1022-24 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    3570,
+    2362
+   ],
+   "label": "1016 D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3100,
+    2410
+   ],
+   "label": "A.  (R. OF 1016 CLOUET)",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2910,
+    2180
+   ],
+   "label": "A.",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2740,
+    2000
+   ],
+   "label": "A. 3 CARS",
+   "use": "Private garage (3 cars)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2616,
+    1622
+   ],
+   "label": "BLR HO",
+   "use": "Boiler house",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2330,
+    2030
+   ],
+   "label": "Swimming Pool",
+   "use": "Swimming pool",
+   "color": "blue",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2233,
+    2062
+   ],
+   "label": "(yellow stripe left of the pool)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2506,
+    2062
+   ],
+   "label": "(yellow stripe right of the pool)",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2448,
+    2457
+   ],
+   "label": "Fire Proof Constn' HOT WATER HEATER BLDG.",
+   "use": "Water heater building",
+   "floors": 1,
+   "color": "gray",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2478,
+    2833
+   ],
+   "label": "WILTZ GYM  WOOD TRUSSES  NO HEAT  1-2 19'",
+   "use": "Gymnasium",
+   "height_ft": 19,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2213,
+    2883
+   ],
+   "label": "3035-37 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2016,
+    2883
+   ],
+   "label": "3031-33 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1828,
+    2833
+   ],
+   "label": "3029 D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1663,
+    3033
+   ],
+   "label": "3023-25 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2748,
+    2883
+   ],
+   "label": "3043-45 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1480,
+    3123
+   ],
+   "label": "3019-21 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1280,
+    3003
+   ],
+   "label": "3015-17 D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1170,
+    3125
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    620,
+    1602
+   ],
+   "label": "1033-35 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    660,
+    1742
+   ],
+   "label": "1029 D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1250,
+    1712
+   ],
+   "label": "A  (1029½)",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1280,
+    1940
+   ],
+   "label": "A.  (1029⅓)",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1340,
+    1610
+   ],
+   "label": "3016½ 2 D",
+   "use": "Dwelling",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    630,
+    1952
+   ],
+   "label": "1023-25 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    800,
+    2142
+   ],
+   "label": "1021 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    630,
+    2342
+   ],
+   "label": "1017-19 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    650,
+    2503
+   ],
+   "label": "1015 D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    630,
+    2743
+   ],
+   "label": "1009 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    630,
+    2903
+   ],
+   "label": "1005-07 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    640,
+    3063
+   ],
+   "label": "1003 1½ D",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    645,
+    3148
+   ],
+   "label": "1001 S.",
+   "use": "Store (corner)",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3710,
+    2543
+   ],
+   "label": "1014 D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3620,
+    2733
+   ],
+   "label": "1008-10 D D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3720,
+    2913
+   ],
+   "label": "1004-06 D D 1½",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3750,
+    3093
+   ],
+   "label": "1000 S.",
+   "use": "Store (corner)",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3160,
+    2913
+   ],
+   "label": "CLOTHING FACTORY",
+   "use": "Clothing factory",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3185,
+    3098
+   ],
+   "label": "3053-55-57 D",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3100,
+    2603
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    3350,
+    3113
+   ],
+   "label": "A.",
+   "use": "Private garage",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2935,
+    3093
+   ],
+   "label": "3049 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "45'",
+   "point_px": [
+    630,
+    3318
+   ]
+  },
+  {
+   "text": "45'",
+   "point_px": [
+    3795,
+    3348
+   ]
+  },
+  {
+   "text": "4\" W.P.",
+   "point_px": [
+    410,
+    830
+   ]
+  }
+ ]
+}

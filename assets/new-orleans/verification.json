@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-03",
+ "confirmed": 27,
+ "risks": [
+  {
+   "block": "c08s",
+   "year": 1887,
+   "label": "BL. SM.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c01s",
+   "year": 1908,
+   "label": "FUEL TANK · GASOLINE ENG.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c09n",
+   "year": 1908,
+   "label": "GASOL. ENG. · UNDERGROUND TANK",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c11s",
+   "year": 1908,
+   "label": "ELEC. MOTOR MACHINE SHOP.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c01n",
+   "year": 1951,
+   "label": "4 W.G. SKYLTS / AUTO PAINTG & REP. / CONC. FL. / PILAST'D. WALLS / MSB. RF. STEEL TRUSSES",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c01n",
+   "year": 1951,
+   "label": "CONC FL / FILLG STA (1107, 1109, 1101)",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c01s",
+   "year": 1951,
+   "label": "Fill'g Sta. / C. Pilast'd Walls 14' / Auto Rep.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c02s",
+   "year": 1951,
+   "label": "AUTO REP.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c03n",
+   "year": 1951,
+   "label": "C.B. AUTO REP. PAINT SPRAY'G. BLN'T WALLS STEEL TRUSSES IR. RF, CONC. FL. 6 SMALL W.G. SKYLTS",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c03n",
+   "year": 1951,
+   "label": "G.T.S",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c04s",
+   "year": 1951,
+   "label": "DYE RM CONC. HYD-50",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c07n",
+   "year": 1951,
+   "label": "AUTO REP. & PAINT'G CONC. FL.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c08n",
+   "year": 1951,
+   "label": "CONC. F.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c11s",
+   "year": 1951,
+   "label": "1  FILLG STA.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c11s",
+   "year": 1951,
+   "label": "S  DRY CLEAN'G. CONC. SOLVENT TK FL. 1ST.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c11s",
+   "year": 1951,
+   "label": "FILLG STA. CONC. FL. C.B.?",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c13n",
+   "year": 1951,
+   "label": "FILL'G. STA.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c13n",
+   "year": 1951,
+   "label": "AUTO REP. PAINT SPRAY'G",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c13n",
+   "year": 1951,
+   "label": "COLS. I.R. GT. 12'",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c13s",
+   "year": 1951,
+   "label": "AUTO REP. & PAINTG. / TILE IR. RF. / SMALL SKYLTS / CONC. FL.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c13s",
+   "year": 1951,
+   "label": "SOLVENT TK.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c13s",
+   "year": 1951,
+   "label": "FILLING STA. CONC FL",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "c14n",
+   "year": 1951,
+   "label": "FILLG. STA. CONC. FL. 1ST",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "m395",
+   "year": 1951,
+   "label": "AUTO REP. · CONC.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "m395",
+   "year": 1951,
+   "label": "FILL'G STA. · CONC. FL.",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "m395",
+   "year": 1951,
+   "label": "G.TS",
+   "legible": true,
+   "in_place": true
+  },
+  {
+   "block": "m395",
+   "year": 1951,
+   "label": "FILG. STA · CONC. FL.",
+   "legible": true,
+   "in_place": true
+  }
+ ]
+}

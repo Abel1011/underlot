@@ -1,0 +1,370 @@
+{
+ "case": "m368_1951",
+ "reader": "Claude Opus",
+ "readings": [
+  {
+   "point_px": [
+    631,
+    1051
+   ],
+   "label": "REST",
+   "use": "Restaurant",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "2500 St Claude Ave (corner of Music)"
+  },
+  {
+   "point_px": [
+    713,
+    1033
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "2502 St Claude Ave"
+  },
+  {
+   "point_px": [
+    864,
+    1027
+   ],
+   "label": "D · S",
+   "use": "Dwelling and store",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "2504-2506 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1051,
+    1074
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "2508-2510 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1260,
+    1086
+   ],
+   "label": "PRINTG · CONC. FL. 1ST · A",
+   "use": "Print shop (with garage)",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "2512-2514 St Claude Ave"
+  },
+  {
+   "point_px": [
+    1773,
+    1016
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "2516 St Claude Ave / 1038-1042 Almonaster (corner)"
+  },
+  {
+   "point_px": [
+    1575,
+    1190
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1034 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    1750,
+    1179
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1036 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    1691,
+    1342
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1032 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    1656,
+    1487
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1028 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    1598,
+    1627
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1026 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    1528,
+    1796
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1020-1022 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    1470,
+    1958
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1014 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    1394,
+    2181
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1010-1012 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    1353,
+    2355
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1008 Almonaster Ave"
+  },
+  {
+   "point_px": [
+    666,
+    1400
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1029-1031 Music St"
+  },
+  {
+   "point_px": [
+    719,
+    1610
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1027 Music St"
+  },
+  {
+   "point_px": [
+    684,
+    1785
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1023 Music St"
+  },
+  {
+   "point_px": [
+    724,
+    1855
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1023 Music St (fondo)"
+  },
+  {
+   "point_px": [
+    672,
+    1965
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1019-1021 Music St"
+  },
+  {
+   "point_px": [
+    689,
+    2087
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1015 Music St"
+  },
+  {
+   "point_px": [
+    689,
+    2286
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1011 Music St"
+  },
+  {
+   "point_px": [
+    736,
+    2553
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1007 Music St"
+  },
+  {
+   "point_px": [
+    707,
+    2711
+   ],
+   "label": "D D",
+   "use": "Dwellings",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "1001-1005 Music St (corner of N Rampart)"
+  },
+  {
+   "point_px": [
+    1004,
+    2740
+   ],
+   "label": "S",
+   "use": "Store",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "2555 N Rampart St"
+  },
+  {
+   "point_px": [
+    1086,
+    2740
+   ],
+   "label": "D",
+   "use": "Dwelling",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "2557 N Rampart St"
+  },
+  {
+   "point_px": [
+    1249,
+    2728
+   ],
+   "label": "D D",
+   "use": "Double dwelling",
+   "floors": 2,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "2559-2563 N Rampart St"
+  },
+  {
+   "point_px": [
+    1039,
+    1796
+   ],
+   "label": "A",
+   "use": "Private garage",
+   "floors": 1,
+   "sure": true,
+   "year": 1951,
+   "block": "m368",
+   "address": "block interior"
+  }
+ ]
+}

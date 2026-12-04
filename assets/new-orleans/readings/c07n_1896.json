@@ -1,0 +1,441 @@
+{
+ "case": "c07n_1896",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    690,
+    737
+   ],
+   "label": "2600-02 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    890,
+    687
+   ],
+   "label": "2604-06 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    890,
+    907
+   ],
+   "label": "2",
+   "use": "Unlabeled annex",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1180,
+    687
+   ],
+   "label": "2612 2614 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1417,
+    687
+   ],
+   "label": "2618 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1582,
+    687
+   ],
+   "label": "2622 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1702,
+    687
+   ],
+   "label": "2624 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1907,
+    687
+   ],
+   "label": "2626-28 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2097,
+    617
+   ],
+   "label": "2632 S.",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2117,
+    707
+   ],
+   "label": "1128 D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2157,
+    867
+   ],
+   "label": "1126 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    662,
+    1140
+   ],
+   "label": "1119 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    682,
+    1260
+   ],
+   "label": "1115 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "height_ft": 14,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    672,
+    1465
+   ],
+   "label": "1111 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    662,
+    1540
+   ],
+   "label": "1109 D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    672,
+    1670
+   ],
+   "label": "1107 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    672,
+    1735
+   ],
+   "label": "1105 D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1100,
+    1640
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1200,
+    1520
+   ],
+   "label": "",
+   "use": "Unlabeled annex",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1437,
+    1455
+   ],
+   "label": "OVEN",
+   "use": "Bakery oven",
+   "color": "pink",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1437,
+    1585
+   ],
+   "label": "BAKE HO.",
+   "use": "Bakery",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1787,
+    1305
+   ],
+   "label": "2",
+   "use": "Dwelling?",
+   "floors": 2,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": false
+  },
+  {
+   "point_px": [
+    2097,
+    1335
+   ],
+   "label": "1114 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "height_ft": 12,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2137,
+    1430
+   ],
+   "label": "1112 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    692,
+    1952
+   ],
+   "label": "2601 S.",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    897,
+    1952
+   ],
+   "label": "2605 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1092,
+    1942
+   ],
+   "label": "2671? D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1352,
+    1942
+   ],
+   "label": "2617 S.",
+   "use": "Store",
+   "floors": 1,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1437,
+    1942
+   ],
+   "label": "2619 D.",
+   "use": "Dwelling",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1607,
+    1942
+   ],
+   "label": "2621 D. OLD & VAC.",
+   "use": "Old and vacant dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1812,
+    1932
+   ],
+   "label": "2625 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1917,
+    1942
+   ],
+   "label": "2627-29 D.",
+   "use": "Dwelling",
+   "floors": 1,
+   "color": "yellow",
+   "roof": "slate or tin",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2067,
+    1932
+   ],
+   "label": "2631-33 D.",
+   "use": "Dwelling",
+   "floors": 1.5,
+   "color": "yellow",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2147,
+    1932
+   ],
+   "label": "S.",
+   "use": "Store",
+   "color": "yellow",
+   "roof": "shingle",
+   "sure": true
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "42'",
+   "point_px": [
+    2337,
+    1972
+   ]
+  },
+  {
+   "text": "134'",
+   "point_px": [
+    650,
+    2380
+   ]
+  },
+  {
+   "text": "17'",
+   "point_px": [
+    1170,
+    690
+   ]
+  },
+  {
+   "text": "16'",
+   "point_px": [
+    1320,
+    690
+   ]
+  },
+  {
+   "text": "13'",
+   "point_px": [
+    1490,
+    690
+   ]
+  }
+ ]
+}

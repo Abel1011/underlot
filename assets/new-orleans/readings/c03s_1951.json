@@ -1,0 +1,116 @@
+{
+ "case": "c03s_1951",
+ "reader": "Claude Sonnet",
+ "readings": [
+  {
+   "point_px": [
+    1000,
+    1100
+   ],
+   "label": "CHAS. J. COLTON PUBLIC SCHOOL (3 pisos, 42'/46', Conc. Fr. Fl's & Rf - 12\" Br. Curtain Walls; Fireproof, built all 1929)",
+   "use": "School",
+   "floors": 3,
+   "height_ft": 42,
+   "material_label": "Conc.",
+   "material": "concrete",
+   "color": "gray",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1300,
+    1600
+   ],
+   "label": "AUDITORIUM (Fire proof constn except steel trusses, Conc. Fr., Fl. & Rf. - Br. Curtn Walls - Built 1929) STAGE",
+   "use": "School auditorium",
+   "floors": 1,
+   "height_ft": 30,
+   "material_label": "Conc.",
+   "material": "concrete",
+   "color": "pink",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1700,
+    1500
+   ],
+   "label": "PUBLIC SCHOOL (ala este, 14')",
+   "use": "School",
+   "floors": 3,
+   "height_ft": 14,
+   "color": "gray",
+   "roof": "composition",
+   "sure": false
+  },
+  {
+   "point_px": [
+    1350,
+    2050
+   ],
+   "label": "BOILER RM",
+   "use": "Boiler room",
+   "floors": 1,
+   "height_ft": 17,
+   "color": "gray",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    1230,
+    1990
+   ],
+   "label": "TRANSF.",
+   "use": "Transformer",
+   "floors": 1,
+   "height_ft": 12,
+   "color": "gray",
+   "sure": false
+  },
+  {
+   "point_px": [
+    650,
+    2100
+   ],
+   "label": "W. C.",
+   "use": "Restrooms",
+   "floors": 1,
+   "height_ft": 14,
+   "color": "gray",
+   "roof": "composition",
+   "sure": true
+  },
+  {
+   "point_px": [
+    2100,
+    2100
+   ],
+   "label": "W. C.",
+   "use": "Restrooms",
+   "floors": 1,
+   "height_ft": 14,
+   "color": "gray",
+   "roof": "composition",
+   "sure": true
+  }
+ ],
+ "street_width_labels": [
+  {
+   "text": "128'",
+   "point_px": [
+    550,
+    450
+   ]
+  },
+  {
+   "text": "49'",
+   "point_px": [
+    500,
+    2830
+   ]
+  }
+ ]
+}
