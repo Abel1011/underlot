@@ -3,7 +3,7 @@
 Do not start until the user has approved the specs. Run the relevant tests before each commit. One logical change per commit.
 
 - [x] 1. Set up the repository and tooling
-  - Run `git init -b main` in the project folder, set the local identity, write `.gitignore`, and make the first commit with `BRIEF.md`, `assets/` and `.kiro/`.
+  - Run `git init -b main` in the project folder, write `.gitignore`, and make the first commit with `BRIEF.md`, `assets/` and `.kiro/`.
   - Install `opencv-python-headless`, `shapely` and `pytest`, pin them with numpy and pillow in `requirements.txt`. Create `package.json` with `pipeline`, `test:py` and `check:data`.
   - Create `pipeline/` with `params.py`, `common/`, `tests/`, and a `conftest.py` that builds temporary fixtures.
   - Confirm `git status` is clean under `assets/`.

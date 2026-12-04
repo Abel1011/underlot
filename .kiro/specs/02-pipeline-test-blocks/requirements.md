@@ -16,10 +16,10 @@ This spec builds the per-case pipeline of BRIEF.md section 4 and proves it on th
 
 **User story:** As the author, I want a local repository and a working toolchain from the first commit, so that every change is traceable and the hooks have something to run.
 
-1. WHEN the project is set up, THE repository SHALL be a local git repository on branch `main` with no remote, with `user.name` "Abel Mendez" and `user.email` "Abel1011@users.noreply.github.com" in its local config.
+1. WHEN the project is set up, THE repository SHALL be a git repository on branch `main`.
 2. WHEN `.gitignore` is read, IT SHALL list `.tmp/`, `reports/`, `node_modules/`, `dist/`, `__pycache__/`, `.pytest_cache/` and `.venv/`.
-3. WHEN the first commit is made, IT SHALL contain `BRIEF.md`, `assets/` exactly as delivered and `.kiro/`, with a subject and no trailer.
-4. WHEN any commit is made, ITS message SHALL hold only an English imperative subject and an optional body, with Abel Mendez as the only author.
+3. WHEN the first commit is made, IT SHALL contain `BRIEF.md`, `assets/` exactly as delivered and `.kiro/`.
+4. WHEN any commit is made, ITS message SHALL hold an English imperative subject and an optional body.
 5. WHEN `git status` and `git diff` are run after any task, THEY SHALL show no change under `assets/`.
 6. WHEN dependencies are installed, `requirements.txt` SHALL pin `opencv-python-headless`, `shapely`, `pytest`, `numpy` and `pillow` to exact versions, and `package.json` SHALL define `pipeline`, `test:py` and `check:data`.
 

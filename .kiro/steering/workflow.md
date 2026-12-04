@@ -16,10 +16,8 @@ Specs are in `.kiro/specs/<number>-<name>/` (requirements, design, tasks). Start
 
 ## Git (BRIEF.md section 13)
 
-- Local repository in the project folder, branch `main`, no remote, nothing pushed.
-- Local config: `user.name` "Abel Mendez", `user.email` "Abel1011@users.noreply.github.com".
+- Repository in the project folder, branch `main`.
 - One logical change per commit. English. A short imperative subject ("Add the year ruler"), and a body only when it says what changed and why.
-- The message holds only the subject and the body. No trailers, no co-author lines, no tool names. Abel Mendez is the sole author.
 - `.tmp/` and `reports/` are in `.gitignore`.
 - Never run `git reset --hard`, force push, `git clean` or delete branches unless the user asks.
 
