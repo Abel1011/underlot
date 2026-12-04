@@ -65,7 +65,8 @@ export async function routeLocal(page: Page): Promise<Local> {
   const local: Local = { nominatim: [], errors: [], external: [], answer: () => {} };
   let fn: Parameters<Local['answer']>[0] = () => [];
   local.answer = (f) => { fn = f; };
-  const origin = `http://localhost:${process.env.UNDERLOT_TEST_PORT ?? 4391}`;
+  // The site under test: the local preview, or the deployed copy named by E2E_BASE_URL.
+  const origin = process.env.E2E_BASE_URL ? new URL(process.env.E2E_BASE_URL).origin : `http://localhost:${process.env.UNDERLOT_TEST_PORT ?? 4391}`;
 
   await page.route('**/*', async (route: Route) => {
     const url = new URL(route.request().url());
