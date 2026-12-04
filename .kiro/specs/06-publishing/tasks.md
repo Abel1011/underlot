@@ -13,7 +13,7 @@ Mark each task `[x]` as soon as it is done. A task that is left undone keeps its
   - If the sizes look like a problem, put the numbers and the options of the design in front of the user before going on.
   - _Requirements: 2.1, 2.2, 2.3_
 
-- [ ] 3. Write the verification script
+- [x] 3. Write the verification script
   - `scripts/verify-deploy.mjs`, and `E2E_BASE_URL` support in `playwright.config.ts`. Run the script against a local `vite preview` and fix what it shows (headers do not exist locally, so the header checks are skipped when the URL is `localhost`).
   - _Requirements: 5.2, 5.3, 5.4_
 
