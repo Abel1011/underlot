@@ -1,0 +1,121 @@
+/* 3D viewer (BRIEF.md 8.3). Scene left, 360 px panel right; the panel is below the scene at 820 px and under. */
+body.viewer-page { height: 100vh; height: 100dvh; overflow: hidden; }
+.viewer-page #app { height: 100%; }
+.v-shell { display: grid; grid-template-columns: minmax(0, 1fr) 360px; height: 100%; }
+.v-stage { position: relative; min-width: 0; min-height: 0; overflow: hidden; background: var(--paper); }
+.v-canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.v-labels { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.v-loading {
+  position: absolute; inset: 0; display: grid; place-items: center; z-index: 5;
+  font: 500 13px/1 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft);
+}
+.v-loading.error { color: var(--ink); padding: 24px; text-align: center; text-transform: none; line-height: 1.5; }
+.v-help {
+  position: absolute; left: 12px; bottom: 10px; margin: 0; z-index: 3; pointer-events: none;
+  font: 400 11px/1.3 var(--font-mono); color: var(--soft); background: color-mix(in srgb, var(--paper) 80%, transparent); padding: 3px 6px;
+}
+/* Risk labels: acid green with an ink border, mono 11 px, at most 190 px. */
+.v-risk-label {
+  max-width: 190px; padding: 3px 6px; background: var(--acid); color: #13171a; border: 1.5px solid #13171a;
+  font: 500 11px/1.25 var(--font-mono); pointer-events: none; text-align: left; overflow-wrap: anywhere;
+}
+.v-risk-name { font-weight: 500; }
+.v-risk-sub { font-weight: 400; font-size: 9.5px; opacity: 0.85; }
+.v-hidden { visibility: hidden; }
+.v-street-name {
+  font: 500 10px/1 var(--font-mono); color: #0a6f7c; background: rgba(255, 255, 255, 0.7); padding: 1px 4px; pointer-events: none; white-space: nowrap;
+}
+@media (prefers-color-scheme: dark) { .v-street-name { color: #35d3e6; background: rgba(15, 18, 20, 0.7); } }
+
+/* Panel */
+.v-panel {
+  overflow-y: auto; padding: 14px 16px 40px; background-color: var(--panel); border-left: 1.5px solid var(--ink);
+  background-image: linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 24px 24px; min-width: 0;
+}
+.v-head { display: grid; gap: 10px; margin-bottom: 8px; }
+.v-back { font: 600 14px/1.2 var(--font-text); min-height: 40px; display: inline-flex; align-items: center; }
+.v-brand { display: flex; align-items: center; gap: 10px; }
+.v-brand-text { font: 700 20px/1 var(--font-display); text-transform: uppercase; letter-spacing: 0.01em; }
+.v-desc { margin: 6px 0 0; font-size: 13px; color: var(--soft); }
+.v-desc-blocks { display: block; font: 400 11px/1.4 var(--font-mono); }
+.v-sec { min-width: 0; }
+.v-muted { color: var(--soft); font-size: 13px; }
+.v-year-big { font-size: 34px; margin-top: 2px; }
+.v-slider-wrap { position: relative; padding-bottom: 38px; }
+.v-slider { width: 100%; margin: 6px 0; accent-color: var(--ink); height: 28px; }
+.v-ticks { position: relative; height: 0; }
+.v-tick {
+  position: absolute; top: 0; transform: translateX(-50%); min-width: 40px; min-height: 40px; padding: 0 2px; background: none; border: 0;
+  font: 500 11px/1 var(--font-mono); color: var(--soft); cursor: pointer;
+}
+.v-tick[aria-current='true'] { color: var(--ink); font-weight: 500; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--acid); }
+.v-seg { display: inline-flex; flex-wrap: wrap; border: 1.5px solid var(--ink); border-radius: 5px; overflow: hidden; margin: 4px 0 10px; max-width: 100%; }
+.v-seg-btn { min-height: 40px; padding: 0 12px; border: 0; background: var(--card); font: 600 13px/1 var(--font-text); cursor: pointer; }
+.v-seg-btn + .v-seg-btn { border-left: 1.5px solid var(--ink); }
+.v-seg-btn[aria-pressed='true'] { background: var(--accent); color: var(--on-accent); }
+.v-opacity { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; font-size: 13px; margin-bottom: 10px; }
+.v-opacity input { accent-color: var(--ink); min-width: 0; }
+.v-opacity-val { font-size: 12px; }
+.v-note { font-size: 11px; color: var(--soft); margin: 0 0 10px; }
+.v-checks { display: grid; gap: 2px; margin-top: 6px; }
+.v-check { display: flex; align-items: center; gap: 10px; min-height: 40px; font-size: 14px; cursor: pointer; }
+.v-check input { width: 20px; height: 20px; accent-color: var(--ink); flex: none; }
+.v-legend { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; font-size: 13px; }
+.v-legend li { display: flex; align-items: center; gap: 8px; }
+.v-sw { width: 18px; height: 18px; border: 1.5px solid var(--ink); flex: none; }
+.v-sw-doubt { border-style: dashed; background: var(--card); }
+.v-risk { display: block; padding: 12px 12px 12px 16px; margin-bottom: 10px; border-left: 6px solid transparent; border-image: var(--hatch-dense) 1; }
+.v-risk-title { font: 700 18px/1.2 var(--font-display); text-transform: uppercase; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.v-risk-use { margin: 4px 0 0; font-size: 14px; font-weight: 600; }
+.v-risk-detail, .v-risk-evidence { margin: 4px 0 0; font-size: 13px; color: var(--soft); }
+.v-see { margin-top: 10px; width: 100%; }
+.v-lot-box { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 12px; }
+.v-lot-empty { margin: 0; color: var(--soft); font-size: 14px; }
+.v-lot-title { font: 700 20px/1.15 var(--font-display); text-transform: uppercase; }
+.v-lot-address { margin: 2px 0 0; font-size: 14px; }
+.v-lot-id { margin: 2px 0 6px; font-size: 11px; color: var(--soft); }
+.v-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+.v-lot-block { margin: 0 0 8px; font-size: 13px; }
+.v-lot-block .k { font: 500 11px/1 var(--font-mono); text-transform: uppercase; color: var(--soft); letter-spacing: 0.08em; }
+.v-years { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 4px; font-size: 13px; }
+.v-year { display: grid; grid-template-columns: 48px 1fr; gap: 8px; }
+.v-y { font: 500 12px/1.5 var(--font-mono); color: var(--soft); }
+.v-risk-line { color: var(--risk-text); font-weight: 600; }
+.v-lot-meta { margin: 0 0 8px; font-size: 11px; line-height: 1.5; color: var(--soft); }
+.v-doubt { margin: 0; padding-left: 18px; font-size: 13px; }
+.decode { list-style: none; margin: 6px 0; padding: 0; display: grid; gap: 4px; }
+.decode-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; font: 400 12px/1.4 var(--font-mono); }
+.decode-row .chip { padding: 1px 6px; border: 1px solid var(--ink); background: var(--card); font-weight: 500; }
+.decode-row.risk .chip { background: var(--acid); color: #13171a; }
+.decode-row .arrow { color: var(--faint); }
+.v-details { margin-top: 22px; border: 1px solid var(--border); border-radius: 6px; background: var(--card); padding: 0 12px; }
+.v-details summary { min-height: 44px; display: flex; align-items: center; font: 500 11px/1 var(--font-mono); letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; }
+.v-details[open] summary { border-bottom: 1px solid var(--hairline); margin-bottom: 8px; }
+.v-precision { padding-bottom: 12px; font-size: 13px; }
+.v-sub { font: 500 11px/1 var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--soft); margin: 12px 0 6px; }
+.v-table-wrap { overflow-x: auto; }
+.v-table { border-collapse: collapse; width: 100%; font: 400 11px/1.4 var(--font-mono); }
+.v-table th, .v-table td { border: 1px solid var(--hairline); padding: 3px 5px; text-align: left; white-space: nowrap; }
+.v-table thead th { background: var(--panel); }
+.v-cols { margin: 8px 0 0; font-size: 12px; color: var(--soft); }
+.v-cols dt { font: 500 11px/1.4 var(--font-mono); color: var(--ink); float: left; clear: left; width: 44px; }
+.v-cols dd { margin: 0 0 4px 48px; }
+.v-plain { margin: 0; padding-left: 18px; font-size: 12px; }
+.v-verify { margin: 22px 0 0; }
+.v-verify .btn { width: 100%; }
+.v-sec p { font-size: 13px; }
+
+/* Embedded in the shell: no header or back link. */
+.embed .v-head { display: none; }
+
+@media (max-width: 820px) {
+  body.viewer-page { height: auto; overflow: auto; }
+  .viewer-page #app { height: auto; }
+  .v-shell { display: block; height: auto; }
+  .v-stage { height: 58vh; height: 58svh; }
+  .v-panel { overflow: visible; border-left: 0; border-top: 1.5px solid var(--ink); padding-bottom: 60px; }
+  .v-legend { grid-template-columns: 1fr; }
+  .v-seg { display: flex; }
+  .v-seg-btn { flex: 1 1 auto; padding: 0 8px; }
+}
