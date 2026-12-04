@@ -1,5 +1,7 @@
 import '../fonts';
+import '../styles/verify.css';
 import { applyEmbed } from '../embed';
+import { startVerify } from './verify';
 
 applyEmbed();
-document.getElementById('app')!.textContent = 'Verify the readings';
+startVerify(document.getElementById('app')!);
