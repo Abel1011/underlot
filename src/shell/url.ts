@@ -39,4 +39,9 @@ export function pushView(view: View, city: string, lot: Lot | null) {
   history.pushState(null, '', target);
 }
 
+/** A view the URL asked for but the app cannot show (the report with no lot) is corrected in place. */
+export function replaceView(view: View, city: string, lot: Lot | null) {
+  history.replaceState(history.state, '', location.pathname + queryFor(city, lot) + VIEW_HASH[view]);
+}
+
 export function viewFromHash(): View { return HASH_VIEW[location.hash] ?? 'map'; }

@@ -11,7 +11,7 @@ import { cityNear, geocode, statusFromDisplay } from '../search/nominatim';
 import { placeByNumber } from '../search/number';
 import { round6 } from '../geo';
 import { store, type Lot, type View } from './store';
-import { pushView, readUrl, replaceQuery } from './url';
+import { pushView, readUrl, replaceQuery, replaceView } from './url';
 import { createTopbar, type Topbar } from './topbar';
 import { createReveal, type Reveal } from '../reveal/reveal';
 import { renderAbout } from '../about/about';
@@ -339,6 +339,7 @@ export async function startApp(root: HTMLElement) {
       renderCard();
     }
     const v = store.state.lot || u.view !== 'report' ? u.view : 'map';
+    if (v !== u.view) replaceView(v, store.state.city, store.state.lot);
     store.set({ view: v });
     showView(v);
   }
@@ -369,6 +370,7 @@ export async function startApp(root: HTMLElement) {
   if (u.lot && data) openLot(u.lot, { reveal: false, zoom: 'fixed', fromUrl: true });
   else replaceQuery(first, null);
   const v: View = u.view === 'report' && !u.lot ? 'map' : u.view;
+  if (v !== u.view) replaceView(v, first, null);
   store.set({ view: v });
   showView(v);
   void cityName;

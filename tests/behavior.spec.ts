@@ -254,6 +254,15 @@ test.describe('embedded views, About and verification', () => {
     });
   }
 
+  test('a report link without a lot opens the map and the address names the map', async ({ page }) => {
+    const local = await routeLocal(page);
+    await open(page, '/?city=new-orleans#report');
+    await expect(page.locator('#view-map')).toBeVisible();
+    await expect(page.locator('#view-report')).toBeHidden();
+    await expect.poll(() => new URL(page.url()).hash).toBe('');
+    expectClean(local);
+  });
+
   test('verification answers persist across a reload and download in the format of the assets file (Property 10)', async ({ page }) => {
     const local = await routeLocal(page);
     await open(page, '/verify.html?city=new-orleans');
