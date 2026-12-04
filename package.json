@@ -5,8 +5,9 @@
   "description": "What was under your lot? Historic Sanborn fire insurance maps read for soil contamination risk.",
   "type": "module",
   "scripts": {
-    "pipeline": "python -m pipeline.run",
-    "test:py": "python -m pytest pipeline/tests -q",
+    "pipeline": "python -m pipeline.run --jobs 4",
+    "test:py": "python -m pytest -q -m \"not slow\"",
+    "test:py:all": "python -m pytest -q",
     "check:data": "python -m pipeline.check"
   }
 }
