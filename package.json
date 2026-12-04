@@ -12,8 +12,8 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "npm run build && playwright test --config playwright.config.ts tests",
-    "test:e2e": "npm run build && playwright test --config playwright.config.ts e2e"
+    "test": "npm run build && node tests/key-conformance.mjs && playwright test --project=phone",
+    "test:e2e": "npm run build && playwright test --project=e2e-phone --project=e2e-desktop"
   },
   "dependencies": {
     "@fontsource/barlow-condensed": "5.3.0",
