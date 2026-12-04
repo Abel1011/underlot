@@ -119,18 +119,24 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
     usable = R.apply_changes(usable, key, corrections)
     owned = {o["id"]: [] for o in outlines}
     unowned = []
+    owners = []              # which outline owns each usable reading (used by the reader-agreement check)
     for r in usable:
         pt = Point(*r["point_px"])
         inside = [o for o in outlines if o["px"].buffer(1e-6).contains(pt)]
-        if inside:
-            owned[min(inside, key=lambda o: o["px"].area)["id"]].append(r)
-            continue
         near = [(o["px"].distance(pt), o) for o in outlines if o["area"] >= P.LABEL_NEAR_MIN_AREA_M2]
         near = [t for t in near if t[0] <= P.LABEL_NEAR_PX]
-        if near:
-            owned[min(near, key=lambda t: t[0])[1]["id"]].append(r)
+        if inside:
+            oid = min(inside, key=lambda o: o["px"].area)["id"]
+        elif near:
+            oid = min(near, key=lambda t: t[0])[1]["id"]
+        else:
+            oid = None
+        if oid:
+            owned[oid].append(r)
         else:
             unowned.append(r)
+        owners.append({"index": r["index"], "outline": oid, "label": r.get("label"), "use": r.get("use"),
+                       "risk": r.get("risk")})
 
     # ---- buildings
     buildings, risk_points = [], []
@@ -255,7 +261,7 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
         "corners_m": corners_m, "block_m": block_m,
     }
     return {"key": key, "sheet": sheet, "buildings": buildings, "risk_points": risk_points, "precision": precision,
-            "readings_mapped": imported["mapped"]}
+            "readings_mapped": imported["mapped"], "owners": owners}
 
 
 def osm_agreement(osm, block_poly: Polygon, parts: list[Polygon]) -> dict:
@@ -327,7 +333,7 @@ def build(city: C.City, blocks: list[str], variant: str, reviewer: str) -> dict:
     osm = osm_polygons(city)
     years = city.cfg["years"]
     out_sheets, out_buildings, out_points, out_precision = OrderedDict(), [], [], OrderedDict()
-    mapped = []
+    mapped, owners = [], {}
     for bid in blocks:
         items = [assemble_case(city, case, variant, corrections, reviewer, osm)
                  for case in sorted(city.select(block=bid), key=lambda c: c["year"])]
@@ -338,6 +344,7 @@ def build(city: C.City, blocks: list[str], variant: str, reviewer: str) -> dict:
             out_buildings.extend(it["buildings"])
             out_points.extend(it["risk_points"])
             mapped.extend({"case": it["key"], **m} for m in it["readings_mapped"])
+            owners[it["key"]] = it["owners"]
     out_osm = [{"osm_id": b["osm_id"], "name": b.get("name") or "", "type": b.get("type"), "levels": b.get("levels"),
                 "outline_m": [[_r2(x), _r2(y)] for x, y in (geo.lonlat_to_m(lon, lat, city.origin) for lon, lat in b["outline_lonlat"])]}
                for b in city.osm["buildings"]]
@@ -354,6 +361,7 @@ def build(city: C.City, blocks: list[str], variant: str, reviewer: str) -> dict:
         "sources": {"sheets": city.cfg["sources"]["sheets"], "osm": city.osm["source"], "georeference": city.cfg["sources"]["georeference"]},
         "_point_px": {p["id"]: p["_point_px"] for p in out_points},
         "_mapped": mapped,
+        "_owners": owners,
     }
 
 
@@ -373,7 +381,7 @@ def main(argv=None) -> int:
     except Exception as e:  # noqa: BLE001
         print(f"assemble {city.id}: FAILED {type(e).__name__}: {e}")
         raise
-    private = {k: lots.pop(k) for k in ("_point_px", "_mapped")}
+    private = {k: lots.pop(k) for k in ("_point_px", "_mapped", "_owners")}
     path = (C.data_dir(city.id) / "lots.json") if args.variant == "published" else C.variant_dir(city.id, "compare") / "lots.json"
     C.write_json(path, lots, compact=True)
     C.write_json(C.variant_dir(city.id, args.variant) / "assembled.extra.json", private)
