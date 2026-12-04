@@ -101,9 +101,6 @@ def main(argv=None) -> int:
         key = city.case_key(case)
         for variant in ("compare", "published"):
             imp = R.import_readings(city, case, variant)
-            if variant == "published" and imp["source"] == "assets" and any(
-                    L.startswith(f"| {key} | data") for L in lines):
-                pass
             for r in apply_changes([x for x in imp["readings"] if "discarded" not in x and "skipped" not in x],
                                    key, assets_corr):
                 if r.get("risk"):
