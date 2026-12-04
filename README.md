@@ -1,15 +1,54 @@
 # Underlot
 
+![Underlot: what was under your lot? The map with the 1951 Sanborn sheet over today's streets, and a phone showing the evidence of a dry cleaner with a solvent tank](docs/images/cover.png)
+
 Underlot reads the historic Sanborn fire insurance maps of a few city blocks and tells you what each lot was used for over the years, and whether any of those uses (gas stations, auto repair shops, dry cleaners with solvent tanks, buried tanks, blacksmiths, machine shops, dye rooms) is a soil contamination risk. It is a quick reference to decide whether a Phase I environmental site assessment (ASTM E1527-21) is worth paying for.
 
-The Sanborn maps (1867 to 1970, Library of Congress) are written in a language almost nobody reads today: colors for the building material, abbreviations for the use, symbols for tanks, walls and floors. Underlot traces the buildings, reads the labels, decodes each abbreviation and shows the chain on screen: what the sheet says, what it meant then, and what it means for the soil now.
+**Live site:** https://underlot.vercel.app
+
+## A map language, read again
+
+In the United States, whoever buys contaminated land can inherit the cleanup. That is why the Phase I review (ASTM E1527-21) has to look at a lot's past uses, and its main source is the Sanborn fire insurance maps. Between 1867 and 1970 they drew every building in thousands of cities, and the Library of Congress keeps them online.
+
+They are written in a language almost nobody reads today: colors for the building material, abbreviations for the use, symbols for tanks, walls and floors. Each atlas shipped with a printed key, and a consultant still goes through the sheets by hand. Underlot traces the buildings, reads the labels, decodes each abbreviation and shows the chain on screen: what the sheet says, what it meant then, and what it means for the soil now.
+
+![A forgotten map language, read again: a 1951 sheet, the DRY CLEAN'G label, and the key from the sheet's abbreviation to today's risk](docs/images/resurrection.png)
 
 What it covers:
 
-- **New Orleans, Louisiana:** the St. Claude Ave corridor (Marigny, St. Roch and Bywater), 43 blocks between Elysian Fields Ave and France St, 120 sheets of 1887, 1893, 1896, 1908 and 1951. 8,509 buildings and 38 risk uses; the 26 risks of the first 27 blocks are confirmed by a person.
+- **New Orleans, Louisiana:** the St. Claude Ave corridor (Marigny, St. Roch and Bywater), 43 blocks between Elysian Fields Ave and France St, 120 sheets of 1887, 1893, 1896, 1908 and 1951. 8,509 buildings and 38 risk uses; the 26 risks of the first 27 blocks are confirmed by a person, and the 12 of the 16 blocks added later were reviewed on the crops.
 - **Williams, Arizona:** downtown on Route 66, 2 blocks, 7 sheets of 1892 to 1948, 143 buildings and 8 risk uses.
 
-The sheets sit on today's map with a median location error of about 1 m.
+The sheets sit on today's map with a median location error of 1.06 m in New Orleans (116 sheets) and 0.92 m in Williams (7 sheets).
+
+Underlot is a quick reference. The environmental conclusion, including any recognized environmental condition (REC), belongs to an environmental professional, and the app and the report say so.
+
+## The app
+
+![The map: the 1951 sheet over today's streets, the verdict "Risk on site 1951" and the lot record back to 1887](docs/images/app-map.png)
+
+- **Map:** search an address or tap the map. The sheets of the chosen year sit over today's map, clipped to their blocks, with a year ruler and an opacity slider. A search that starts with a house number lands on the building whose label carries that number on a sheet of 1908 or later, on the side of the street with that number's parity.
+- **Reveal:** after a search, the sheets play year by year while each year of the lot record lights up, and the verdict lands as a stamp.
+- **Lot card:** the verdict, the record from today back to the oldest sheet, and each risk on site, adjoining or within 60 m, with its evidence crop, the label as written and the decode chain.
+
+![On an Android phone: search, the verdict and the record, and the evidence decoded](docs/images/app-phone.png)
+
+- **3D:** the blocks in three.js, year by year, with buildings raised by floors and colored by material, risk buildings in acid green with their labels, and the sheet, today's map or only the ink lines as background.
+
+![The 3D view of the block in 1951, with the dry cleaner and the gas station labeled](docs/images/app-3d.png)
+
+- **Report:** a printable page to hand to an environmental professional: sources reviewed with their Library of Congress links, the lot record, the risks within 150 m with their crops and decode chains, data gaps, next steps, method and precision.
+
+![The printable report](docs/images/app-report.png)
+
+- **About:** the Sanborn key that Underlot reads, how the data was made, and the figures, all read from the data.
+- **Verify:** `verify.html?city=new-orleans`, where a person checks each risk crop and a random sample of buildings and downloads the answers in the format the pipeline reads.
+
+![Williams, Arizona: a 1948 gas station on Route 66](docs/images/app-williams.png)
+
+![The verification page: is the label legible, is the box in place](docs/images/app-verify.png)
+
+Every risk shows who read its label and who reviewed it: the labels were read by AI reader agents and checked on the crops, and the risks of the first 27 New Orleans blocks were also checked by a person.
 
 ## Run it
 
@@ -22,15 +61,11 @@ npm run dev
 
 Open the address Vite prints. The app is a static site: the data it reads is already built in `data/`, so it needs no server code, accounts or keys.
 
-- **Map:** search an address or tap the map. The sheets of the chosen year sit over today's map, and the lot card gives the verdict, the year-by-year record and each risk with its evidence crop and its decoded label.
-- **3D:** the block in 3D, year by year, with the risk labeled on its building.
-- **Report:** a printable page to hand to an environmental professional.
-- **About:** how it works, the Sanborn key and the sources.
-- **Verify:** `verify.html?city=new-orleans`, to check the readings by looking at them.
-
 To build the static site: `npm run build` (output in `dist/`).
 
 ## The data pipeline
+
+![From a 1951 sheet to a verdict: the sheet, the tracing, the reading and the verdict](docs/images/how-it-works.png)
 
 `pipeline/` holds one Python command-line tool per step (Python 3.12 with OpenCV, NumPy and shapely; `pip install -r requirements.txt`):
 
@@ -49,6 +84,8 @@ npm run pipeline        # rebuilds both cities into data/
 npm run check:data      # writes reports/data-check.md
 ```
 
+Every numeric threshold lives once in `pipeline/params.py`, and two runs of the pipeline write byte-identical files.
+
 `assets/` holds the inputs as delivered (sheet crops, readings, corrections, OpenStreetMap extract, the OldInsuranceMaps.net index and the person's verification) and is never written. Blocks added later live in `data/new-orleans/extension/`, with crops fetched by the crop download tool (`python -m pipeline.download`).
 
 ## Run the tests
@@ -63,13 +100,101 @@ Every test drives a public interface: the app in a real browser, and the pipelin
 
 ## Built with Kiro
 
-The project was built in Kiro from a written brief. Everything Kiro used is in `.kiro/`:
+![Built in Kiro, layer by layer: steering, specs, correctness properties, bugfix specs and tested code, with hooks, custom agents, MCP, an assets guard and the crop download tool alongside](docs/images/built-with-kiro.png)
 
-- **Steering:** product rules and approved deviations, tech, structure, workflow, and file-pattern steering for the pipeline, geometry, the Sanborn domain, the design system, the app and testing.
-- **Specs:** the pipeline on the test blocks, the pipeline on every block, the app and publishing, with numbered correctness properties linked to their requirements and tests; and two bugfix specs (`03a-williams-street-gap`, `03b-franklin-ave-crossings`).
-- **Hooks:** an assets guard, a readings schema check, the pipeline tests, the data check, the behavior tests, the browser scenarios and the Sanborn key check. They run once per turn, skip when nothing changed, stop after three failures in a row and close their whole process tree on their own time limit.
-- **Custom agents:** `sanborn-reader`, `risk-reviewer`, `qa-judge` and `layer-auditor`, each allowed to write only to its own folder.
-- **MCP servers:** Playwright and context7.
+Underlot was built in the Kiro IDE from `BRIEF.md`, a written brief that Kiro treats as the specification. The order was fixed from the start: specs first, reviewed by the author, and no code until they were approved. Then the pipeline on two test blocks, every block of both cities, the app, and publishing. Everything Kiro used is in `.kiro/`.
+
+### Steering (`.kiro/steering/`, 10 files)
+
+| File | Loaded | What it holds |
+|---|---|---|
+| `product.md` | always | What Underlot claims and what it does not, who it is for, and the table of 19 approved deviations from the brief |
+| `structure.md` | always | Repository and data layout |
+| `tech.md` | always | Stack, pinned dependencies, npm scripts, machine notes |
+| `workflow.md` | always | Work order, git rules, when to call each agent, the hooks |
+| `app.md` | `src/**`, pages, Vite config | App rules: modules, state and URL, external services |
+| `design-system.md` | CSS, pages, `src/**` | The "boring log" visual design: tokens, hatching, one acid hazard color |
+| `geometry.md` | pipeline, geo, analysis, map, viewer | Local meters, crossings, polygons, transforms |
+| `pipeline.md` | `pipeline/**`, `data/**/*.json` | Pipeline rules: one tool per step, params in one place, byte-identical output |
+| `sanborn-domain.md` | key, analysis, card, report, viewer, tests | The Sanborn key, the risk names and the labels that match no key entry |
+| `testing.md` | tests, e2e, pytest config | Behavior tests on public interfaces only |
+
+The deviation table is how decisions survive between sessions. When Kiro read the brief, wrote the specs and found a point the brief left open or a figure the data could not meet, it stopped and asked. Each answer became a numbered row in `product.md` (for example deviation 15, the Williams street rule, and deviation 19, the 16 added blocks), so later sessions read the decision instead of guessing it. One rule in that file shapes much of the work: never tune a parameter to make a published figure pass; report the measured value and stop.
+
+### Specs (`.kiro/specs/`)
+
+| Spec | Type | What it covers |
+|---|---|---|
+| `02-pipeline-test-blocks` | feature | The pipeline on the two test blocks `c11s` and `c14n` (14 requirements) |
+| `03-pipeline-all-blocks` | feature | Every block of both cities, trapezoid blocks, Williams without block corners, coverage, verification sample, the crop download tool (10 requirements) |
+| `04-app` | feature | Map, card, search, reveal, 3D, report, About, verification page, phone and dark mode (15 requirements, 10 correctness properties) |
+| `06-publishing` | feature | The static build on Vercel: headers and content security policy, size gate, preview deploy, checks against the deployed site, production (7 requirements) |
+| `03a-williams-street-gap` | bugfix | An empty lot taken for a street in Williams |
+| `03b-franklin-ave-crossings` | bugfix | A divided avenue that moved three New Orleans block polygons |
+
+The four feature specs hold 46 requirements with 249 WHEN/SHALL acceptance criteria. Each ends with two closing tasks, a layer audit and a QA pass, and then stops for the author's review.
+
+### Correctness properties (spec 04)
+
+The design of `04-app` lists ten properties. Each one names the requirements it validates, and each test task names the property it covers:
+
+1. Decoding order
+2. One risk name everywhere (card, report and 3D panel)
+3. Distance never strengthens the relation
+4. The verdict agrees with the record
+5. House numbers keep their side of the street
+6. One view, named by the URL
+7. Back restores the previous state
+8. The latest action wins, even during the reveal
+9. Clean and local: no console error, no request outside the site
+10. Verification answers persist
+
+Properties 6 to 9 run as fast-check sequences in a real browser on the built site, with a printed seed to replay any failure.
+
+### Bugfix specs
+
+The layer audit of spec 03 measured the sheets against today's streets and found two defects. Each became a bugfix spec with current, expected and unchanged behavior, and each design starts with a property that reproduces the defect before the fix.
+
+- **`03a-williams-street-gap`:** the Williams sheets have no block corners, so tracing finds streets as gaps between long ink lines. On block 5 of 1948, an empty lot labeled "AUTO PARKING" passed for N 3rd St. The block came out 144 × 177 ft instead of 144 × 303 ft and the sheet landed 13 to 27 m off. The fix picks the gap whose block length matches the one expected from the OpenStreetMap crossings. The sheet error went from 13.4 m to under 1 m, and the six risks on that sheet moved onto their buildings.
+- **`03b-franklin-ave-crossings`:** Franklin Ave is a divided avenue labeled 128 ft on the sheets, and two of its crossings were stored as single nodes on one carriageway. Three block polygons landed 10 to 24 m off. The fix takes the mean of every node where the streets meet and the width written on the sheet, and keeps a verified risk that no block claimed.
+
+### Hooks (`.kiro/hooks/`, 7, all on)
+
+| Hook | Trigger | What it does |
+|---|---|---|
+| Assets guard | before any file write or shell command | Blocks changes to `assets/`, the delivered input |
+| Reading schema | a readings file is saved | Validates it against the readings schema of the brief |
+| Sanborn key | `src/sanborn/key.ts` is saved | An agent hook that compares the key with the brief's table and checks that every risk label decodes |
+| Pipeline tests | the agent finishes a turn | `npm run test:py` when `pipeline/` changed |
+| Data check | the agent finishes a turn | `npm run check:data` when `data/` or `pipeline/` changed |
+| Behavior tests | the agent finishes a turn | `npm test` when `src/`, `tests/` or `e2e/` changed |
+| Browser scenarios | the agent finishes a turn | `npm run test:e2e` when `src/`, `e2e/` or `data/` changed |
+
+The command hooks share one runner, `.kiro/hooks/scripts/run-on-change.mjs`, written so a hook can never loop or leave processes behind: it skips when nothing it watches changed, runs one copy at a time, stops handing a failure back to the agent after 3 failures in a row, and ends the whole process tree (test runner, preview server, browser) on its own time limit, set below the hook's timeout. The two browser hooks were turned on once the app and its tests existed.
+
+### Custom agents (`.kiro/agents/`, 4)
+
+| Agent | Role | Can write | Used for |
+|---|---|---|---|
+| `sanborn-reader` | Reads the labels of one block on one sheet from strips with a coordinate ruler | `data/*/readings/**` only, no shell | The test blocks of spec 02 and the 16 added blocks |
+| `risk-reviewer` | Confirms, corrects or rejects each proposed risk on its crop | `data/*/corrections.json` and its report, no shell | The New Orleans risk review of spec 02 |
+| `layer-auditor` | Checks sheet against outlines, outlines against OpenStreetMap, risk marks, 2D against 3D and the year of each layer | `reports/` and `.tmp/` only | The audits of specs 02 and 03; the second one found both bugfix defects |
+| `qa-judge` | Uses the app through the browser like a demanding consultant, at phone and desktop sizes, light and dark | `reports/qa.md` only, no shell | Ready for the app; the QA passes of this build ran directly in the session, the pipeline ones before any app existed |
+
+Narrow write access is what makes the agents easy to trust: a reader can only write readings, a reviewer only corrections, an auditor only reports.
+
+### MCP (`.kiro/settings/mcp.json`)
+
+- **Playwright** (pinned), for the agents that check the running app in a browser.
+- **context7** (pinned), which the spec 04 tasks use to look up current Leaflet, three.js, Vite and Playwright APIs before writing code.
+
+### Growing the data
+
+Spec 03 also built a crop download tool. It fits the OldInsuranceMaps.net control points of a sheet and downloads only the IIIF tiles that cover a new block plus its streets. It later carried the New Orleans corridor from 27 to 43 blocks, from Desire St to France St: the tool fetched the 1951 crops, `sanborn-reader` read them, the risks were reviewed on the crops, and the data check counts them apart from the blocks a person verified, all without touching `assets/` (approved deviation 19).
+
+### Publishing
+
+Spec 06 deploys the prebuilt `dist/` with the Vercel CLI. `public/vercel.json` carries the security headers and an enforcing content security policy, and the end-to-end set and a header check ran against the deployed site.
 
 ## Layout
 
@@ -80,6 +205,7 @@ data/             what the app reads, built by the pipeline (and the added block
 assets/           the inputs as delivered
 tests/ e2e/       browser tests (fast set, properties, scenarios)
 vite-plugins/     serves data/ in development and copies it into the build
+docs/images/      the pictures in this README
 .kiro/            steering, specs, hooks, agents and MCP settings
 ```
 
