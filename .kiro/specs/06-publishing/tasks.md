@@ -4,11 +4,11 @@ Starts only after the user has reviewed spec 04's results and asks for spec 06. 
 
 Mark each task `[x]` as soon as it is done. A task that is left undone keeps its box open with one line under it saying why.
 
-- [ ] 1. Write the site configuration
+- [x] 1. Write the site configuration
   - Look up the current Vercel `vercel.json` header syntax with context7 or the Vercel docs. Write `public/vercel.json` as in the design, with the CSP as report-only, and add `.vercel/` to `.gitignore`.
   - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5, 4.4_
 
-- [ ] 2. Check what gets published
+- [x] 2. Check what gets published
   - Build, list `dist/`, and confirm none of the excluded paths is there. Write the size report (total, each `lots.json` raw and gzipped, images, largest 10 files) to `reports/deploy.md`.
   - If the sizes look like a problem, put the numbers and the options of the design in front of the user before going on.
   - _Requirements: 2.1, 2.2, 2.3_
