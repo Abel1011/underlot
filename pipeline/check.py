@@ -33,8 +33,11 @@ EXAMPLES = (
 )
 
 
-# BRIEF.md 11.3: about 8,400 buildings in New Orleans and about 140 in Williams, each within 3%
-BRIEF_BUILDINGS = {"new-orleans": 8400, "williams": 140}
+# BRIEF.md 11.3 says about 8,400 buildings in New Orleans and about 140 in Williams, each within 3%. The author accepted
+# about 7,900 and about 130 as the figures of this data (approved deviation 17).
+BRIEF_BUILDINGS = {"new-orleans": 7900, "williams": 130}
+BRIEF_FIGURE_TEXT = {"new-orleans": "BRIEF.md 11.3 says about 8,400; about 7,900 is approved deviation 17",
+                     "williams": "BRIEF.md 11.3 says about 140; about 130 is approved deviation 17"}
 
 
 def label_test(kind, text, label):
@@ -103,7 +106,7 @@ def check_city(city: C.City, blocks: list[str] | None, rep: Report, expect_risks
     rep.add(f"{city.id}: blocks and sheets built", f"{len(lots['blocks'])} blocks, {n_sheets} sheets",
             f"{len(blocks)} blocks, {expected_sheets} sheets", len(lots["blocks"]) == len(blocks) and n_sheets == expected_sheets)
     if full and city.id in BRIEF_BUILDINGS:
-        rep.tolerance(f"{city.id}: buildings (BRIEF.md 11.3)", len(lots["buildings"]), BRIEF_BUILDINGS[city.id])
+        rep.tolerance(f"{city.id}: buildings ({BRIEF_FIGURE_TEXT[city.id]})", len(lots["buildings"]), BRIEF_BUILDINGS[city.id])
     else:
         rep.info(f"{city.id}: buildings", len(lots["buildings"]))
     # --- overlap between blocks, per year

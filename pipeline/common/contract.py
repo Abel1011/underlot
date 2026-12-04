@@ -140,8 +140,10 @@ def validate_lots(doc: dict, city_dir: Path | None = None, assets_dir: Path | No
         if not _pt(pt["point_m"]):
             p.add(at, "point_m must be [x, y]")
         if not (pt["use"].endswith(" (no color outline: open area)")
+                or pt["use"].endswith(" (outside the block polygon, and no neighbor block claims it)")
                 or (" (shares the outline of " in pt["use"] and pt["use"].endswith(" with another risk use)"))):
-            p.add(at, 'use must end with " (no color outline: open area)" or " (shares the outline of <id> with another risk use)"')
+            p.add(at, 'use must end with " (no color outline: open area)", " (shares the outline of <id> with another risk use)" '
+                      'or " (outside the block polygon, and no neighbor block claims it)"')
         _risk(pt["risk"], f"{at}.risk", p, city_dir)
 
     for i, o in enumerate(doc["osm"]):

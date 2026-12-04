@@ -24,7 +24,7 @@ def street_bands(city: C.City, case: dict, trace: dict) -> dict:
     block = case["block"]
     ppf = case["px_per_ft"]
     s = city.blocks[block]["streets"]
-    median = set(city.cfg.get("median_avenues", []))
+    median = city.median_avenues
     overrides = set(city.blocks[block].get("street_width_overrides_ft", {}))
     e, fa = trace["edges"], trace["facing"]
     out = {}

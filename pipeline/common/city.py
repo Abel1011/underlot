@@ -12,6 +12,18 @@ import sys
 from pathlib import Path
 
 from . import geo
+from .. import params as P
+
+_SHORT = (("Saint", "St"), ("North", "N"), ("Avenue", "Ave"), ("Street", "St"), ("Place", "Pl"))
+
+
+def short_name(name: str) -> str:
+    """Saint -> St, North -> N, Avenue -> Ave, Street -> St, Place -> Pl (whole words)."""
+    import re
+    out = name
+    for long, short in _SHORT:
+        out = re.sub(rf"\b{long}\b", short, out)
+    return out
 
 
 def root() -> Path:
@@ -74,6 +86,11 @@ class City:
         self.blocks: dict = self.cfg["blocks"]
         self.cases: list = self.cfg["cases"]
         self._by_key = {f'{c["block"]}_{c["year"]}': c for c in self.cases}
+        # widths and median avenues: city.json plus the approved parameters (deviation 16)
+        self.street_widths: dict = {**self.cfg["street_widths_ft"], **P.STREET_WIDTHS_FT.get(city_id, {})}
+        self.median_avenues: set = set(self.cfg.get("median_avenues", [])) | set(P.MEDIAN_AVENUES.get(city_id, []))
+        self._streets_by_short: dict | None = None
+        self.refined_crossings: dict = {}
 
     # --- cases
     def case_key(self, case) -> str:
@@ -103,15 +120,38 @@ class City:
         ov = b.get("street_width_overrides_ft", {})
         if street in ov:
             return float(ov[street])
-        from .. import params as P
-        return float(self.cfg["street_widths_ft"].get(street, P.TYPICAL_WIDTH_DEFAULT_FT))
+        return float(self.street_widths.get(street, P.TYPICAL_WIDTH_DEFAULT_FT))
+
+    def _meeting_nodes(self, v_street: str, h_street: str) -> list[tuple[float, float]]:
+        """Every node (lon, lat) shared by the lines of the two streets in the `streets` of osm.json."""
+        if self._streets_by_short is None:
+            self._streets_by_short = {}
+            for s in self.osm["streets"]:
+                self._streets_by_short.setdefault(short_name(s["name"]), []).append({tuple(p) for p in s["line_lonlat"]})
+        a = set().union(*self._streets_by_short.get(v_street, [set()]))
+        b = set().union(*self._streets_by_short.get(h_street, [set()]))
+        return sorted(a & b)
 
     def crossing_m(self, v_street: str, h_street: str):
-        """Crossing of a vertical and a horizontal street in local meters, from osm.json."""
+        """Crossing of a vertical and a horizontal street in local meters.
+
+        From osm.json `crossings`; but when the two street lines meet at 2 or more nodes the crossing is the mean of
+        every one of them (approved deviation 16: osm.json holds one of the two nodes of Franklin Ave).
+        """
         for v, h, cid in self.cfg["crossings"]:
             if v == v_street and h == h_street:
                 lon, lat = self.osm["crossings"][cid]
-                return geo.lonlat_to_m(lon, lat, self.origin)
+                stored = geo.lonlat_to_m(lon, lat, self.origin)
+                nodes = self._meeting_nodes(v, h)
+                if len(nodes) >= 2:
+                    pts = [geo.lonlat_to_m(*p, self.origin) for p in nodes]
+                    mean = (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
+                    shift = ((mean[0] - stored[0]) ** 2 + (mean[1] - stored[1]) ** 2) ** 0.5
+                    if shift > 0.5:
+                        self.refined_crossings[cid] = {"nodes": len(nodes), "stored_m": [round(c, 2) for c in stored],
+                                                       "mean_m": [round(c, 2) for c in mean], "shift_m": round(shift, 1)}
+                        return mean
+                return stored
         raise KeyError(f"no crossing for {v_street} x {h_street}")
 
     def block_crossings_m(self, block_id: str):

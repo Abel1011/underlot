@@ -169,28 +169,66 @@ def edges_with_corners(city: C.City, case: dict, shape, v_lines, h_lines):
     return edges, snapped, facing, approx
 
 
-def _find_street(lines: list[Line], center: float, direction: int, ppf: float, is_empty):
-    """From the crop center outward on one side: the first gap between two consecutive long lines that, after
-    trimming 8 px from each line, is at least 38 ft minus 16 px wide and has under 3% Sanborn color and under 12%
-    ink (`is_empty(lo, hi)` tests the strip between the trimmed lines). Returns (edge line, facing line or None,
-    found). With no such gap the outermost long line is the block edge and the facing edge is unknown."""
+def _gap_candidates(lines: list[Line], center: float, direction: int, ppf: float, is_empty):
+    """From the crop center outward on one side: every gap between two consecutive long lines that, after trimming
+    8 px from each line, is at least 38 ft minus 16 px wide and has under 3% Sanborn color and under 12% ink
+    (`is_empty(lo, hi)` tests the strip between the trimmed lines). Each candidate is (edge line, facing line, found):
+    the line nearer the center is the block edge. With no such gap the only candidate is the outermost long line as
+    the block edge with the facing edge unknown."""
     side = sorted((ln for ln in lines if (ln.pos < center if direction < 0 else ln.pos > center)),
                   key=lambda ln: abs(ln.pos - center))
     min_gap = P.STREET_MIN_FT * ppf - P.STREET_MIN_PX_SLACK
+    out = []
     for near, far in zip(side, side[1:]):
         lo, hi = sorted((near.pos, far.pos))
         lo, hi = lo + P.STREET_TRIM_PX, hi - P.STREET_TRIM_PX
         if hi - lo >= min_gap and is_empty(int(lo), int(hi)):
-            return near, far, True
-    return (side[-1] if side else None), None, False
+            out.append((near, far, True))
+    if not out and side:
+        out.append((side[-1], None, False))
+    return out
+
+
+def expected_lengths_px(city: C.City, case: dict) -> dict:
+    """Block length expected from the OSM crossings (approved deviation 15): the distance between the two crossings
+    minus half of each street width, in feet, times px_per_ft. `x` is the length along the east-west direction (the
+    block width), `y` along the north-south direction."""
+    block = case["block"]
+    s = city.blocks[block]["streets"]
+    c = city.block_crossings_m(block)
+    half = lambda key: city.street_width_ft(block, s[key]) / 2          # noqa: E731
+    ft = lambda a, b: ((c[a][0] - c[b][0]) ** 2 + (c[a][1] - c[b][1]) ** 2) ** 0.5 / P.FT_M      # noqa: E731
+    ppf = case["px_per_ft"]
+    return {"x": (ft("nw", "ne") - half("x0") - half("x1")) * ppf, "y": (ft("nw", "sw") - half("y0") - half("y1")) * ppf}
+
+
+def _choose_pair(first: list, second: list, expected: float):
+    """The pair of gaps (one on each side) whose block length is within 10% of the expected one, the closest to it.
+    When no pair is within the tolerance the first gap of each side is used (the rule of the brief) and the result
+    says so. Returns (first gap, second gap, chosen length, within tolerance)."""
+    best = None
+    for f in first:
+        for g in second:
+            length = g[0].pos - f[0].pos
+            if length <= 0:
+                continue
+            err = abs(length - expected) / expected
+            if err <= P.STREET_LENGTH_TOLERANCE and (best is None or err < best[0]):
+                best = (err, f, g, length)
+    if best:
+        return best[1], best[2], best[3], True
+    return first[0], second[0], second[0][0].pos - first[0][0].pos, False
 
 
 def edges_without_corners(city: C.City, case: dict, ink, masks, v_lines):
     """Block edges when the case has no `block_corners_px` (Williams). Vertical streets are tested between 30% and
     70% of the crop height; horizontal streets from the left block edge + 10 px to the right block edge - 10 px,
-    with horizontal lines of at least 50% of the traced block width. Returns (edges, snapped, facing, approx, h_lines)."""
+    with horizontal lines of at least 50% of the traced block width. Among the gaps that pass the color and ink test
+    the pair whose block length matches the length expected from the crossings (within 10%) is chosen, not the first
+    gap that passes (approved deviation 15). Returns (edges, snapped, facing, approx, h_lines, length_rule)."""
     h, w = ink.shape
     ppf = case["px_per_ft"]
+    expected = expected_lengths_px(city, case)
     color_any = np.zeros((h, w), bool)
     for m in masks.values():
         color_any |= m
@@ -201,26 +239,33 @@ def edges_without_corners(city: C.City, case: dict, ink, masks, v_lines):
         return _quiet(color_any[y0:y1, lo:hi], ink_b[y0:y1, lo:hi])
 
     cx, cy = w / 2, h / 2
-    left, lfacing, lfound = _find_street(v_lines, cx, -1, ppf, empty_vertical)
-    right, rfacing, rfound = _find_street(v_lines, cx, +1, ppf, empty_vertical)
-    if left is None or right is None:
+    left = _gap_candidates(v_lines, cx, -1, ppf, empty_vertical)
+    right = _gap_candidates(v_lines, cx, +1, ppf, empty_vertical)
+    if not left or not right:
         raise RuntimeError("no long vertical line on one side of the crop center")
-    x0, x1 = left.pos, right.pos
+    lg, rg, x_len, x_ok = _choose_pair(left, right, expected["x"])
+    x0, x1 = lg[0].pos, rg[0].pos
     h_lines = long_lines(ink, False, int(P.LINE_HORIZONTAL_MIN_FRAC_TRACED * (x1 - x0)))
     xa, xb = int(x0 + P.STREET_HORIZ_MARGIN_PX), int(x1 - P.STREET_HORIZ_MARGIN_PX)
 
     def empty_horizontal(lo, hi):
         return _quiet(color_any[lo:hi, xa:xb], ink_b[lo:hi, xa:xb])
 
-    top, tfacing, tfound = _find_street(h_lines, cy, -1, ppf, empty_horizontal)
-    bottom, bfacing, bfound = _find_street(h_lines, cy, +1, ppf, empty_horizontal)
-    if top is None or bottom is None:
+    top = _gap_candidates(h_lines, cy, -1, ppf, empty_horizontal)
+    bottom = _gap_candidates(h_lines, cy, +1, ppf, empty_horizontal)
+    if not top or not bottom:
         raise RuntimeError("no long horizontal line on one side of the crop center")
-    edges = {"x0": x0, "x1": x1, "y0": top.pos, "y1": bottom.pos}
-    snapped = {"x0": lfound, "x1": rfound, "y0": tfound, "y1": bfound}
-    facing = {"x0": lfacing.pos if lfacing else None, "x1": rfacing.pos if rfacing else None,
-              "y0": tfacing.pos if tfacing else None, "y1": bfacing.pos if bfacing else None}
-    return edges, snapped, facing, dict(edges), h_lines
+    tg, bg, y_len, y_ok = _choose_pair(top, bottom, expected["y"])
+    edges = {"x0": x0, "x1": x1, "y0": tg[0].pos, "y1": bg[0].pos}
+    snapped = {"x0": lg[2], "x1": rg[2], "y0": tg[2], "y1": bg[2]}
+    facing = {"x0": lg[1].pos if lg[1] else None, "x1": rg[1].pos if rg[1] else None,
+              "y0": tg[1].pos if tg[1] else None, "y1": bg[1].pos if bg[1] else None}
+    rule = {"tolerance": P.STREET_LENGTH_TOLERANCE,
+            "x": {"expected_px": round(expected["x"], 1), "chosen_px": round(x_len, 1), "within_tolerance": x_ok,
+                  "gaps_found": [len(left), len(right)]},
+            "y": {"expected_px": round(expected["y"], 1), "chosen_px": round(y_len, 1), "within_tolerance": y_ok,
+                  "gaps_found": [len(top), len(bottom)]}}
+    return edges, snapped, facing, dict(edges), h_lines, rule
 
 
 def _quiet(color_region: np.ndarray, ink_region: np.ndarray) -> bool:
@@ -370,7 +415,7 @@ def trace_case(city: C.City, case: dict, overlay_dir=None) -> dict:
         edges, snapped, facing, approx = edges_with_corners(city, case, (h, w), v_lines, h_lines)
     else:
         v_lines = long_lines(ink, True, int(P.LINE_VERTICAL_MIN_FRAC_HEIGHT * h))
-        edges, snapped, facing, approx, h_lines = edges_without_corners(city, case, ink, masks, v_lines)
+        edges, snapped, facing, approx, h_lines, length_rule = edges_without_corners(city, case, ink, masks, v_lines)
 
     labels, cell_list, _walls = cells(ink, edges, P.CELL_MIN_FT2 * ppf * ppf)
     kept, dropped = parts(labels, cell_list, masks, V, ppf)
@@ -396,6 +441,7 @@ def trace_case(city: C.City, case: dict, overlay_dir=None) -> dict:
         "approx_edges": {k: round(float(v), 1) for k, v in approx.items()},
         "snapped": snapped,
         "facing": {k: (None if v is None else round(float(v), 1)) for k, v in facing.items()},
+        **({"length_rule": length_rule} if "block_corners_px" not in case else {}),
         "cells": len(cell_list),
         "outlines": [pj(p) for p in kept],
         "dropped": [pj(p, with_id=False) for p in sorted(dropped, key=lambda q: (q["reason"], q["cell"]))],

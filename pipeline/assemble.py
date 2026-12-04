@@ -62,6 +62,37 @@ def house_number(reading: dict):
     return int(m.group(1)) if m else None
 
 
+ORPHAN_SUFFIX = " (outside the block polygon, and no neighbor block claims it)"
+
+
+def block_polygon_of(city: C.City, variant: str, block: str, year: int):
+    """The block polygon of a case in meters: the real polygon of a trapezoid block, else the traced rectangle.
+    None when the case has not been traced and georeferenced."""
+    if not city.select(block=block, year=year):
+        return None
+    if B.is_declared_trapezoid(city, block):
+        return geo.poly(B.real_polygon(city, block))
+    key = f"{block}_{year}"
+    t = C.work_dir(city.id, "trace") / f"{key}.json"
+    g = C.variant_dir(city.id, variant, "georef") / f"{key}.json"
+    if not (t.exists() and g.exists()):
+        return None
+    return geo.poly(B.polygon_from_edges(C.read_json(t)["edges"], np.array(C.read_json(g)["matrix"])))
+
+
+def claimed_by_another_block(city: C.City, variant: str, block: str, year: int, xy) -> bool:
+    """True when the polygon of another block of the same year lies within the neighbor margin of the point
+    (approved deviation 18: a risk in the margin that nobody claims is kept as a risk point, not dropped)."""
+    pt = Point(*xy)
+    for other in city.blocks:
+        if other == block:
+            continue
+        poly = block_polygon_of(city, variant, other, year)
+        if poly is not None and poly.distance(pt) <= P.NEIGHBOR_MARGIN_M:
+            return True
+    return False
+
+
 def osm_polygons(city: C.City):
     polys = []
     for b in city.osm["buildings"]:
@@ -125,10 +156,16 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
     unowned = []
     owners = []              # which outline owns each usable reading (used by the reader-agreement check)
     neighbor = []            # trapezoid blocks: readings more than 2 m outside the real polygon belong to the neighbor
+    orphans = []             # ... except a risk that no other block claims: it stays here as a risk point
     for r in usable:
         if trapezoid:
             X, Y = geo.apply(M, [r["point_px"]])[0]
             if block_poly.distance(Point(X, Y)) > P.NEIGHBOR_MARGIN_M:
+                if r.get("risk") and not claimed_by_another_block(city, variant, block, year, (X, Y)):
+                    orphans.append(r)
+                    owners.append({"index": r["index"], "outline": None, "neighbor": False, "label": r.get("label"),
+                                   "use": r.get("use"), "risk": r.get("risk")})
+                    continue
                 neighbor.append(r)
                 owners.append({"index": r["index"], "outline": None, "neighbor": True, "label": r.get("label"),
                                "use": r.get("use"), "risk": r.get("risk")})
@@ -230,6 +267,7 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
     # ---- risks without an outline: risk points
     pt_no = 0
     point_sources = [(r, reader, "reading", NO_OUTLINE_SUFFIX) for r in unowned if r.get("risk")]
+    point_sources += [(r, reader, "reading", ORPHAN_SUFFIX) for r in orphans]
     point_sources += [(x, reader, "reading", f" (shares the outline of {bid} with another risk use)") for x, bid in extra_readings]
     for pt in R.case_risk_points(key, corrections):
         point_sources.append(({"label": pt["label"], "use": pt["use"], "risk": pt["risk"], "point_px": pt["point_px"],
@@ -262,8 +300,9 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
         "street_widths": sides,
         "color_vs_material": {"written": written_total, "disagree": doubt_color},
         "neighbor_readings": {"count": len(neighbor),
-                              "risks": [{"label": r["label"], "risk": r["risk"], "point_px": r["point_px"]} for r in neighbor if r.get("risk")]},
-        "readings": {"used": len(usable) - len(neighbor), "with_outline": with_outline, "without_outline": len(unowned),
+                              "risks": [{"label": r["label"], "risk": r["risk"], "point_px": r["point_px"]} for r in neighbor if r.get("risk")],
+                              "unclaimed_risks_kept_as_points": [{"label": r["label"], "risk": r["risk"], "point_px": r["point_px"]} for r in orphans]},
+        "readings": {"used": len(usable) - len(neighbor), "with_outline": with_outline, "without_outline": len(unowned) + len(orphans),
                      "discarded": sum(1 for r in imported["readings"] if "discarded" in r),
                      "skipped": sum(1 for r in imported["readings"] if "skipped" in r)},
         "outlines": {"traced": len(trace["outlines"]), "kept": len(outlines), "in_doubt": in_doubt,

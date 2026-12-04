@@ -61,9 +61,14 @@ def true_transform():
     return np.array([[a, b, OFFSET_M[0]], [b, -a, OFFSET_M[1]]])
 
 
-def draw_sheet(path: Path, buildings=None, size=CROP):
+def draw_sheet(path: Path, buildings=None, size=CROP, extra_lines=()):
     w, h = size
     img = np.full((h, w, 3), PAPER, np.uint8)
+    for orient, pos in extra_lines:                  # full-length decoy lines, e.g. the sides of an empty lot
+        if orient == "h":
+            cv2.line(img, (0, pos), (w - 1, pos), INK, 3)
+        else:
+            cv2.line(img, (pos, 0), (pos, h - 1), INK, 3)
     for kind, x0, y0, x1, y1 in (buildings if buildings is not None else DEFAULT_BUILDINGS):
         cv2.rectangle(img, (x0, y0), (x1, y1), COLORS[kind], -1)
         if kind not in NO_OUTLINE:
@@ -91,12 +96,12 @@ def lonlat(x_m, y_m):
 
 
 def make_city(root: Path, buildings=None, readings=None, label_ft=40, extra_cases=(), corrections=None,
-              osm_buildings=None, city_id="fx", corners=True) -> Path:
+              osm_buildings=None, city_id="fx", corners=True, extra_lines=()) -> Path:
     """Write assets/<city_id>/ for a one-block city with one case (b1_1900), and return that folder."""
     a = root / "assets" / city_id
     (a / "sheets").mkdir(parents=True, exist_ok=True)
     (a / "readings").mkdir(parents=True, exist_ok=True)
-    draw_sheet(a / "sheets" / "b1_1900.jpg", buildings)
+    draw_sheet(a / "sheets" / "b1_1900.jpg", buildings, extra_lines=extra_lines)
     T = true_transform()
     centers = {"nw": (300, 300), "ne": (1100, 300), "se": (1100, 1000), "sw": (300, 1000)}
     pts_m = {k: (T[:, :2] @ np.array(v) + T[:, 2]).tolist() for k, v in centers.items()}

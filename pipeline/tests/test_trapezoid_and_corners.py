@@ -56,9 +56,13 @@ def test_street_width_overrides_move_the_polygon_and_neighbor_outlines_and_readi
     lots = load(root, "lots.json")
     prec = lots["precision"]["sheets"]["b1_1900"]
     assert any(d["reason"].startswith("neighbor margin") for d in prec["discarded_outlines"])
-    assert prec["neighbor_readings"] == {"count": 1, "risks": [{"label": "GAS & OIL", "risk": "gas_station", "point_px": [425, 525]}]}
-    assert prec["readings"]["used"] == 1                           # the neighbor's reading is counted apart
-    assert lots["risk_points"] == [] and not any(b["risk"] for b in lots["buildings"])
+    nb = prec["neighbor_readings"]
+    assert nb["count"] == 0 and nb["unclaimed_risks_kept_as_points"] == [{"label": "GAS & OIL", "risk": "gas_station", "point_px": [425, 525]}]
+    assert prec["readings"]["used"] == 2
+    # nobody else owns that corner of the city, so the risk is not dropped: it is a point of this block (deviation 18)
+    assert len(lots["risk_points"]) == 1 and lots["risk_points"][0]["label"] == "GAS & OIL"
+    assert lots["risk_points"][0]["use"] == "Filling station (outside the block polygon, and no neighbor block claims it)"
+    assert not any(b["risk"] for b in lots["buildings"])
     assert not any("GAS" in b["label"] for b in lots["buildings"])
     T = true_transform()
     assert abs(np.array(lots["sheets"]["b1_1900"]["block_m"])[0] - (np.array([480, 400]) @ T[:, :2].T + T[:, 2])).max() < 0.1
@@ -72,6 +76,32 @@ def test_tracing_without_corners_finds_the_streets_between_long_lines(root):
         assert abs(t["edges"][k] - EDGES[k]) <= 3 and t["snapped"][k] is True, (k, t["edges"], t["snapped"])
         assert abs(t["facing"][k] - FACING[k]) <= 3
     assert sorted(o["material"] for o in t["outlines"]) == ["brick", "iron", "stone", "wood"]
+
+
+TWO_ROWS = [("brick", 450, 450, 600, 600), ("wood", 650, 450, 800, 600)]       # nothing south of y = 600
+
+
+def test_the_gap_that_gives_the_expected_block_length_is_chosen_not_the_first_that_passes(root):
+    # an empty lot south of the buildings, bounded by two long lines (y = 660 and 860), is a gap that passes the color
+    # and ink test, and it comes first from the center. The real street is further out (block edge y = 900).
+    make_city(root, corners=False, buildings=TWO_ROWS, extra_lines=[("h", 660), ("h", 860)])
+    run(root, "trace", "--city", "fx")
+    t = load(root, "work/trace/b1_1900.json")
+    assert abs(t["edges"]["y1"] - EDGES["y1"]) <= 3, t["edges"]            # not the empty lot at y = 660
+    assert abs(t["facing"]["y1"] - FACING["y1"]) <= 3
+    rule = t["length_rule"]["y"]
+    assert rule["gaps_found"] == [1, 2] and rule["within_tolerance"] is True       # two candidates south, one chosen
+    assert abs(rule["expected_px"] - 500) < 2 and abs(rule["chosen_px"] - 500) <= 4   # (100 ft of block) x 5 px/ft
+    assert abs(t["length_rule"]["x"]["expected_px"] - 600) < 2
+
+
+def test_when_no_gap_matches_the_expected_length_the_first_gap_is_used_and_the_result_says_so(root):
+    make_city(root, corners=False)
+    patch_city(root, lambda cfg: cfg["cases"][0].update(px_per_ft=2.5))        # the scale bar halves: nothing matches
+    run(root, "trace", "--city", "fx")
+    t = load(root, "work/trace/b1_1900.json")
+    assert t["length_rule"]["x"]["within_tolerance"] is False and t["length_rule"]["y"]["within_tolerance"] is False
+    assert abs(t["edges"]["x1"] - EDGES["x1"]) <= 3 and abs(t["edges"]["y1"] - EDGES["y1"]) <= 3    # the rule of the brief
 
 
 def test_a_street_with_color_in_it_is_not_a_gap_so_the_outermost_line_is_the_edge(root):

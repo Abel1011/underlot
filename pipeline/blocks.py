@@ -18,15 +18,7 @@ from .common import geo
 
 
 # ---------------------------------------------------------------- names
-_SHORT = (("Saint", "St"), ("North", "N"), ("Avenue", "Ave"), ("Street", "St"), ("Place", "Pl"))
-
-
-def short_name(name: str) -> str:
-    """Saint -> St, North -> N, Avenue -> Ave, Street -> St, Place -> Pl (whole words)."""
-    out = name
-    for long, short in _SHORT:
-        out = re.sub(rf"\b{long}\b", short, out)
-    return out
+short_name = C.short_name          # Saint -> St, North -> N, Avenue -> Ave, Street -> St, Place -> Pl
 
 
 # ---------------------------------------------------------------- corridor generator
@@ -114,10 +106,25 @@ def polygon_from_edges(edges: dict, M) -> list[list[float]]:
 def main(argv=None) -> int:
     import argparse
     ap = argparse.ArgumentParser(prog="pipeline.blocks")
-    ap.add_argument("action", choices=["generate", "check"])
+    ap.add_argument("action", choices=["generate", "check", "inspect"])
     ap.add_argument("--city", required=True)
+    ap.add_argument("--block", help="inspect: the block to show")
     args = ap.parse_args(argv)
     city = C.City(args.city)
+    if args.action == "inspect":
+        import json
+        bid = args.block
+        s = city.blocks[bid]["streets"]
+        crossings = city.block_crossings_m(bid)           # fills city.refined_crossings
+        poly = real_polygon(city, bid)
+        print(json.dumps({
+            "block": bid, "streets": s,
+            "widths_ft": {k: city.street_width_ft(bid, name) for k, name in s.items()},
+            "median_avenues": sorted(name for name in s.values() if name in city.median_avenues),
+            "crossings_m": {k: [round(v, 2) for v in xy] for k, xy in crossings.items()},
+            "refined_crossings": city.refined_crossings, "polygon_m": poly,
+            "area_m2": round(geo.poly(poly).area, 1), "declared_trapezoid": is_declared_trapezoid(city, bid)}, ensure_ascii=False))
+        return 0
     if args.action == "generate":
         gen, missing, different, extra = compare_generated(city)
         print(f"blocks generate {city.id}: {len(gen)} generated, {len(city.blocks)} in city.json")

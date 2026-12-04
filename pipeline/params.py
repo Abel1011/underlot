@@ -89,6 +89,18 @@ LABEL_ALONG_PX = 200
 # --- step 1, blocks
 TRAPEZOID_DEVIATION_DEG = 5
 
+# --- approved deviation 16 (assets/ stays as delivered, so these live here, per city id)
+# Franklin Ave is 128 ft wide on the sheets (the width labeled) and divided by a median. street_widths_ft in
+# city.json says 60 ft; this replaces it, and the block's own street_width_overrides_ft still wins over both.
+STREET_WIDTHS_FT = {"new-orleans": {"Franklin Ave": 128}}
+# Avenues with a median, added to median_avenues of city.json: the far curb line seen on the crop is the median.
+MEDIAN_AVENUES = {"new-orleans": ["Franklin Ave"]}
+# A crossing of osm.json that is one node while the two street lines meet at 2 or more nodes is computed as the mean
+# of every node where the lines meet (BRIEF.md section 3, `crossings`: "the mean of the nodes where the two streets meet").
+
+# --- approved deviation 15: tracing without corners (Williams)
+STREET_LENGTH_TOLERANCE = 0.10      # a chosen block length must be within 10% of the length expected from the crossings
+
 # --- step 7, assembly
 OUTLINE_MAX_BLOCK_FRAC = 0.25
 OUTLINE_MIN_SOLIDITY = 0.5
