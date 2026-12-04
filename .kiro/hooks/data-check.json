@@ -10,7 +10,7 @@
                 "command": "node .kiro/hooks/scripts/run-on-change.mjs data-check --watch data,pipeline --timeout 160 -- npm run check:data"
             },
             "timeout": 180,
-            "enabled": false
+            "enabled": true
         }
     ]
 }

@@ -10,7 +10,7 @@
                 "command": "node .kiro/hooks/scripts/run-on-change.mjs pipeline-tests --watch pipeline --timeout 160 -- npm run test:py"
             },
             "timeout": 180,
-            "enabled": false
+            "enabled": true
         }
     ]
 }
