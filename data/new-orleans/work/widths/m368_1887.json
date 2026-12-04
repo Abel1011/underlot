@@ -17,10 +17,10 @@
     },
     "x1": {
       "street": "Franklin Ave",
-      "typical_ft": 60.0,
-      "edge_px": 1668.5,
+      "typical_ft": 128.0,
+      "edge_px": 1463.4,
       "facing_px": null,
-      "center_px": 1849.5,
+      "center_px": 1849.6,
       "measured_ft": null,
       "labeled_ft": null,
       "labeled_from": null,

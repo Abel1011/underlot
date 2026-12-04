@@ -1120,21 +1120,21 @@
     "m395_1893": [
       {
         "index": 0,
-        "outline": "m395-1893-13",
+        "outline": "m395-1893-14",
         "label": "Stables (X-crossed, F1./G1.)",
         "use": "Stable",
         "risk": null
       },
       {
         "index": 1,
-        "outline": "m395-1893-13",
+        "outline": "m395-1893-14",
         "label": "Stables (long X-crossed range)",
         "use": "Stable",
         "risk": null
       },
       {
         "index": 2,
-        "outline": "m395-1893-17",
+        "outline": "m395-1893-18",
         "label": "Dray 395 (long X-crossed shed)",
         "use": "Carriage house",
         "risk": null
@@ -1149,14 +1149,14 @@
       },
       {
         "index": 4,
-        "outline": "m395-1893-23",
+        "outline": "m395-1893-24",
         "label": "(X-crossed)",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 5,
-        "outline": "m395-1893-16",
+        "outline": "m395-1893-17",
         "label": "(X-crossed)",
         "use": "Unlabeled annex",
         "risk": null
@@ -1171,7 +1171,7 @@
       },
       {
         "index": 7,
-        "outline": "m395-1893-02",
+        "outline": "m395-1893-03",
         "label": "53",
         "use": "Dwelling",
         "risk": null
@@ -1268,7 +1268,6 @@
       {
         "index": 8,
         "outline": null,
-        "neighbor": true,
         "label": "2516 2518 D. D.",
         "use": "Dwelling",
         "risk": null
@@ -2963,63 +2962,63 @@
     "m368_1887": [
       {
         "index": 0,
-        "outline": "m368-1887-03",
+        "outline": "m368-1887-01",
         "label": "626",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 1,
-        "outline": "m368-1887-08",
+        "outline": "m368-1887-06",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 2,
-        "outline": "m368-1887-05",
+        "outline": "m368-1887-03",
         "label": "628",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 3,
-        "outline": "m368-1887-09",
+        "outline": "m368-1887-07",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 4,
-        "outline": "m368-1887-06",
+        "outline": "m368-1887-04",
         "label": "630",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 5,
-        "outline": "m368-1887-12",
+        "outline": "m368-1887-10",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 6,
-        "outline": "m368-1887-07",
+        "outline": "m368-1887-05",
         "label": "632",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 7,
-        "outline": "m368-1887-14",
+        "outline": "m368-1887-12",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 8,
-        "outline": "m368-1887-04",
+        "outline": "m368-1887-02",
         "label": "634",
         "use": "Unlabeled annex",
         "risk": null
@@ -3034,84 +3033,84 @@
       },
       {
         "index": 10,
-        "outline": "m368-1887-02",
+        "outline": null,
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "m368-1887-23",
+        "outline": "m368-1887-18",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "m368-1887-31",
+        "outline": "m368-1887-24",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "m368-1887-34",
+        "outline": "m368-1887-26",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "m368-1887-34",
+        "outline": "m368-1887-26",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 15,
-        "outline": "m368-1887-35",
+        "outline": "m368-1887-27",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 16,
-        "outline": "m368-1887-40",
+        "outline": "m368-1887-32",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 17,
-        "outline": "m368-1887-45",
+        "outline": "m368-1887-37",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 18,
-        "outline": "m368-1887-52",
+        "outline": "m368-1887-44",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 19,
-        "outline": "m368-1887-63",
+        "outline": "m368-1887-55",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 20,
-        "outline": "m368-1887-63",
+        "outline": "m368-1887-55",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 21,
-        "outline": "m368-1887-61",
+        "outline": "m368-1887-53",
         "label": "623",
         "use": "Unlabeled annex",
         "risk": null
@@ -3169,6 +3168,7 @@
       {
         "index": 5,
         "outline": null,
+        "neighbor": true,
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
@@ -3183,84 +3183,85 @@
       },
       {
         "index": 7,
-        "outline": "m368-1896-12",
+        "outline": null,
         "label": "1036 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 8,
-        "outline": "m368-1896-20",
+        "outline": null,
         "label": "1032 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 9,
-        "outline": "m368-1896-21",
+        "outline": "m368-1896-19",
         "label": "1031/1029 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 10,
-        "outline": "m368-1896-30",
+        "outline": "m368-1896-27",
         "label": "D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "m368-1896-33",
+        "outline": "m368-1896-30",
         "label": "1023 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "m368-1896-40",
+        "outline": "m368-1896-39",
         "label": "1021/1019 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "m368-1896-42",
+        "outline": "m368-1896-44",
         "label": "1015 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "m368-1896-47",
+        "outline": "m368-1896-49",
         "label": "1011 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 15,
-        "outline": "m368-1896-57",
+        "outline": "m368-1896-60",
         "label": "2542 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 16,
-        "outline": "m368-1896-57",
+        "outline": "m368-1896-60",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 17,
-        "outline": "m368-1896-55",
+        "outline": "m368-1896-58",
         "label": "2551 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 18,
-        "outline": "m368-1896-56",
+        "outline": null,
+        "neighbor": true,
         "label": "2559-63 D.",
         "use": "Dwelling",
         "risk": null
@@ -3283,14 +3284,14 @@
       },
       {
         "index": 2,
-        "outline": "m368-1908-01",
+        "outline": "m368-1908-02",
         "label": "2504 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 3,
-        "outline": "m368-1908-02",
+        "outline": "m368-1908-03",
         "label": "2506 D",
         "use": "Dwelling",
         "risk": null
@@ -3325,7 +3326,7 @@
       },
       {
         "index": 8,
-        "outline": "m368-1908-03",
+        "outline": "m368-1908-01",
         "label": "2518 D",
         "use": "Dwelling",
         "risk": null
@@ -3333,6 +3334,7 @@
       {
         "index": 9,
         "outline": null,
+        "neighbor": true,
         "label": "S (1038-1040)",
         "use": "Store",
         "risk": null
@@ -3340,104 +3342,106 @@
       {
         "index": 10,
         "outline": null,
+        "neighbor": true,
         "label": "D (1036)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "m368-1908-13",
+        "outline": null,
         "label": "2 (unlabeled)",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "m368-1908-14",
+        "outline": "m368-1908-13",
         "label": "1033",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "m368-1908-22",
+        "outline": "m368-1908-20",
         "label": "1031 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "m368-1908-28",
+        "outline": "m368-1908-24",
         "label": "1029 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 15,
-        "outline": "m368-1908-34",
+        "outline": "m368-1908-30",
         "label": "1027 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 16,
-        "outline": "m368-1908-38",
+        "outline": "m368-1908-34",
         "label": "1023 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 17,
-        "outline": "m368-1908-46",
+        "outline": "m368-1908-43",
         "label": "1021 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 18,
-        "outline": "m368-1908-49",
+        "outline": "m368-1908-47",
         "label": "1019 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 19,
-        "outline": "m368-1908-52",
+        "outline": "m368-1908-50",
         "label": "1015 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 20,
-        "outline": "m368-1908-58",
+        "outline": "m368-1908-56",
         "label": "1011 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 21,
-        "outline": "m368-1908-73",
+        "outline": "m368-1908-71",
         "label": "1005 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 22,
-        "outline": "m368-1908-77",
+        "outline": "m368-1908-75",
         "label": "1001 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 23,
-        "outline": "m368-1908-69",
+        "outline": "m368-1908-67",
         "label": "D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 24,
-        "outline": "m368-1908-72",
+        "outline": null,
+        "neighbor": true,
         "label": "D (2557)",
         "use": "Dwelling",
         "risk": null
@@ -3493,7 +3497,7 @@
       },
       {
         "index": 1,
-        "outline": "m368-1951-05",
+        "outline": "m368-1951-04",
         "label": "D",
         "use": "Dwelling",
         "risk": null
@@ -3507,14 +3511,14 @@
       },
       {
         "index": 3,
-        "outline": "m368-1951-09",
+        "outline": "m368-1951-08",
         "label": "D D",
         "use": "Double dwelling",
         "risk": null
       },
       {
         "index": 4,
-        "outline": "m368-1951-06",
+        "outline": "m368-1951-05",
         "label": "PRINTG · CONC. FL. 1ST · A",
         "use": "Print shop (with garage)",
         "risk": null
@@ -3522,13 +3526,15 @@
       {
         "index": 5,
         "outline": null,
+        "neighbor": true,
         "label": "S",
         "use": "Store",
         "risk": null
       },
       {
         "index": 6,
-        "outline": "m368-1951-11",
+        "outline": null,
+        "neighbor": true,
         "label": "D",
         "use": "Dwelling",
         "risk": null
@@ -3544,6 +3550,7 @@
       {
         "index": 8,
         "outline": null,
+        "neighbor": true,
         "label": "D",
         "use": "Dwelling",
         "risk": null
@@ -3551,132 +3558,139 @@
       {
         "index": 9,
         "outline": null,
+        "neighbor": true,
         "label": "D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 10,
-        "outline": "m368-1951-28",
+        "outline": null,
+        "neighbor": true,
         "label": "D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "m368-1951-35",
+        "outline": null,
+        "neighbor": true,
         "label": "D D",
         "use": "Double dwelling",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "m368-1951-35",
+        "outline": null,
+        "neighbor": true,
         "label": "A",
         "use": "Private garage",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "m368-1951-43",
+        "outline": null,
+        "neighbor": true,
         "label": "D D",
         "use": "Double dwelling",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "m368-1951-48",
+        "outline": null,
+        "neighbor": true,
         "label": "D D",
         "use": "Double dwelling",
         "risk": null
       },
       {
         "index": 15,
-        "outline": "m368-1951-19",
+        "outline": "m368-1951-16",
         "label": "D D",
         "use": "Double dwelling",
         "risk": null
       },
       {
         "index": 16,
-        "outline": "m368-1951-27",
+        "outline": "m368-1951-24",
         "label": "D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 17,
-        "outline": "m368-1951-29",
+        "outline": "m368-1951-25",
         "label": "D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 18,
-        "outline": "m368-1951-32",
+        "outline": "m368-1951-28",
         "label": "A",
         "use": "Private garage",
         "risk": null
       },
       {
         "index": 19,
-        "outline": "m368-1951-36",
+        "outline": "m368-1951-32",
         "label": "D D",
         "use": "Double dwelling",
         "risk": null
       },
       {
         "index": 20,
-        "outline": "m368-1951-40",
+        "outline": "m368-1951-36",
         "label": "D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 21,
-        "outline": "m368-1951-45",
+        "outline": "m368-1951-41",
         "label": "D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 22,
-        "outline": "m368-1951-52",
+        "outline": "m368-1951-48",
         "label": "D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 23,
-        "outline": "m368-1951-56",
+        "outline": "m368-1951-52",
         "label": "D D",
         "use": "Dwellings",
         "risk": null
       },
       {
         "index": 24,
-        "outline": "m368-1951-55",
+        "outline": "m368-1951-51",
         "label": "S",
         "use": "Store",
         "risk": null
       },
       {
         "index": 25,
-        "outline": "m368-1951-54",
+        "outline": "m368-1951-50",
         "label": "D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 26,
-        "outline": "m368-1951-53",
+        "outline": null,
+        "neighbor": true,
         "label": "D D",
         "use": "Double dwelling",
         "risk": null
       },
       {
         "index": 27,
-        "outline": "m368-1951-30",
+        "outline": "m368-1951-26",
         "label": "A",
         "use": "Private garage",
         "risk": null
@@ -8295,14 +8309,14 @@
     "c07n_1893": [
       {
         "index": 0,
-        "outline": "c07n-1893-04",
+        "outline": null,
         "label": "U.",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 1,
-        "outline": "c07n-1893-07",
+        "outline": "c07n-1893-06",
         "label": "V.",
         "use": "Dwelling?",
         "risk": null
@@ -8316,21 +8330,21 @@
       },
       {
         "index": 3,
-        "outline": "c07n-1893-09",
+        "outline": "c07n-1893-08",
         "label": "222",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 4,
-        "outline": "c07n-1893-05",
+        "outline": "c07n-1893-04",
         "label": "224",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 5,
-        "outline": "c07n-1893-06",
+        "outline": "c07n-1893-05",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
@@ -8365,42 +8379,42 @@
       },
       {
         "index": 10,
-        "outline": "c07n-1893-24",
+        "outline": null,
         "label": "D (157)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "c07n-1893-32",
+        "outline": "c07n-1893-28",
         "label": "149",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "c07n-1893-46",
+        "outline": null,
         "label": "Y1.",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "c07n-1893-59",
+        "outline": null,
         "label": "X1.",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "c07n-1893-54",
+        "outline": "c07n-1893-48",
         "label": "M1.",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 15,
-        "outline": "c07n-1893-48",
+        "outline": "c07n-1893-42",
         "label": "N1.",
         "use": "Dwelling?",
         "risk": null
@@ -8414,84 +8428,84 @@
       },
       {
         "index": 17,
-        "outline": "c07n-1893-50",
+        "outline": "c07n-1893-44",
         "label": "Bake 1 Ho.",
         "use": "Bakery",
         "risk": null
       },
       {
         "index": 18,
-        "outline": "c07n-1893-39",
+        "outline": "c07n-1893-34",
         "label": "2",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 19,
-        "outline": "c07n-1893-40",
+        "outline": "c07n-1893-35",
         "label": "B2.",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 20,
-        "outline": "c07n-1893-45",
+        "outline": "c07n-1893-40",
         "label": "A2.",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 21,
-        "outline": "c07n-1893-67",
+        "outline": null,
         "label": "S. L1.",
         "use": "Store",
         "risk": null
       },
       {
         "index": 22,
-        "outline": "c07n-1893-68",
+        "outline": "c07n-1893-59",
         "label": "643",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 23,
-        "outline": "c07n-1893-65",
+        "outline": "c07n-1893-57",
         "label": "645",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 24,
-        "outline": "c07n-1893-69",
+        "outline": "c07n-1893-60",
         "label": "649 S.",
         "use": "Store",
         "risk": null
       },
       {
         "index": 25,
-        "outline": "c07n-1893-66",
+        "outline": "c07n-1893-58",
         "label": "651 OLD & VAC.",
         "use": "Vacant and old",
         "risk": null
       },
       {
         "index": 26,
-        "outline": "c07n-1893-63",
+        "outline": "c07n-1893-56",
         "label": "653",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 27,
-        "outline": "c07n-1893-70",
+        "outline": "c07n-1893-61",
         "label": "655",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 28,
-        "outline": "c07n-1893-71",
+        "outline": "c07n-1893-62",
         "label": "657",
         "use": "Dwelling?",
         "risk": null
@@ -8500,21 +8514,21 @@
     "c07n_1896": [
       {
         "index": 0,
-        "outline": "c07n-1896-04",
+        "outline": null,
         "label": "2600-02 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 1,
-        "outline": "c07n-1896-01",
+        "outline": null,
         "label": "2604-06 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 2,
-        "outline": "c07n-1896-11",
+        "outline": null,
         "label": "2",
         "use": "Unlabeled annex",
         "risk": null
@@ -8528,28 +8542,28 @@
       },
       {
         "index": 4,
-        "outline": "c07n-1896-08",
+        "outline": "c07n-1896-07",
         "label": "2618 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 5,
-        "outline": "c07n-1896-05",
+        "outline": "c07n-1896-04",
         "label": "2622 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 6,
-        "outline": "c07n-1896-06",
+        "outline": "c07n-1896-05",
         "label": "2624 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 7,
-        "outline": "c07n-1896-07",
+        "outline": "c07n-1896-06",
         "label": "2626-28 D.",
         "use": "Dwelling",
         "risk": null
@@ -8570,168 +8584,173 @@
       },
       {
         "index": 10,
-        "outline": "c07n-1896-18",
+        "outline": "c07n-1896-17",
         "label": "1126 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "c07n-1896-26",
+        "outline": null,
         "label": "1119 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "c07n-1896-34",
+        "outline": null,
         "label": "1115 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "c07n-1896-46",
+        "outline": null,
+        "neighbor": true,
         "label": "1111 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "c07n-1896-46",
+        "outline": null,
+        "neighbor": true,
         "label": "1109 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 15,
-        "outline": "c07n-1896-56",
+        "outline": null,
+        "neighbor": true,
         "label": "1107 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 16,
-        "outline": "c07n-1896-56",
+        "outline": null,
+        "neighbor": true,
         "label": "1105 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 17,
-        "outline": "c07n-1896-53",
+        "outline": "c07n-1896-46",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 18,
-        "outline": "c07n-1896-48",
+        "outline": "c07n-1896-41",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 19,
-        "outline": "c07n-1896-44",
+        "outline": "c07n-1896-38",
         "label": "OVEN",
         "use": "Bakery oven",
         "risk": null
       },
       {
         "index": 20,
-        "outline": "c07n-1896-54",
+        "outline": "c07n-1896-47",
         "label": "BAKE HO.",
         "use": "Bakery",
         "risk": null
       },
       {
         "index": 21,
-        "outline": "c07n-1896-40",
+        "outline": "c07n-1896-35",
         "label": "2",
         "use": "Dwelling?",
         "risk": null
       },
       {
         "index": 22,
-        "outline": "c07n-1896-40",
+        "outline": "c07n-1896-35",
         "label": "1114 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 23,
-        "outline": "c07n-1896-45",
+        "outline": "c07n-1896-39",
         "label": "1112 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 24,
-        "outline": "c07n-1896-61",
+        "outline": null,
+        "neighbor": true,
         "label": "2601 S.",
         "use": "Store",
         "risk": null
       },
       {
         "index": 25,
-        "outline": "c07n-1896-68",
+        "outline": "c07n-1896-58",
         "label": "2605 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 26,
-        "outline": "c07n-1896-63",
+        "outline": "c07n-1896-53",
         "label": "2671? D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 27,
-        "outline": "c07n-1896-64",
+        "outline": "c07n-1896-54",
         "label": "2617 S.",
         "use": "Store",
         "risk": null
       },
       {
         "index": 28,
-        "outline": "c07n-1896-64",
+        "outline": "c07n-1896-54",
         "label": "2619 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 29,
-        "outline": "c07n-1896-65",
+        "outline": "c07n-1896-55",
         "label": "2621 D. OLD & VAC.",
         "use": "Old and vacant dwelling",
         "risk": null
       },
       {
         "index": 30,
-        "outline": "c07n-1896-60",
+        "outline": "c07n-1896-52",
         "label": "2625 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 31,
-        "outline": "c07n-1896-66",
+        "outline": "c07n-1896-56",
         "label": "2627-29 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 32,
-        "outline": "c07n-1896-67",
+        "outline": "c07n-1896-57",
         "label": "2631-33 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 33,
-        "outline": "c07n-1896-67",
+        "outline": "c07n-1896-57",
         "label": "S.",
         "use": "Store",
         "risk": null
@@ -8740,14 +8759,14 @@
     "c07n_1908": [
       {
         "index": 0,
-        "outline": "c07n-1908-05",
+        "outline": null,
         "label": "2600 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 1,
-        "outline": "c07n-1908-06",
+        "outline": null,
         "label": "2602 D",
         "use": "Dwelling",
         "risk": null
@@ -8768,7 +8787,7 @@
       },
       {
         "index": 4,
-        "outline": "c07n-1908-17",
+        "outline": "c07n-1908-15",
         "label": "2 (parte trasera de 2604-2606)",
         "use": "Unlabeled annex",
         "risk": null
@@ -8789,189 +8808,190 @@
       },
       {
         "index": 7,
-        "outline": "c07n-1908-13",
+        "outline": "c07n-1908-11",
         "label": "2618 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 8,
-        "outline": "c07n-1908-14",
+        "outline": "c07n-1908-12",
         "label": "2622 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 9,
-        "outline": "c07n-1908-07",
+        "outline": "c07n-1908-05",
         "label": "2624 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 10,
-        "outline": "c07n-1908-08",
+        "outline": "c07n-1908-06",
         "label": "2626 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "c07n-1908-09",
+        "outline": "c07n-1908-07",
         "label": "2628 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "c07n-1908-10",
+        "outline": "c07n-1908-08",
         "label": "2630 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "c07n-1908-15",
+        "outline": "c07n-1908-13",
         "label": "2632 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "c07n-1908-16",
+        "outline": "c07n-1908-14",
         "label": "2634 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 15,
-        "outline": "c07n-1908-36",
+        "outline": null,
         "label": "1119 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 16,
-        "outline": "c07n-1908-49",
+        "outline": null,
         "label": "1115 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 17,
-        "outline": "c07n-1908-53",
+        "outline": null,
         "label": "1113 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 18,
-        "outline": "c07n-1908-65",
+        "outline": null,
         "label": "1111-1109 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 19,
-        "outline": "c07n-1908-73",
+        "outline": null,
         "label": "1107 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 20,
-        "outline": "c07n-1908-79",
+        "outline": null,
         "label": "1105 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 21,
-        "outline": "c07n-1908-89",
+        "outline": null,
         "label": "1103 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 22,
-        "outline": "c07n-1908-89",
+        "outline": null,
+        "neighbor": true,
         "label": "1701 S (2601)",
         "use": "Store",
         "risk": null
       },
       {
         "index": 23,
-        "outline": "c07n-1908-86",
+        "outline": "c07n-1908-75",
         "label": "2611 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 24,
-        "outline": "c07n-1908-90",
+        "outline": "c07n-1908-79",
         "label": "2617 S. & D.",
         "use": "Store and dwelling",
         "risk": null
       },
       {
         "index": 25,
-        "outline": "c07n-1908-82",
+        "outline": "c07n-1908-71",
         "label": "Chine' Laundry 2625",
         "use": "Chinese laundry",
         "risk": null
       },
       {
         "index": 26,
-        "outline": "c07n-1908-83",
+        "outline": "c07n-1908-72",
         "label": "2627 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 27,
-        "outline": "c07n-1908-87",
+        "outline": "c07n-1908-76",
         "label": "2629 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 28,
-        "outline": "c07n-1908-84",
+        "outline": "c07n-1908-73",
         "label": "2631 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 29,
-        "outline": "c07n-1908-88",
+        "outline": "c07n-1908-77",
         "label": "2633 S. & D.",
         "use": "Store and dwelling",
         "risk": null
       },
       {
         "index": 30,
-        "outline": "c07n-1908-61",
+        "outline": "c07n-1908-54",
         "label": "OVEN",
         "use": "Oven (annex)",
         "risk": null
       },
       {
         "index": 31,
-        "outline": "c07n-1908-54",
+        "outline": "c07n-1908-47",
         "label": "1114 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 32,
-        "outline": "c07n-1908-54",
+        "outline": "c07n-1908-47",
         "label": "2",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 33,
-        "outline": "c07n-1908-64",
+        "outline": "c07n-1908-57",
         "label": "1112 D",
         "use": "Dwelling",
         "risk": null
@@ -8988,21 +9008,21 @@
       },
       {
         "index": 1,
-        "outline": "c07n-1951-04",
+        "outline": null,
         "label": "2602 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 2,
-        "outline": "c07n-1951-06",
+        "outline": null,
         "label": "2604 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 3,
-        "outline": "c07n-1951-06",
+        "outline": null,
         "label": "2606-08 D",
         "use": "Dwelling",
         "risk": null
@@ -9023,63 +9043,63 @@
       },
       {
         "index": 6,
-        "outline": "c07n-1951-05",
+        "outline": "c07n-1951-04",
         "label": "A",
         "use": "Private garage",
         "risk": null
       },
       {
         "index": 7,
-        "outline": "c07n-1951-07",
+        "outline": "c07n-1951-05",
         "label": "2618 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 8,
-        "outline": "c07n-1951-10",
+        "outline": "c07n-1951-07",
         "label": "2622 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 9,
-        "outline": "c07n-1951-11",
+        "outline": "c07n-1951-08",
         "label": "2624 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 10,
-        "outline": "c07n-1951-11",
+        "outline": "c07n-1951-08",
         "label": "2626 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "c07n-1951-12",
+        "outline": "c07n-1951-09",
         "label": "2628 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "c07n-1951-12",
+        "outline": "c07n-1951-09",
         "label": "2630 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "c07n-1951-08",
+        "outline": "c07n-1951-06",
         "label": "2632 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "c07n-1951-08",
+        "outline": "c07n-1951-06",
         "label": "2634 D",
         "use": "Dwelling",
         "risk": null
@@ -9087,6 +9107,7 @@
       {
         "index": 15,
         "outline": null,
+        "neighbor": false,
         "label": "AUTO REP. & PAINT'G CONC. FL.",
         "use": "Auto repair and painting",
         "risk": "auto_repair"
@@ -9101,20 +9122,21 @@
       {
         "index": 17,
         "outline": null,
+        "neighbor": true,
         "label": "D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 18,
-        "outline": "c07n-1951-25",
+        "outline": null,
         "label": "A",
         "use": "Private garage",
         "risk": null
       },
       {
         "index": 19,
-        "outline": "c07n-1951-31",
+        "outline": "c07n-1951-23",
         "label": "FLOUR W. HO.",
         "use": "Flour warehouse",
         "risk": null
@@ -9122,6 +9144,7 @@
       {
         "index": 20,
         "outline": null,
+        "neighbor": true,
         "label": "1115 D",
         "use": "Dwelling",
         "risk": null
@@ -9129,20 +9152,21 @@
       {
         "index": 21,
         "outline": null,
+        "neighbor": true,
         "label": "1113 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 22,
-        "outline": "c07n-1951-31",
+        "outline": "c07n-1951-23",
         "label": "FLOUR W. HO.",
         "use": "Flour warehouse",
         "risk": null
       },
       {
         "index": 23,
-        "outline": "c07n-1951-32",
+        "outline": "c07n-1951-24",
         "label": "A",
         "use": "Private garage",
         "risk": null
@@ -9150,6 +9174,7 @@
       {
         "index": 24,
         "outline": null,
+        "neighbor": true,
         "label": "TIN SHOP",
         "use": "Tinsmith shop",
         "risk": null
@@ -9157,34 +9182,35 @@
       {
         "index": 25,
         "outline": null,
+        "neighbor": true,
         "label": "1109 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 26,
-        "outline": "c07n-1951-46",
+        "outline": null,
         "label": "C.B. S",
         "use": "Store / bakery (C.B.)",
         "risk": null
       },
       {
         "index": 27,
-        "outline": "c07n-1951-41",
+        "outline": "c07n-1951-32",
         "label": "3 BA. BAKE OVENS",
         "use": "Bakery ovens",
         "risk": null
       },
       {
         "index": 28,
-        "outline": "c07n-1951-48",
+        "outline": "c07n-1951-35",
         "label": "BAKE HO. CONC. FL. TILE",
         "use": "Bakery",
         "risk": null
       },
       {
         "index": 29,
-        "outline": "c07n-1951-41",
+        "outline": "c07n-1951-32",
         "label": "2 21'",
         "use": "Unlabeled annex",
         "risk": null
@@ -9192,48 +9218,49 @@
       {
         "index": 30,
         "outline": null,
+        "neighbor": true,
         "label": "1107 S",
         "use": "Store",
         "risk": null
       },
       {
         "index": 31,
-        "outline": "c07n-1951-35",
+        "outline": "c07n-1951-27",
         "label": "(O.U.) 2",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 32,
-        "outline": "c07n-1951-35",
+        "outline": "c07n-1951-27",
         "label": "1114 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 33,
-        "outline": "c07n-1951-40",
+        "outline": "c07n-1951-31",
         "label": "1112 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 34,
-        "outline": "c07n-1951-50",
+        "outline": "c07n-1951-37",
         "label": "1110 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 35,
-        "outline": "c07n-1951-50",
+        "outline": "c07n-1951-37",
         "label": "1108 D",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 36,
-        "outline": "c07n-1951-49",
+        "outline": "c07n-1951-36",
         "label": "A IN B / D",
         "use": "Private garage in building / dwelling",
         "risk": null
@@ -9241,6 +9268,7 @@
       {
         "index": 37,
         "outline": null,
+        "neighbor": true,
         "label": "2 22'",
         "use": "Unlabeled annex",
         "risk": null
@@ -9255,42 +9283,42 @@
       },
       {
         "index": 39,
-        "outline": "c07n-1951-55",
+        "outline": "c07n-1951-39",
         "label": "S 14' (2609-11)",
         "use": "Store",
         "risk": null
       },
       {
         "index": 40,
-        "outline": "c07n-1951-62",
+        "outline": "c07n-1951-44",
         "label": "A (2615)",
         "use": "Private garage",
         "risk": null
       },
       {
         "index": 41,
-        "outline": "c07n-1951-57",
+        "outline": "c07n-1951-41",
         "label": "D (2617-2619)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 42,
-        "outline": "c07n-1951-58",
+        "outline": "c07n-1951-42",
         "label": "D (2627)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 43,
-        "outline": "c07n-1951-58",
+        "outline": "c07n-1951-42",
         "label": "D (2629)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 44,
-        "outline": "c07n-1951-60",
+        "outline": "c07n-1951-43",
         "label": "REST. 2631-2633",
         "use": "Restaurant",
         "risk": null
@@ -22667,35 +22695,36 @@
     "c07s_1887": [
       {
         "index": 0,
-        "outline": "c07s-1887-01",
+        "outline": null,
+        "neighbor": true,
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 1,
-        "outline": "c07s-1887-03",
+        "outline": "c07s-1887-01",
         "label": "642",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 2,
-        "outline": "c07s-1887-05",
+        "outline": "c07s-1887-03",
         "label": "644",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 3,
-        "outline": "c07s-1887-04",
+        "outline": "c07s-1887-02",
         "label": "646",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 4,
-        "outline": "c07s-1887-07",
+        "outline": "c07s-1887-04",
         "label": "648",
         "use": "Unlabeled annex",
         "risk": null
@@ -22710,112 +22739,117 @@
       },
       {
         "index": 6,
-        "outline": "c07s-1887-10",
+        "outline": "c07s-1887-06",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 7,
-        "outline": "c07s-1887-14",
+        "outline": "c07s-1887-10",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 8,
-        "outline": "c07s-1887-16",
+        "outline": "c07s-1887-12",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 9,
-        "outline": "c07s-1887-23",
+        "outline": "c07s-1887-18",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 10,
-        "outline": "c07s-1887-20",
+        "outline": null,
+        "neighbor": true,
         "label": "139",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "c07s-1887-28",
+        "outline": null,
         "label": "137",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "c07s-1887-33",
+        "outline": null,
+        "neighbor": true,
         "label": "135",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "c07s-1887-31",
+        "outline": "c07s-1887-26",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "c07s-1887-17",
+        "outline": "c07s-1887-13",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 15,
-        "outline": "c07s-1887-26",
+        "outline": "c07s-1887-21",
         "label": "136",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 16,
-        "outline": "c07s-1887-27",
+        "outline": "c07s-1887-22",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 17,
-        "outline": "c07s-1887-30",
+        "outline": "c07s-1887-25",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 18,
-        "outline": "c07s-1887-35",
+        "outline": "c07s-1887-30",
         "label": "132",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 19,
-        "outline": "c07s-1887-43",
+        "outline": null,
+        "neighbor": true,
         "label": "131",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 20,
-        "outline": "c07s-1887-49",
+        "outline": null,
+        "neighbor": true,
         "label": "129",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 21,
-        "outline": "c07s-1887-60",
+        "outline": null,
+        "neighbor": true,
         "label": "727",
         "use": "Unlabeled annex",
         "risk": null
@@ -22823,14 +22857,13 @@
       {
         "index": 22,
         "outline": null,
-        "neighbor": true,
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 23,
-        "outline": "c07s-1887-59",
+        "outline": "c07s-1887-54",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
@@ -22846,7 +22879,6 @@
       {
         "index": 25,
         "outline": null,
-        "neighbor": true,
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
@@ -22861,7 +22893,7 @@
       },
       {
         "index": 27,
-        "outline": "c07s-1887-69",
+        "outline": "c07s-1887-62",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
@@ -22877,7 +22909,6 @@
       {
         "index": 29,
         "outline": null,
-        "neighbor": true,
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
@@ -22891,7 +22922,7 @@
       },
       {
         "index": 31,
-        "outline": "c07s-1887-67",
+        "outline": "c07s-1887-60",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
@@ -22926,21 +22957,21 @@
       },
       {
         "index": 36,
-        "outline": "c07s-1887-47",
+        "outline": "c07s-1887-42",
         "label": "128",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 37,
-        "outline": "c07s-1887-48",
+        "outline": "c07s-1887-43",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 38,
-        "outline": "c07s-1887-56",
+        "outline": "c07s-1887-51",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
@@ -23037,28 +23068,29 @@
       },
       {
         "index": 11,
-        "outline": "c07s-1896-07",
+        "outline": "c07s-1896-06",
         "label": "ENGLISH LUTHERN SCHOOL 16' TO EAVES",
         "use": "School",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "c07s-1896-32",
+        "outline": "c07s-1896-26",
         "label": "ENGLISH LUTH'N CHURCH, BRICK 1ST - 30' TO EAVES",
         "use": "Church",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "c07s-1896-31",
+        "outline": null,
+        "neighbor": true,
         "label": "D (1037)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "c07s-1896-35",
+        "outline": null,
         "label": "D (1035)",
         "use": "Dwelling",
         "risk": null
@@ -23098,6 +23130,7 @@
       {
         "index": 19,
         "outline": null,
+        "neighbor": true,
         "label": "(unlabeled, 1 story)",
         "use": "Unlabeled annex",
         "risk": null
@@ -23112,7 +23145,8 @@
       },
       {
         "index": 21,
-        "outline": "c07s-1896-58",
+        "outline": null,
+        "neighbor": true,
         "label": "2 (unused)",
         "use": "Dwelling",
         "risk": null
@@ -23135,42 +23169,42 @@
       },
       {
         "index": 24,
-        "outline": "c07s-1896-39",
+        "outline": "c07s-1896-31",
         "label": "D (1030)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 25,
-        "outline": "c07s-1896-45",
+        "outline": "c07s-1896-37",
         "label": "D (1028)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 26,
-        "outline": "c07s-1896-55",
+        "outline": "c07s-1896-46",
         "label": "D (1022)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 27,
-        "outline": "c07s-1896-61",
+        "outline": "c07s-1896-52",
         "label": "D (1018)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 28,
-        "outline": "c07s-1896-68",
+        "outline": "c07s-1896-59",
         "label": "D (1016)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 29,
-        "outline": "c07s-1896-74",
+        "outline": "c07s-1896-65",
         "label": "D (1014)",
         "use": "Dwelling",
         "risk": null
@@ -23234,7 +23268,6 @@
       {
         "index": 37,
         "outline": null,
-        "neighbor": true,
         "label": "D (2609)",
         "use": "Dwelling",
         "risk": null
@@ -23242,7 +23275,6 @@
       {
         "index": 38,
         "outline": null,
-        "neighbor": true,
         "label": "D (2613)",
         "use": "Dwelling",
         "risk": null
@@ -23250,7 +23282,6 @@
       {
         "index": 39,
         "outline": null,
-        "neighbor": true,
         "label": "D (2615)",
         "use": "Dwelling",
         "risk": null
@@ -23306,14 +23337,14 @@
       },
       {
         "index": 47,
-        "outline": "c07s-1896-85",
+        "outline": "c07s-1896-76",
         "label": "D 2 (1012)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 48,
-        "outline": "c07s-1896-85",
+        "outline": "c07s-1896-76",
         "label": "D 2 (1010)",
         "use": "Dwelling",
         "risk": null
@@ -23323,48 +23354,50 @@
       {
         "index": 0,
         "outline": null,
+        "neighbor": true,
         "label": "2600 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 1,
-        "outline": "c07s-1908-11",
+        "outline": null,
+        "neighbor": true,
         "label": "2602 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 2,
-        "outline": "c07s-1908-04",
+        "outline": null,
         "label": "2604 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 3,
-        "outline": "c07s-1908-05",
+        "outline": "c07s-1908-04",
         "label": "2606 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 4,
-        "outline": "c07s-1908-06",
+        "outline": "c07s-1908-05",
         "label": "2608 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 5,
-        "outline": "c07s-1908-12",
+        "outline": "c07s-1908-10",
         "label": "2610 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 6,
-        "outline": "c07s-1908-14",
+        "outline": "c07s-1908-12",
         "label": "2614 D.",
         "use": "Dwelling",
         "risk": null
@@ -23378,161 +23411,168 @@
       },
       {
         "index": 8,
-        "outline": "c07s-1908-07",
+        "outline": "c07s-1908-06",
         "label": "2622 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 9,
-        "outline": "c07s-1908-08",
+        "outline": "c07s-1908-07",
         "label": "2624 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 10,
-        "outline": "c07s-1908-09",
+        "outline": "c07s-1908-08",
         "label": "2626 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "c07s-1908-10",
+        "outline": "c07s-1908-09",
         "label": "ST. MATTHEWS SCHOOL. 18' TO EAVES",
         "use": "School",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "c07s-1908-33",
+        "outline": null,
+        "neighbor": true,
         "label": "1039 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "c07s-1908-36",
+        "outline": null,
+        "neighbor": true,
         "label": "1035 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 14,
-        "outline": "c07s-1908-41",
+        "outline": null,
+        "neighbor": true,
         "label": "1033 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 15,
-        "outline": "c07s-1908-44",
+        "outline": null,
+        "neighbor": true,
         "label": "1031 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 16,
-        "outline": "c07s-1908-54",
+        "outline": null,
+        "neighbor": true,
         "label": "1027 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 17,
-        "outline": "c07s-1908-54",
+        "outline": null,
+        "neighbor": true,
         "label": "1025 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 18,
-        "outline": "c07s-1908-59",
+        "outline": null,
+        "neighbor": true,
         "label": "1023 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 19,
-        "outline": "c07s-1908-59",
+        "outline": "c07s-1908-51",
         "label": "(parte trasera de 1023, marca 2)",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 20,
-        "outline": "c07s-1908-35",
+        "outline": "c07s-1908-29",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 21,
-        "outline": "c07s-1908-50",
+        "outline": "c07s-1908-43",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 22,
-        "outline": "c07s-1908-34",
+        "outline": "c07s-1908-28",
         "label": "1st ENGLISH LUTH'N CHURCH. HEAT: STOVE -- LIGHTS. 38' TO EAVES. BRICK 1st",
         "use": "Church",
         "risk": null
       },
       {
         "index": 23,
-        "outline": "c07s-1908-34",
+        "outline": "c07s-1908-28",
         "label": "75'",
         "use": "Church tower (75 feet)",
         "risk": null
       },
       {
         "index": 24,
-        "outline": "c07s-1908-42",
+        "outline": "c07s-1908-36",
         "label": "1028 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 25,
-        "outline": "c07s-1908-52",
+        "outline": "c07s-1908-45",
         "label": "1024 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 26,
-        "outline": "c07s-1908-58",
+        "outline": "c07s-1908-50",
         "label": "1022 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 27,
-        "outline": "c07s-1908-60",
+        "outline": "c07s-1908-52",
         "label": "1018 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 28,
-        "outline": "c07s-1908-64",
+        "outline": "c07s-1908-56",
         "label": "1016 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 29,
-        "outline": "c07s-1908-71",
+        "outline": "c07s-1908-63",
         "label": "1014 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 30,
-        "outline": "c07s-1908-80",
+        "outline": "c07s-1908-72",
         "label": "1012 D.",
         "use": "Dwelling",
         "risk": null
@@ -23546,7 +23586,7 @@
       },
       {
         "index": 32,
-        "outline": "c07s-1908-113",
+        "outline": "c07s-1908-102",
         "label": "OVEN",
         "use": "Bakery oven (Oven)",
         "risk": null
@@ -23561,7 +23601,6 @@
       {
         "index": 34,
         "outline": null,
-        "neighbor": true,
         "label": "2633 D.",
         "use": "Dwelling",
         "risk": null
@@ -23569,7 +23608,6 @@
       {
         "index": 35,
         "outline": null,
-        "neighbor": true,
         "label": "2629 D.",
         "use": "Dwelling",
         "risk": null
@@ -23608,28 +23646,32 @@
       },
       {
         "index": 40,
-        "outline": "c07s-1908-65",
+        "outline": null,
+        "neighbor": true,
         "label": "1019 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 41,
-        "outline": "c07s-1908-70",
+        "outline": null,
+        "neighbor": true,
         "label": "1021 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 42,
-        "outline": "c07s-1908-74",
+        "outline": null,
+        "neighbor": true,
         "label": "1015 S & D.",
         "use": "Store and dwelling",
         "risk": null
       },
       {
         "index": 43,
-        "outline": "c07s-1908-92",
+        "outline": null,
+        "neighbor": true,
         "label": "1011 D.",
         "use": "Dwelling",
         "risk": null
@@ -23702,91 +23744,91 @@
       },
       {
         "index": 1,
-        "outline": "c07s-1951-20",
+        "outline": null,
         "label": "MEZZ. (28')",
         "use": "Unlabeled industrial (continuation of the Furne building, with mezzanine)",
         "risk": null
       },
       {
         "index": 2,
-        "outline": "c07s-1951-10",
+        "outline": null,
         "label": "A.",
         "use": "Private garage",
         "risk": null
       },
       {
         "index": 3,
-        "outline": "c07s-1951-06",
+        "outline": "c07s-1951-05",
         "label": "2608 S.",
         "use": "Store",
         "risk": null
       },
       {
         "index": 4,
-        "outline": "c07s-1951-06",
+        "outline": "c07s-1951-05",
         "label": "D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 5,
-        "outline": "c07s-1951-07",
+        "outline": "c07s-1951-06",
         "label": "2612 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 6,
-        "outline": "c07s-1951-07",
+        "outline": "c07s-1951-06",
         "label": "2612 1/2 REST.",
         "use": "Restaurant",
         "risk": null
       },
       {
         "index": 7,
-        "outline": "c07s-1951-05",
+        "outline": "c07s-1951-04",
         "label": "2614 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 8,
-        "outline": "c07s-1951-12",
+        "outline": "c07s-1951-10",
         "label": "2620-22 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 9,
-        "outline": "c07s-1951-12",
+        "outline": "c07s-1951-10",
         "label": "SUNDAY SCHOOL R'MS",
         "use": "Sunday school (classrooms)",
         "risk": null
       },
       {
         "index": 10,
-        "outline": "c07s-1951-08",
+        "outline": "c07s-1951-07",
         "label": "2624-26 SUNDAY SCHOOL (O.U.)",
         "use": "Sunday school",
         "risk": null
       },
       {
         "index": 11,
-        "outline": "c07s-1951-18",
+        "outline": "c07s-1951-16",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 12,
-        "outline": "c07s-1951-14",
+        "outline": "c07s-1951-12",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 13,
-        "outline": "c07s-1951-15",
+        "outline": "c07s-1951-13",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
@@ -23802,13 +23844,14 @@
       {
         "index": 15,
         "outline": null,
+        "neighbor": true,
         "label": "1035 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 16,
-        "outline": "c07s-1951-25",
+        "outline": "c07s-1951-23",
         "label": "A",
         "use": "Private garage",
         "risk": null
@@ -23822,56 +23865,56 @@
       },
       {
         "index": 18,
-        "outline": "c07s-1951-23",
+        "outline": "c07s-1951-21",
         "label": "FIRST ENGLISH EVANG'L LUTH'N CHURCH BR. 1ST HEAT: GAS TOWER 48",
         "use": "Church",
         "risk": null
       },
       {
         "index": 19,
-        "outline": "c07s-1951-26",
+        "outline": "c07s-1951-24",
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 20,
-        "outline": "c07s-1951-28",
+        "outline": "c07s-1951-27",
         "label": "1028 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 21,
-        "outline": "c07s-1951-28",
+        "outline": "c07s-1951-27",
         "label": "(O.U.)",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 22,
-        "outline": "c07s-1951-36",
+        "outline": "c07s-1951-32",
         "label": "1024 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 23,
-        "outline": "c07s-1951-40",
+        "outline": "c07s-1951-35",
         "label": "1022 D. (O.U.)",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 24,
-        "outline": "c07s-1951-45",
+        "outline": "c07s-1951-40",
         "label": "1018-1020 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 25,
-        "outline": "c07s-1951-45",
+        "outline": "c07s-1951-40",
         "label": "D.",
         "use": "Dwelling",
         "risk": null
@@ -23879,6 +23922,7 @@
       {
         "index": 26,
         "outline": null,
+        "neighbor": true,
         "label": "1033 D.",
         "use": "Dwelling",
         "risk": null
@@ -23886,27 +23930,30 @@
       {
         "index": 27,
         "outline": null,
+        "neighbor": true,
         "label": "1031 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 28,
-        "outline": "c07s-1951-32",
+        "outline": null,
+        "neighbor": true,
         "label": "FURNE REP. / IR. PAINT SPRAY BOOTH",
         "use": "Furniture repair shop with paint booth",
         "risk": null
       },
       {
         "index": 29,
-        "outline": "c07s-1951-38",
+        "outline": null,
+        "neighbor": true,
         "label": "1027 STGE.",
         "use": "Warehouse (storage)",
         "risk": null
       },
       {
         "index": 30,
-        "outline": "c07s-1951-35",
+        "outline": "c07s-1951-31",
         "label": "FURNE W. HO.",
         "use": "Furniture warehouse",
         "risk": null
@@ -23921,28 +23968,31 @@
       },
       {
         "index": 32,
-        "outline": "c07s-1951-44",
+        "outline": "c07s-1951-39",
         "label": "D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 33,
-        "outline": "c07s-1951-47",
+        "outline": null,
+        "neighbor": true,
         "label": "1021 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 34,
-        "outline": "c07s-1951-47",
+        "outline": null,
+        "neighbor": true,
         "label": "1019 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 35,
-        "outline": "c07s-1951-55",
+        "outline": null,
+        "neighbor": true,
         "label": "1015 D.",
         "use": "Dwelling",
         "risk": null
@@ -23973,7 +24023,8 @@
       },
       {
         "index": 39,
-        "outline": "c07s-1951-62",
+        "outline": null,
+        "neighbor": true,
         "label": "",
         "use": "Unlabeled annex",
         "risk": null
@@ -24061,7 +24112,6 @@
       {
         "index": 50,
         "outline": null,
-        "neighbor": true,
         "label": "2625 D.",
         "use": "Dwelling",
         "risk": null
@@ -24069,7 +24119,6 @@
       {
         "index": 51,
         "outline": null,
-        "neighbor": true,
         "label": "2629 D.",
         "use": "Dwelling",
         "risk": null
@@ -24090,42 +24139,42 @@
       },
       {
         "index": 54,
-        "outline": "c07s-1951-52",
+        "outline": "c07s-1951-47",
         "label": "1014 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 55,
-        "outline": "c07s-1951-53",
+        "outline": "c07s-1951-48",
         "label": "(O.U.)",
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 56,
-        "outline": "c07s-1951-59",
+        "outline": "c07s-1951-55",
         "label": "1012 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 57,
-        "outline": "c07s-1951-59",
+        "outline": "c07s-1951-55",
         "label": "1010 D.",
         "use": "Dwelling",
         "risk": null
       },
       {
         "index": 58,
-        "outline": "c07s-1951-61",
+        "outline": "c07s-1951-57",
         "label": "A",
         "use": "Private garage",
         "risk": null
       },
       {
         "index": 59,
-        "outline": "c07s-1951-77",
+        "outline": "c07s-1951-70",
         "label": "(O.U.)",
         "use": "Unlabeled annex",
         "risk": null

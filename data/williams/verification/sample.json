@@ -51,6 +51,22 @@
       "reviewed_by": "Claude Opus"
     },
     {
+      "kind": "building",
+      "id": "m5-1948-12",
+      "block": "m5",
+      "year": 1948,
+      "label": "AUTO SALES & SERVICE",
+      "use": "Auto repair",
+      "crop": "verification/crops/m5-1948-12.jpg",
+      "risk": {
+        "type": "auto_repair",
+        "name": "Auto repair",
+        "detail": "Auto repair shop or garage: oils, solvents and metals"
+      },
+      "read_by": "Claude Haiku",
+      "reviewed_by": "Claude Opus"
+    },
+    {
       "kind": "point",
       "id": "m5-1948-pt01",
       "block": "m5",
@@ -71,25 +87,9 @@
       "id": "m5-1948-pt02",
       "block": "m5",
       "year": 1948,
-      "label": "AUTO SALES & SERVICE",
-      "use": "Auto repair (no color outline: open area)",
-      "crop": "verification/crops/m5-1948-pt02.jpg",
-      "risk": {
-        "type": "auto_repair",
-        "name": "Auto repair",
-        "detail": "Auto repair shop or garage: oils, solvents and metals"
-      },
-      "read_by": "Claude Haiku",
-      "reviewed_by": "Claude Opus"
-    },
-    {
-      "kind": "point",
-      "id": "m5-1948-pt03",
-      "block": "m5",
-      "year": 1948,
       "label": "GAS & OIL",
       "use": "Filling station (no color outline: open area)",
-      "crop": "verification/crops/m5-1948-pt03.jpg",
+      "crop": "verification/crops/m5-1948-pt02.jpg",
       "risk": {
         "type": "gas_station",
         "name": "Gas station",
@@ -134,6 +134,19 @@
   "random": [
     {
       "kind": "building",
+      "id": "m5-1910-11",
+      "block": "m5",
+      "year": 1910,
+      "label": "G.F.G. | Teleg. Off. | Stge.",
+      "use": "? + Telegraph office + Storehouse",
+      "material": "brick",
+      "floors": 2,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m5-1910-11.jpg"
+    },
+    {
+      "kind": "building",
       "id": "m5-1910-12",
       "block": "m5",
       "year": 1910,
@@ -173,55 +186,55 @@
     },
     {
       "kind": "building",
-      "id": "m6-1892-06",
+      "id": "m6-1892-01",
       "block": "m6",
       "year": 1892,
-      "label": "Sal.",
+      "label": "Sal. D.S.P.",
       "use": "Saloon",
       "material": "wood",
       "floors": 1,
       "floors_source": "number of floors on the sheet",
       "risk": null,
-      "crop": "verification/crops/m6-1892-06.jpg"
+      "crop": "verification/crops/m6-1892-01.jpg"
     },
     {
       "kind": "building",
-      "id": "m6-1892-10",
+      "id": "m6-1892-05",
       "block": "m6",
       "year": 1892,
-      "label": "T.C.? Cobbler",
-      "use": "Shoe shop (Cobbler) + Unlabeled annex",
+      "label": "Rest'r'nt | Vac.",
+      "use": "Restaurant + Empty + Unlabeled annex",
       "material": "wood",
       "floors": 1,
       "floors_source": "number of floors on the sheet",
       "risk": null,
-      "crop": "verification/crops/m6-1892-10.jpg"
+      "crop": "verification/crops/m6-1892-05.jpg"
     },
     {
       "kind": "building",
-      "id": "m6-1892-14",
+      "id": "m6-1892-09",
       "block": "m6",
       "year": 1892,
-      "label": "S.P. Hand Print",
-      "use": "Print shop (?)",
+      "label": "Ice Ho. | Liquor Storage",
+      "use": "Ice warehouse + Liquor warehouse",
       "material": "wood",
       "floors": 1,
       "floors_source": "number of floors on the sheet",
       "risk": null,
-      "crop": "verification/crops/m6-1892-14.jpg"
+      "crop": "verification/crops/m6-1892-09.jpg"
     },
     {
       "kind": "building",
-      "id": "m6-1901-05",
+      "id": "m6-1898-10",
       "block": "m6",
-      "year": 1901,
-      "label": "Sal. | Sal.",
-      "use": "Saloon + Unlabeled annex",
-      "material": "wood",
+      "year": 1898,
+      "label": "Sal, Rest. & Gamblg",
+      "use": "Saloon, restaurant and casino",
+      "material": "stone",
       "floors": 1,
-      "floors_source": "assumed (no number on the sheet)",
+      "floors_source": "number of floors on the sheet",
       "risk": null,
-      "crop": "verification/crops/m6-1901-05.jpg"
+      "crop": "verification/crops/m6-1898-10.jpg"
     },
     {
       "kind": "building",
@@ -238,16 +251,16 @@
     },
     {
       "kind": "building",
-      "id": "m6-1901-14",
+      "id": "m6-1901-19",
       "block": "m6",
       "year": 1901,
-      "label": "Sal. & Gambling",
-      "use": "Saloon",
+      "label": "Stge",
+      "use": "Warehouse",
       "material": "wood",
       "floors": 1,
       "floors_source": "assumed (no number on the sheet)",
       "risk": null,
-      "crop": "verification/crops/m6-1901-14.jpg"
+      "crop": "verification/crops/m6-1901-19.jpg"
     },
     {
       "kind": "building",
@@ -264,20 +277,59 @@
     },
     {
       "kind": "building",
-      "id": "m6-1910-08",
+      "id": "m6-1910-04",
       "block": "m6",
       "year": 1910,
-      "label": "Whol. Liquors",
-      "use": "Wholesale liquors",
-      "material": "brick",
+      "label": "Rms.",
+      "use": "Rooms for rent",
+      "material": "stone",
       "floors": 1,
       "floors_source": "number of floors on the sheet",
       "risk": null,
-      "crop": "verification/crops/m6-1910-08.jpg"
+      "crop": "verification/crops/m6-1910-04.jpg"
     },
     {
       "kind": "building",
-      "id": "m6-1910-11",
+      "id": "m6-1910-06",
+      "block": "m6",
+      "year": 1910,
+      "label": "Rest.",
+      "use": "Restaurant",
+      "material": "stone",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1910-06.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1910-18",
+      "block": "m6",
+      "year": 1910,
+      "label": "1 x",
+      "use": "Frame annex",
+      "material": "wood",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1910-18.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1910-19",
+      "block": "m6",
+      "year": 1910,
+      "label": "Rest.",
+      "use": "Restaurant",
+      "material": "stone",
+      "floors": 1,
+      "floors_source": "number of floors on the sheet",
+      "risk": null,
+      "crop": "verification/crops/m6-1910-19.jpg"
+    },
+    {
+      "kind": "building",
+      "id": "m6-1910-21",
       "block": "m6",
       "year": 1910,
       "label": "Ir. Cl.",
@@ -286,59 +338,33 @@
       "floors": 1,
       "floors_source": "number of floors on the sheet",
       "risk": null,
-      "crop": "verification/crops/m6-1910-11.jpg"
+      "crop": "verification/crops/m6-1910-21.jpg"
     },
     {
       "kind": "building",
-      "id": "m6-1910-28",
+      "id": "m6-1910-22",
       "block": "m6",
       "year": 1910,
-      "label": "1 (contorno punteado)",
-      "use": "Open shed",
+      "label": "Drugs · Ir. Cl.",
+      "use": "Drugstore",
       "material": "wood",
       "floors": 1,
       "floors_source": "number of floors on the sheet",
       "risk": null,
-      "crop": "verification/crops/m6-1910-28.jpg"
+      "crop": "verification/crops/m6-1910-22.jpg"
     },
     {
       "kind": "building",
-      "id": "m6-1948-01",
+      "id": "m6-1910-24",
       "block": "m6",
-      "year": 1948,
-      "label": "1",
-      "use": "Unlabeled annex",
+      "year": 1910,
+      "label": "Barber · Ir. Cl.",
+      "use": "Barber shop",
       "material": "wood",
       "floors": 1,
       "floors_source": "number of floors on the sheet",
       "risk": null,
-      "crop": "verification/crops/m6-1948-01.jpg"
-    },
-    {
-      "kind": "building",
-      "id": "m6-1948-08",
-      "block": "m6",
-      "year": 1948,
-      "label": "MDSE. STGE. | A | CONC.",
-      "use": "Merchandise storage + Private garage (A = auto) + Annex",
-      "material": "stone",
-      "floors": 1,
-      "floors_source": "number of floors on the sheet",
-      "risk": null,
-      "crop": "verification/crops/m6-1948-08.jpg"
-    },
-    {
-      "kind": "building",
-      "id": "m6-1948-10",
-      "block": "m6",
-      "year": 1948,
-      "label": "S · BR. 2D · ROOMG. 2D",
-      "use": "Store with rooms for rent above",
-      "material": "brick",
-      "floors": 2,
-      "floors_source": "number of floors on the sheet",
-      "risk": null,
-      "crop": "verification/crops/m6-1948-10.jpg"
+      "crop": "verification/crops/m6-1910-24.jpg"
     },
     {
       "kind": "building",
@@ -365,32 +391,6 @@
       "floors_source": "number of floors on the sheet",
       "risk": null,
       "crop": "verification/crops/m6-1948-15.jpg"
-    },
-    {
-      "kind": "building",
-      "id": "m6-1948-16",
-      "block": "m6",
-      "year": 1948,
-      "label": "2 · BR. ON 2ND",
-      "use": "Unlabeled",
-      "material": "brick",
-      "floors": 2,
-      "floors_source": "number of floors on the sheet",
-      "risk": null,
-      "crop": "verification/crops/m6-1948-16.jpg"
-    },
-    {
-      "kind": "building",
-      "id": "m6-1948-18",
-      "block": "m6",
-      "year": 1948,
-      "label": "C.B.",
-      "use": "Unlabeled (concrete blocks, divided into units C and B)",
-      "material": "stone",
-      "floors": 1,
-      "floors_source": "number of floors on the sheet",
-      "risk": null,
-      "crop": "verification/crops/m6-1948-18.jpg"
     }
   ]
 }

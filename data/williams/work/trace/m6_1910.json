@@ -164,6 +164,27 @@
     "y0": 558.5,
     "y1": 3020.2
   },
+  "length_rule": {
+    "tolerance": 0.1,
+    "x": {
+      "expected_px": 824.6,
+      "chosen_px": 845.5,
+      "within_tolerance": true,
+      "gaps_found": [
+        1,
+        1
+      ]
+    },
+    "y": {
+      "expected_px": 1710.8,
+      "chosen_px": 1802.0,
+      "within_tolerance": true,
+      "gaps_found": [
+        1,
+        1
+      ]
+    }
+  },
   "cells": 35,
   "outlines": [
     {

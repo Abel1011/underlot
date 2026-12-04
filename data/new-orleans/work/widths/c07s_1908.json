@@ -3,23 +3,14 @@
   "sides": {
     "x0": {
       "street": "Franklin Ave",
-      "typical_ft": 60.0,
-      "edge_px": 732.8,
+      "typical_ft": 128.0,
+      "edge_px": 939.1,
       "facing_px": null,
-      "center_px": 550.8,
+      "center_px": 550.7,
       "measured_ft": null,
       "labeled_ft": null,
       "labeled_from": null,
-      "labels_skipped": [
-        {
-          "text": "49'",
-          "point_px": [
-            458,
-            3147
-          ],
-          "reason": "inside the crossing square of two streets"
-        }
-      ],
+      "labels_skipped": [],
       "delta_pct": null,
       "status": "far side not visible",
       "center_rule": "block edge plus half the typical width"

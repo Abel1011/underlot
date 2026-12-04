@@ -19,7 +19,7 @@ Paths inside `lots.json` are relative to `data/<city>/`.
 | `data/<city>/sheets/<block>_<year>.jpg` | the full crop, **supplied by the build from `assets/<city>/sheets/`** (not stored in `data/`) |
 | `data/<city>/crops/<id>.jpg` | evidence crop of each risk |
 
-Built figures: New Orleans 7,867 buildings, 26 risk uses (12 as risk points); Williams 132 buildings, 8 risk uses (3 as risk points).
+Built figures: New Orleans 7,748 buildings, 26 risk uses (12 as risk points); Williams 143 buildings, 8 risk uses (2 as risk points).
 `BRIEF.md` 11.3 says 27 risk uses in New Orleans; 26 is approved deviation 11.
 
 ## `cities.json`
@@ -182,7 +182,7 @@ A building with a risk:
       "sheet": true,
       "buildings": [
         {
-          "id": "m395-1893-04",
+          "id": "m395-1893-02",
           "use": "Unlabeled",
           "material": "wood",
           "floors": 1,
@@ -342,7 +342,8 @@ or " (shares the outline of <id> with another risk use)"), `read_by`, `point_m` 
   },
   "neighbor_readings": {
     "count": 0,
-    "risks": []
+    "risks": [],
+    "unclaimed_risks_kept_as_points": []
   },
   "readings": {
     "used": 64,

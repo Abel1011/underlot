@@ -26,14 +26,23 @@
     },
     "x1": {
       "street": "Franklin Ave",
-      "typical_ft": 60.0,
-      "edge_px": 2385.6,
+      "typical_ft": 128.0,
+      "edge_px": 2179.7,
       "facing_px": null,
       "center_px": 2567.3,
       "measured_ft": null,
       "labeled_ft": null,
       "labeled_from": null,
-      "labels_skipped": [],
+      "labels_skipped": [
+        {
+          "text": "127'",
+          "point_px": [
+            2200,
+            1900
+          ],
+          "reason": "inside the crossing square of two streets"
+        }
+      ],
       "delta_pct": null,
       "status": "far side not visible",
       "center_rule": "block edge plus half the typical width"
@@ -59,7 +68,7 @@
       "facing_px": null,
       "center_px": 2243.2,
       "measured_ft": null,
-      "labeled_ft": 127.0,
+      "labeled_ft": 23.0,
       "labeled_from": "label on the sheet",
       "labels_skipped": [
         {
@@ -67,6 +76,14 @@
           "point_px": [
             600,
             1990
+          ],
+          "reason": "inside the crossing square of two streets"
+        },
+        {
+          "text": "127'",
+          "point_px": [
+            2200,
+            1900
           ],
           "reason": "inside the crossing square of two streets"
         }

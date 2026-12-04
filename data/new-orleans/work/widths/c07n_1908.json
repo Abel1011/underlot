@@ -3,10 +3,10 @@
   "sides": {
     "x0": {
       "street": "Franklin Ave",
-      "typical_ft": 60.0,
-      "edge_px": 634.5,
+      "typical_ft": 128.0,
+      "edge_px": 806.0,
       "facing_px": null,
-      "center_px": 452.5,
+      "center_px": 417.6,
       "measured_ft": null,
       "labeled_ft": null,
       "labeled_from": null,

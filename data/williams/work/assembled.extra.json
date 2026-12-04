@@ -5,10 +5,6 @@
       937
     ],
     "m5-1948-pt02": [
-      1523,
-      1752
-    ],
-    "m5-1948-pt03": [
       1823,
       1812
     ]
@@ -1130,7 +1126,7 @@
       },
       {
         "index": 10,
-        "outline": null,
+        "outline": "m5-1948-12",
         "label": "AUTO SALES & SERVICE",
         "use": "Auto repair",
         "risk": "auto_repair"
@@ -1165,7 +1161,7 @@
       },
       {
         "index": 15,
-        "outline": "m5-1948-09",
+        "outline": null,
         "label": null,
         "use": "Unlabeled annex",
         "risk": null
@@ -1179,56 +1175,56 @@
       },
       {
         "index": 17,
-        "outline": null,
+        "outline": "m5-1948-23",
         "label": "BANQUET HALL & LODGE RMS",
         "use": "Banquet hall and lodge rooms",
         "risk": null
       },
       {
         "index": 18,
-        "outline": null,
+        "outline": "m5-1948-14",
         "label": "FURNI. SOME PAINT",
         "use": "Store",
         "risk": null
       },
       {
         "index": 19,
-        "outline": null,
+        "outline": "m5-1948-16",
         "label": "COAL",
         "use": "Warehouse",
         "risk": null
       },
       {
         "index": 20,
-        "outline": null,
+        "outline": "m5-1948-13",
         "label": null,
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 21,
-        "outline": null,
+        "outline": "m5-1948-18",
         "label": null,
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 22,
-        "outline": null,
+        "outline": "m5-1948-21",
         "label": "STAIRS",
         "use": "Unlabeled annex (stairs)",
         "risk": null
       },
       {
         "index": 23,
-        "outline": null,
+        "outline": "m5-1948-22",
         "label": null,
         "use": "Unlabeled annex",
         "risk": null
       },
       {
         "index": 24,
-        "outline": null,
+        "outline": "m5-1948-23",
         "label": "REST.",
         "use": "Restaurant",
         "risk": null
