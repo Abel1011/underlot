@@ -84,6 +84,24 @@ def is_trapezoid(city: C.City, block_id: str) -> bool:
     return any(abs(a - 90) > P.TRAPEZOID_DEVIATION_DEG for a in corner_angles(city, block_id))
 
 
+# ---------------------------------------------------------------- real polygon of a trapezoid block
+def real_polygon(city: C.City, block_id: str) -> list[list[float]]:
+    """The 4 crossings of the block's streets in osm.json, each side moved inward by half that street's width
+    (the block's `street_width_overrides_ft`, else `street_widths_ft`, else 50 ft); each corner is the
+    intersection of two neighboring moved sides. Local meters."""
+    s = city.blocks[block_id]["streets"]
+    c = city.block_crossings_m(block_id)
+    ring = [c["nw"], c["ne"], c["se"], c["sw"]]
+    half = lambda key: city.street_width_ft(block_id, s[key]) * P.FT_M / 2          # noqa: E731
+    dists = [half("y0"), half("x1"), half("y1"), half("x0")]                         # top, right, bottom, left
+    return [[round(x, 2), round(y, 2)] for x, y in geo.inset_polygon(ring, dists)]
+
+
+def is_declared_trapezoid(city: C.City, block_id: str) -> bool:
+    """`trapezoid` in city.json is the authority (approved deviation 13)."""
+    return bool(city.blocks[block_id].get("trapezoid"))
+
+
 # ---------------------------------------------------------------- polygon of a rectangular block
 def polygon_from_edges(edges: dict, M) -> list[list[float]]:
     """The rectangle of the traced block edges (crop px) carried to meters by the georeference M."""

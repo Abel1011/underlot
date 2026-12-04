@@ -139,8 +139,9 @@ def validate_lots(doc: dict, city_dir: Path | None = None, assets_dir: Path | No
             continue
         if not _pt(pt["point_m"]):
             p.add(at, "point_m must be [x, y]")
-        if not pt["use"].endswith(" (no color outline: open area)"):
-            p.add(at, 'use must end with " (no color outline: open area)"')
+        if not (pt["use"].endswith(" (no color outline: open area)")
+                or (" (shares the outline of " in pt["use"] and pt["use"].endswith(" with another risk use)"))):
+            p.add(at, 'use must end with " (no color outline: open area)" or " (shares the outline of <id> with another risk use)"')
         _risk(pt["risk"], f"{at}.risk", p, city_dir)
 
     for i, o in enumerate(doc["osm"]):

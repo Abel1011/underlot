@@ -43,6 +43,32 @@ def similarity_case(city: C.City, case: dict, widths: dict) -> dict:
     }
 
 
+def oim_case(city: C.City, case: dict) -> dict:
+    """OIM affine: the control points of the case (plus the offset) carried to crop pixels through the inverse of
+    `crop_to_sheet`, fitted to local meters by least squares. The RMSE is reported with more than 3 points; a
+    3-point affine fits exactly, so its RMSE is not measurable (None)."""
+    oim = case["oim"]
+    off = oim.get("offset", [0, 0])
+    cps = oim["control_points"]
+    inv = geo.invert(case["crop_to_sheet"])
+    sheet = [(p["px"][0] + off[0], p["px"][1] + off[1]) for p in cps]
+    src = geo.apply(inv, sheet)
+    dst = np.array([geo.lonlat_to_m(*p["lonlat"], city.origin) for p in cps])
+    M, rmse = geo.fit_affine(src, dst)
+    resid = geo.apply(M, src) - dst
+    px_per_ft_geo = P.FT_M / geo.scale_of(M)
+    return {
+        "case": city.case_key(case), "kind": "oim_affine",
+        "matrix": [[round(float(v), 9) for v in row] for row in M],
+        "rmse_m": round(rmse, 3) if len(cps) > 3 else None,
+        "points": [{"corner": f"cp{i + 1}", "crop_px": [round(float(a), 1), round(float(b), 1)],
+                    "meters": [round(float(x), 2), round(float(y), 2)], "residual_m": round(float(np.hypot(*r)), 3)}
+                   for i, ((a, b), (x, y), r) in enumerate(zip(src, dst, resid))],
+        "scale": {"px_per_ft_georef": round(px_per_ft_geo, 3), "px_per_ft_scale_bar": case["px_per_ft"],
+                  "ratio": round(px_per_ft_geo / case["px_per_ft"], 4)},
+    }
+
+
 def main(argv=None) -> int:
     ap = C.tool_parser("georef", "Place each sheet on today's map (step 6).")
     ap.add_argument("--variant", choices=C.VARIANTS, default="published")
@@ -51,13 +77,14 @@ def main(argv=None) -> int:
     cases = C.selected_cases(city, args)
 
     def one(case):
-        if city.blocks[case["block"]].get("georeference") == "oim_control_points":
-            raise NotImplementedError("the OIM affine of trapezoid blocks belongs to spec 03")
         key = city.case_key(case)
-        widths = C.read_json(C.variant_dir(args.city, args.variant, "widths") / f"{key}.json")
-        res = similarity_case(city, case, widths)
+        if city.blocks[case["block"]].get("georeference") == "oim_control_points":
+            res = oim_case(city, case)
+        else:
+            widths = C.read_json(C.variant_dir(args.city, args.variant, "widths") / f"{key}.json")
+            res = similarity_case(city, case, widths)
         C.write_json(C.variant_dir(args.city, args.variant, "georef") / f"{key}.json", res)
-        return f'RMSE {res["rmse_m"]} m, scale ratio {res["scale"]["ratio"]}'
+        return f'{res["kind"]}, RMSE {res["rmse_m"]} m, scale ratio {res["scale"]["ratio"]}'
 
     return C.run_cases("georef", city, cases, one)
 

@@ -88,7 +88,8 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
     reader = imported.get("reader")
     osm_polys, osm_tree = osm
 
-    block_m = B.polygon_from_edges(trace["edges"], M)
+    trapezoid = B.is_declared_trapezoid(city, block)
+    block_m = B.real_polygon(city, block) if trapezoid else B.polygon_from_edges(trace["edges"], M)
     block_poly = geo.poly(block_m)
     w_px, h_px = trace["crop_size"]
     corners_m = [[_r2(x), _r2(y)] for x, y in geo.apply(M, [(0, 0), (w_px, 0), (w_px, h_px), (0, h_px)])]
@@ -105,7 +106,10 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
             discarded.append({"id": o["id"], "reason": "empty after simplification"})
             continue
         item = {"id": o["id"], "material": o["material"], "px": px, "m": m, "area": m.area}
-        if m.area > P.OUTLINE_MAX_BLOCK_FRAC * block_poly.area:
+        if trapezoid and block_poly.distance(m.centroid) > P.NEIGHBOR_MARGIN_M:
+            discarded.append({"id": o["id"], "reason": "neighbor margin (its center is more than 2 m outside the real block polygon)",
+                              "area_m2": _r2(m.area)})
+        elif m.area > P.OUTLINE_MAX_BLOCK_FRAC * block_poly.area:
             discarded.append({"id": o["id"], "reason": "covers more than 25% of the block area (the block itself or a yard)",
                               "area_m2": _r2(m.area)})
         elif m.area >= P.OUTLINE_SOLIDITY_MIN_AREA_M2 and geo.solidity(m) < P.OUTLINE_MIN_SOLIDITY:
@@ -120,7 +124,15 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
     owned = {o["id"]: [] for o in outlines}
     unowned = []
     owners = []              # which outline owns each usable reading (used by the reader-agreement check)
+    neighbor = []            # trapezoid blocks: readings more than 2 m outside the real polygon belong to the neighbor
     for r in usable:
+        if trapezoid:
+            X, Y = geo.apply(M, [r["point_px"]])[0]
+            if block_poly.distance(Point(X, Y)) > P.NEIGHBOR_MARGIN_M:
+                neighbor.append(r)
+                owners.append({"index": r["index"], "outline": None, "neighbor": True, "label": r.get("label"),
+                               "use": r.get("use"), "risk": r.get("risk")})
+                continue
         pt = Point(*r["point_px"])
         inside = [o for o in outlines if o["px"].buffer(1e-6).contains(pt)]
         near = [(o["px"].distance(pt), o) for o in outlines if o["area"] >= P.LABEL_NEAR_MIN_AREA_M2]
@@ -143,6 +155,7 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
     sheet_n = case["sheet_number"]
     covered = lambda: R.reviewed_by(key, reader, corrections, reviewer)         # noqa: E731
     extra_risks = []        # a second risk reading on an outline that already carries a risk
+    extra_readings = []     # the same readings, to become risk points (a building holds one risk)
     doubt_color = 0
     written_total = 0
     for o in sorted(outlines, key=lambda x: x["id"]):
@@ -209,19 +222,22 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
                 "evidence": f"Sheet {sheet_n} of {year}: label «{lab}»" + (f" at {addr}" if addr else ""),
                 "source": case["loc_url"], "crop": f'crops/{o["id"]}.jpg', "read_by": reader, "reviewed_by": covered(),
             }
-            extra_risks.extend({"id": o["id"], "label": x["label"]} for x in risky[1:])
+            for x in risky[1:]:
+                extra_risks.append({"id": o["id"], "label": x["label"]})
+                extra_readings.append((x, o["id"]))
         buildings.append(b)
 
     # ---- risks without an outline: risk points
     pt_no = 0
-    point_sources = [(r, reader, "reading") for r in unowned if r.get("risk")]
+    point_sources = [(r, reader, "reading", NO_OUTLINE_SUFFIX) for r in unowned if r.get("risk")]
+    point_sources += [(x, reader, "reading", f" (shares the outline of {bid} with another risk use)") for x, bid in extra_readings]
     for pt in R.case_risk_points(key, corrections):
         point_sources.append(({"label": pt["label"], "use": pt["use"], "risk": pt["risk"], "point_px": pt["point_px"],
-                               "address": ""}, pt.get("reader") or reader, "correction"))
-    for r, read_by, origin in sorted(point_sources, key=lambda t: (t[0]["point_px"][1], t[0]["point_px"][0])):
+                               "address": ""}, pt.get("reader") or reader, "correction", NO_OUTLINE_SUFFIX))
+    for r, read_by, origin, suffix in sorted(point_sources, key=lambda t: (t[0]["point_px"][1], t[0]["point_px"][0])):
         pt_no += 1
         pid = f"{block}-{year}-pt{pt_no:02d}"
-        use = f'{r.get("use", "")}{NO_OUTLINE_SUFFIX}'
+        use = f'{r.get("use", "")}{suffix}'
         name, detail = describe_risk(r["risk"], r["label"], use)
         px, py = r["point_px"]
         mx, my = geo.apply(M, [(px, py)])[0]
@@ -245,7 +261,9 @@ def assemble_case(city: C.City, case: dict, variant: str, corrections: dict, rev
         "location_error_m": georef["rmse_m"], "georeference": georef["kind"], "scale_ratio": georef["scale"]["ratio"],
         "street_widths": sides,
         "color_vs_material": {"written": written_total, "disagree": doubt_color},
-        "readings": {"used": len(usable), "with_outline": with_outline, "without_outline": len(unowned),
+        "neighbor_readings": {"count": len(neighbor),
+                              "risks": [{"label": r["label"], "risk": r["risk"], "point_px": r["point_px"]} for r in neighbor if r.get("risk")]},
+        "readings": {"used": len(usable) - len(neighbor), "with_outline": with_outline, "without_outline": len(unowned),
                      "discarded": sum(1 for r in imported["readings"] if "discarded" in r),
                      "skipped": sum(1 for r in imported["readings"] if "skipped" in r)},
         "outlines": {"traced": len(trace["outlines"]), "kept": len(outlines), "in_doubt": in_doubt,

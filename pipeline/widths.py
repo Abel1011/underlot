@@ -4,6 +4,9 @@
 
 Needs the tracing (work/trace) and the imported readings (work/imported). Writes work/widths/<case>.json:
 for each side of the block the street center, the measured width, the labeled width and the status.
+
+A width label that falls inside the crossing square of two streets is skipped (approved decision): such a label
+belongs to the cross street, usually the avenue, so a street never takes the avenue's own label.
 """
 from __future__ import annotations
 
@@ -16,36 +19,63 @@ SIDES = ("x0", "x1", "y0", "y1")
 LABEL_RE = re.compile(r"^\s*(\d{1,3})\s*'\s*$")          # a street width label such as 45'
 
 
-def side_widths(city: C.City, case: dict, trace: dict, labels: list[dict]) -> dict:
+def street_bands(city: C.City, case: dict, trace: dict) -> dict:
+    """Across-the-street range of each side's street: between both edges, or 70 ft outward from the block edge."""
     block = case["block"]
     ppf = case["px_per_ft"]
     s = city.blocks[block]["streets"]
     median = set(city.cfg.get("median_avenues", []))
     overrides = set(city.blocks[block].get("street_width_overrides_ft", {}))
-    verified = city.cfg.get("verified_street_widths_ft", {}).get(city.case_key(case), {})
     e, fa = trace["edges"], trace["facing"]
     out = {}
     for key in SIDES:
         street = s[key]
-        typical = city.street_width_ft(block, street)
         outward = -1 if key in ("x0", "y0") else 1
+        facing = fa[key]
+        measurable = facing is not None and street not in median and street not in overrides
+        if measurable:
+            band = sorted((e[key], facing))
+        else:
+            band = sorted((e[key], e[key] + outward * P.LABEL_OUTWARD_FT * ppf))
+        out[key] = {"band": band, "measurable": measurable, "outward": outward}
+    return out
+
+
+def in_crossing_square(point, bands: dict) -> bool:
+    """True when the point lies in the band of a vertical street and in the band of a horizontal street."""
+    px, py = point
+    in_x = any(bands[k]["band"][0] <= px <= bands[k]["band"][1] for k in ("x0", "x1"))
+    in_y = any(bands[k]["band"][0] <= py <= bands[k]["band"][1] for k in ("y0", "y1"))
+    return in_x and in_y
+
+
+def side_widths(city: C.City, case: dict, trace: dict, labels: list[dict]) -> dict:
+    block = case["block"]
+    ppf = case["px_per_ft"]
+    s = city.blocks[block]["streets"]
+    verified = city.cfg.get("verified_street_widths_ft", {}).get(city.case_key(case), {})
+    e, fa = trace["edges"], trace["facing"]
+    bands = street_bands(city, case, trace)
+    out = {}
+    for key in SIDES:
+        street = s[key]
+        typical = city.street_width_ft(block, street)
+        outward = bands[key]["outward"]
         edge = e[key]
         facing = fa[key]
-        excluded = street in median or street in overrides
-        if facing is not None and not excluded:
+        band = bands[key]["band"]
+        if bands[key]["measurable"]:
             center = (edge + facing) / 2
             measured = abs(edge - facing) / ppf
-            band = sorted((edge, facing))
         else:
             center = edge + outward * typical / 2 * ppf
             measured = None
-            band = sorted((edge, edge + outward * P.LABEL_OUTWARD_FT * ppf))
         # extent of the block along the street, widened by 200 px on both ends
         if key[0] == "x":
             lo, hi = e["y0"] - P.LABEL_ALONG_PX, e["y1"] + P.LABEL_ALONG_PX
         else:
             lo, hi = e["x0"] - P.LABEL_ALONG_PX, e["x1"] + P.LABEL_ALONG_PX
-        labeled, source = None, None
+        labeled, source, skipped = None, None, []
         if street in verified:
             labeled, source = float(verified[street]), "verified by hand"
         else:
@@ -55,9 +85,13 @@ def side_widths(city: C.City, case: dict, trace: dict, labels: list[dict]) -> di
                     continue
                 px, py = lab["point_px"]
                 across, along = (px, py) if key[0] == "x" else (py, px)
-                if band[0] <= across <= band[1] and lo <= along <= hi:
-                    labeled, source = float(m.group(1)), "label on the sheet"
-                    break
+                if not (band[0] <= across <= band[1] and lo <= along <= hi):
+                    continue
+                if in_crossing_square((px, py), bands):
+                    skipped.append({"text": lab["text"], "point_px": lab["point_px"], "reason": "inside the crossing square of two streets"})
+                    continue
+                labeled, source = float(m.group(1)), "label on the sheet"
+                break
         if measured is None:
             status = "far side not visible"
         elif labeled is None:
@@ -70,7 +104,7 @@ def side_widths(city: C.City, case: dict, trace: dict, labels: list[dict]) -> di
             "street": street, "typical_ft": typical, "edge_px": round(edge, 1),
             "facing_px": None if facing is None else round(facing, 1), "center_px": round(center, 1),
             "measured_ft": None if measured is None else round(measured, 1),
-            "labeled_ft": labeled, "labeled_from": source,
+            "labeled_ft": labeled, "labeled_from": source, "labels_skipped": skipped,
             "delta_pct": None if (measured is None or labeled is None) else round((measured - labeled) / labeled * 100, 1),
             "status": status,
             "center_rule": "midpoint of both edges" if measured is not None else "block edge plus half the typical width",

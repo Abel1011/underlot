@@ -159,6 +159,29 @@ def offset_polygon(points, distance):
     return out
 
 
+def inset_polygon(points, dists):
+    """Move each side of a polygon inward by its own distance; each new corner is the intersection of the two
+    neighboring moved sides. Side i runs from points[i] to points[i + 1]; corner i joins sides i - 1 and i."""
+    pts = [tuple(map(float, p)) for p in points]
+    n = len(pts)
+    cx = sum(p[0] for p in pts) / n
+    cy = sum(p[1] for p in pts) / n
+    lines = []
+    for i in range(n):
+        (x1, y1), (x2, y2) = pts[i], pts[(i + 1) % n]
+        dx, dy = x2 - x1, y2 - y1
+        length = math.hypot(dx, dy)
+        nx, ny = -dy / length, dx / length
+        if (cx - (x1 + x2) / 2) * nx + (cy - (y1 + y2) / 2) * ny < 0:
+            nx, ny = -nx, -ny
+        lines.append(((x1 + nx * dists[i], y1 + ny * dists[i]), (dx, dy)))
+    out = []
+    for i in range(n):
+        (p1, d1), (p2, d2) = lines[i - 1], lines[i]
+        out.append(line_intersection(p1, d1, p2, d2))
+    return out
+
+
 def line_intersection(p1, d1, p2, d2):
     den = d1[0] * d2[1] - d1[1] * d2[0]
     if abs(den) < 1e-12:

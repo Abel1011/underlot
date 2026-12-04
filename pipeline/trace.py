@@ -169,8 +169,65 @@ def edges_with_corners(city: C.City, case: dict, shape, v_lines, h_lines):
     return edges, snapped, facing, approx
 
 
-def edges_without_corners(city: C.City, case: dict, ink, color_any, v_lines, h_lines):
-    raise NotImplementedError("tracing without block_corners_px (Williams) belongs to spec 03")
+def _find_street(lines: list[Line], center: float, direction: int, ppf: float, is_empty):
+    """From the crop center outward on one side: the first gap between two consecutive long lines that, after
+    trimming 8 px from each line, is at least 38 ft minus 16 px wide and has under 3% Sanborn color and under 12%
+    ink (`is_empty(lo, hi)` tests the strip between the trimmed lines). Returns (edge line, facing line or None,
+    found). With no such gap the outermost long line is the block edge and the facing edge is unknown."""
+    side = sorted((ln for ln in lines if (ln.pos < center if direction < 0 else ln.pos > center)),
+                  key=lambda ln: abs(ln.pos - center))
+    min_gap = P.STREET_MIN_FT * ppf - P.STREET_MIN_PX_SLACK
+    for near, far in zip(side, side[1:]):
+        lo, hi = sorted((near.pos, far.pos))
+        lo, hi = lo + P.STREET_TRIM_PX, hi - P.STREET_TRIM_PX
+        if hi - lo >= min_gap and is_empty(int(lo), int(hi)):
+            return near, far, True
+    return (side[-1] if side else None), None, False
+
+
+def edges_without_corners(city: C.City, case: dict, ink, masks, v_lines):
+    """Block edges when the case has no `block_corners_px` (Williams). Vertical streets are tested between 30% and
+    70% of the crop height; horizontal streets from the left block edge + 10 px to the right block edge - 10 px,
+    with horizontal lines of at least 50% of the traced block width. Returns (edges, snapped, facing, approx, h_lines)."""
+    h, w = ink.shape
+    ppf = case["px_per_ft"]
+    color_any = np.zeros((h, w), bool)
+    for m in masks.values():
+        color_any |= m
+    ink_b = ink > 0
+
+    def empty_vertical(lo, hi):
+        y0, y1 = int(P.STREET_VERT_BAND[0] * h), int(P.STREET_VERT_BAND[1] * h)
+        return _quiet(color_any[y0:y1, lo:hi], ink_b[y0:y1, lo:hi])
+
+    cx, cy = w / 2, h / 2
+    left, lfacing, lfound = _find_street(v_lines, cx, -1, ppf, empty_vertical)
+    right, rfacing, rfound = _find_street(v_lines, cx, +1, ppf, empty_vertical)
+    if left is None or right is None:
+        raise RuntimeError("no long vertical line on one side of the crop center")
+    x0, x1 = left.pos, right.pos
+    h_lines = long_lines(ink, False, int(P.LINE_HORIZONTAL_MIN_FRAC_TRACED * (x1 - x0)))
+    xa, xb = int(x0 + P.STREET_HORIZ_MARGIN_PX), int(x1 - P.STREET_HORIZ_MARGIN_PX)
+
+    def empty_horizontal(lo, hi):
+        return _quiet(color_any[lo:hi, xa:xb], ink_b[lo:hi, xa:xb])
+
+    top, tfacing, tfound = _find_street(h_lines, cy, -1, ppf, empty_horizontal)
+    bottom, bfacing, bfound = _find_street(h_lines, cy, +1, ppf, empty_horizontal)
+    if top is None or bottom is None:
+        raise RuntimeError("no long horizontal line on one side of the crop center")
+    edges = {"x0": x0, "x1": x1, "y0": top.pos, "y1": bottom.pos}
+    snapped = {"x0": lfound, "x1": rfound, "y0": tfound, "y1": bfound}
+    facing = {"x0": lfacing.pos if lfacing else None, "x1": rfacing.pos if rfacing else None,
+              "y0": tfacing.pos if tfacing else None, "y1": bfacing.pos if bfacing else None}
+    return edges, snapped, facing, dict(edges), h_lines
+
+
+def _quiet(color_region: np.ndarray, ink_region: np.ndarray) -> bool:
+    """Under 3% Sanborn color and under 12% ink."""
+    if color_region.size == 0:
+        return False
+    return color_region.mean() < P.STREET_MAX_COLOR_FRAC and ink_region.mean() < P.STREET_MAX_INK_FRAC
 
 
 # ====================================================================== cells and parts
@@ -313,8 +370,7 @@ def trace_case(city: C.City, case: dict, overlay_dir=None) -> dict:
         edges, snapped, facing, approx = edges_with_corners(city, case, (h, w), v_lines, h_lines)
     else:
         v_lines = long_lines(ink, True, int(P.LINE_VERTICAL_MIN_FRAC_HEIGHT * h))
-        h_lines = []
-        edges, snapped, facing, approx = edges_without_corners(city, case, ink, masks, v_lines, h_lines)
+        edges, snapped, facing, approx, h_lines = edges_without_corners(city, case, ink, masks, v_lines)
 
     labels, cell_list, _walls = cells(ink, edges, P.CELL_MIN_FT2 * ppf * ppf)
     kept, dropped = parts(labels, cell_list, masks, V, ppf)
@@ -378,23 +434,24 @@ def draw_overlay(img, result, path):
     cv2.imwrite(str(path), vis, [cv2.IMWRITE_JPEG_QUALITY, 82])
 
 
+def _trace_worker(city_id: str, key: str, overlay: bool) -> str:
+    city = C.City(city_id)
+    case = city.case(key)
+    overlay_dir = (C.root() / ".tmp" / "overlays" / city_id) if overlay else None
+    res = trace_case(city, case, overlay_dir)
+    C.write_json(C.work_dir(city_id, "trace") / f'{res["case"]}.json', res)
+    return (f'{len(res["outlines"])} outlines, {len(res["dropped"])} dropped, {res["cells"]} cells, '
+            f'snapped {sum(res["snapped"].values())}/4')
+
+
 def main(argv=None) -> int:
     ap = C.tool_parser("trace", "Trace the outlines of each crop (step 2).")
     ap.add_argument("--overlay", action="store_true", help="also write review overlays to .tmp/overlays/")
+    ap.add_argument("--jobs", type=int, default=1, help="trace this many cases in parallel")
     args = ap.parse_args(argv)
     city = C.City(args.city)
     cases = C.selected_cases(city, args)
-    out_dir = C.work_dir(args.city, "trace")
-    overlay_dir = (C.root() / ".tmp" / "overlays" / args.city) if args.overlay else None
-
-    def one(case):
-        res = trace_case(city, case, overlay_dir)
-        C.write_json(out_dir / f'{res["case"]}.json', res)
-        e = res["edges"]
-        return (f'{len(res["outlines"])} outlines, {len(res["dropped"])} dropped, {res["cells"]} cells, '
-                f'snapped {sum(res["snapped"].values())}/4')
-
-    return C.run_cases("trace", city, cases, one)
+    return C.run_cases_parallel("trace", city, cases, _trace_worker, args.jobs, args.overlay)
 
 
 if __name__ == "__main__":

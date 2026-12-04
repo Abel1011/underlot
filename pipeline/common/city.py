@@ -145,6 +145,25 @@ def selected_cases(city: City, args):
     return cases
 
 
+def run_cases_parallel(tool: str, city: City, cases, worker, jobs: int, *extra) -> int:
+    """Like run_cases, with a module-level worker(city_id, case_key, *extra) -> message run in `jobs` processes.
+    Results are printed in case order, so the output does not depend on which process finishes first."""
+    if jobs <= 1:
+        return run_cases(tool, city, cases, lambda case: worker(city.id, city.case_key(case), *extra))
+    from concurrent.futures import ProcessPoolExecutor
+    failed = 0
+    with ProcessPoolExecutor(max_workers=jobs) as pool:
+        futures = [(case, pool.submit(worker, city.id, city.case_key(case), *extra)) for case in cases]
+        for case, fut in futures:
+            key = city.case_key(case)
+            try:
+                print(f"{tool} {city.id} {key}: {fut.result()}", flush=True)
+            except Exception as e:  # noqa: BLE001
+                failed += 1
+                print(f"{tool} {city.id} {key}: FAILED {type(e).__name__}: {e}", file=sys.stderr, flush=True)
+    return 1 if failed else 0
+
+
 def run_cases(tool: str, city: City, cases, fn) -> int:
     """Run fn(case) for each case, print one line per case, keep going after a failure. Returns the exit code."""
     failed = 0
